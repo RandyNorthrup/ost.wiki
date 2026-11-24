@@ -1,0 +1,219 @@
+# Installation
+
+Every [release](https://github.com/RandyNorthrup/ost/releases/latest) has:
+
+- **native packages** for Ubuntu, Debian, Fedora and openSUSE, built against
+  each distribution's own Qt 6, FFmpeg and WebRTC audio processing; your
+  package manager installs what they need;
+- a **Flatpak bundle** for any distribution with Flatpak;
+- an **AppImage** (and a tarball with it and the install scripts) for any
+  other current 64-bit distribution.
+
+Arch Linux packages on the AUR are coming soon.
+
+Each one has the desktop app `ost-desktop` (menu entry **OST**) and the
+terminal client `teams-cli`. The .deb and .rpm packages put `teams-cli` in
+its own package. Check your download against the release's `SHA256SUMS`:
+
+```bash
+sha256sum -c SHA256SUMS --ignore-missing
+```
+
+## Supported systems
+
+- 64-bit x86 (x86-64) Linux on Wayland or X11. Tested on Ubuntu 26.04 (KDE
+  Plasma) and Arch Linux (Hyprland). The Debian, Fedora and openSUSE packages
+  are tested in containers of those distributions.
+- Your system provides:
+  - the graphics drivers (Mesa or your GPU vendor's);
+  - **PipeWire** for audio (with WirePlumber), as current desktops have;
+  - a **Secret Service keyring** (GNOME Keyring or KWallet) for your sign-in;
+  - **xdg-desktop-portal** with your desktop's backend
+    (`xdg-desktop-portal-kde`, `-gnome`, `-hyprland`, `-wlr`…) for screen
+    sharing.
+  The .deb and .rpm packages recommend these, so apt, dnf and zypper add
+  them where your desktop doesn't already have them.
+- On other systems or processors, [[build from source|Building-from-source]].
+
+## Ubuntu 26.04 and Debian testing (.deb)
+
+Download the files for your system: `….ubuntu26.04_amd64.deb` for Ubuntu
+26.04, `….debian.forky_amd64.deb` for Debian testing (forky). Then:
+
+```bash
+sudo apt install ./ost-desktop_*.ubuntu26.04_amd64.deb ./teams-cli_*.ubuntu26.04_amd64.deb
+```
+
+(`teams-cli` is optional.) apt installs Qt 6, QtWebEngine, FFmpeg and the
+rest from your distribution. Start **OST** from your app menu, or run
+`ost-desktop`.
+
+| File | What |
+| --- | --- |
+| `/usr/bin/ost-desktop`, `/usr/bin/teams-cli` | The apps |
+| `/usr/share/applications/io.github.RandyNorthrup.ost.desktop` | The menu entry |
+| `/usr/share/icons/hicolor/*/apps/io.github.RandyNorthrup.ost.*` | The icon |
+| `/usr/share/metainfo/io.github.RandyNorthrup.ost.metainfo.xml` | The app's description for software centers |
+| `/usr/share/ost-desktop/` | The Bluetooth headset setup |
+
+A Debian testing package is built against testing on the day of the
+release. When testing moves on to newer libraries, install the next
+release's package, or [[build from source|Building-from-source]].
+
+## Fedora 45 and openSUSE Tumbleweed (.rpm)
+
+```bash
+sudo dnf install ./ost-desktop-*.fc45.x86_64.rpm ./teams-cli-*.fc45.x86_64.rpm                              # Fedora
+sudo zypper install --allow-unsigned-rpm ./ost-desktop-*.suse.tw.x86_64.rpm ./teams-cli-*.suse.tw.x86_64.rpm  # openSUSE
+```
+
+The files are the same as for the .deb. Fedora's and openSUSE's own FFmpeg
+leave out some patented codecs. If a video clip or a video background
+doesn't play, install the full FFmpeg from
+[RPM Fusion](https://rpmfusion.org/Howto/Multimedia) (Fedora) or Packman
+(openSUSE). Calls and meetings don't need it.
+
+## Flatpak
+
+Each release has `OST-<version>-x86_64.flatpak`, a bundle for any
+distribution with Flatpak. It runs sandboxed on the KDE runtime, which
+`flatpak install` fetches from Flathub, so set up the Flathub remote once:
+
+```bash
+flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak install --user ./OST-<version>-x86_64.flatpak
+flatpak run io.github.RandyNorthrup.ost
+```
+
+The sandbox has its own settings and sign-in
+(`~/.var/app/io.github.RandyNorthrup.ost`), so you sign in there once more.
+Screen sharing goes through your desktop's portal. The bundle doesn't update
+itself: install the next release's bundle the same way. OST isn't on
+Flathub, because Flathub's policy doesn't accept AI-generated manifests or
+submissions.
+
+In the Flatpak:
+
+- The Bluetooth headset answer and hang-up setup isn't available, because
+  it needs a system D-Bus name the sandbox can't own. Mute works.
+- **Start with the computer** isn't available yet.
+
+## Arch Linux (AUR), coming soon
+
+There will be two AUR packages, and only one of them can be installed:
+
+- `ost` builds the release's source against Arch's own Qt 6, FFmpeg and
+  WebRTC audio processing. The C++ parts take a while to compile. With
+  little memory, set `MAKEFLAGS` or `CARGO_BUILD_JOBS` low.
+- `ost-bin` is the release's AppImage, unpacked to `/usr/lib/ost` with the
+  Qt, QtWebEngine and FFmpeg it was built with. Nothing to compile.
+
+```bash
+yay -S ost-bin        # or: yay -S ost (any AUR helper, or git clone https://aur.archlinux.org/ost-bin.git && cd ost-bin && makepkg -si)
+```
+
+Until then, use the AppImage below or
+[[build from source|Building-from-source]].
+
+## AppImage
+
+The AppImage is one file with Qt, QtWebEngine, FFmpeg and the WebRTC audio
+processing library inside. It needs **glibc 2.43 or newer**. Download
+`OST-<version>-x86_64.AppImage` and run it:
+
+```bash
+chmod +x OST-*-x86_64.AppImage
+./OST-*-x86_64.AppImage
+```
+
+The AppImage mounts itself with FUSE 3 (`fusermount3`, from the `fuse3`
+package, which current desktops have); it doesn't need the old `libfuse2`.
+Without FUSE, run it with `--appimage-extract-and-run`.
+
+### With a menu entry
+
+The release's `ost-<version>-linux-x86_64.tar.gz` holds the same AppImage
+with the install scripts:
+
+```bash
+tar xf ost-*-linux-x86_64.tar.gz
+cd ost-*-linux-x86_64
+sh packaging/install-user.sh ./OST-*-x86_64.AppImage
+```
+
+This installs, for your user only:
+
+| File | Where |
+| --- | --- |
+| The app (the AppImage) | `~/.local/bin/ost-desktop` |
+| The menu entry | `~/.local/share/applications/io.github.RandyNorthrup.ost.desktop` |
+| The icon | `~/.local/share/icons/hicolor/256x256/apps/io.github.RandyNorthrup.ost.png` |
+| The app's description | `~/.local/share/metainfo/io.github.RandyNorthrup.ost.metainfo.xml` |
+
+(Before 0.2.1 the menu entry and icon were named `ost-desktop`; the script
+removes those.) Make sure `~/.local/bin` is on your `PATH`. Then start
+**OST** from your app launcher, or run `ost-desktop`.
+
+The AppImage also runs `teams-cli`:
+
+```bash
+./OST-*-x86_64.AppImage teams-cli tui
+ln -s ~/.local/bin/ost-desktop ~/.local/bin/teams-cli   # then just: teams-cli tui
+```
+
+See [[Terminal client|Terminal-client]].
+
+Continue with [[First sign-in|First-sign-in]].
+
+## Optional: Bluetooth headset buttons
+
+Answering and ending calls from a Bluetooth headset's button needs a
+one-time setup of PipeWire (mute works without it):
+
+```bash
+sh /usr/share/ost-desktop/install-hfp-calls.sh   # .deb and .rpm
+sh packaging/install-hfp-calls.sh                # from the tarball's folder
+```
+
+See [[Bluetooth headsets|Bluetooth-headsets]].
+
+## Optional: Teams-style banners on Wayland
+
+On KDE Plasma, Hyprland, sway and other wlroots desktops, OST draws Teams'
+notification banners through LayerShellQt. The AppImage and Flatpak include
+it; the .deb and .rpm packages recommend it (`layer-shell-qt`). On GNOME's
+Wayland, OST uses the desktop's notifications. See [[Notifications]].
+
+## Updating
+
+**Settings ▸ About OST** checks for a newer release on GitHub, soon after
+OST starts and then daily. When one is out, it shows **Update now**, which
+opens the release page. Install the new package the same way, or replace
+the AppImage. Your settings and sign-in are kept.
+
+## Uninstalling
+
+First, if you set up the Bluetooth headset buttons, undo that (it changed
+files for your user and in `/etc`):
+
+```bash
+sh /usr/share/ost-desktop/install-hfp-calls.sh --uninstall   # or packaging/install-hfp-calls.sh --uninstall
+```
+
+Then remove OST:
+
+```bash
+sudo apt remove ost-desktop teams-cli      # .deb
+sudo dnf remove ost-desktop teams-cli      # Fedora
+sudo zypper remove ost-desktop teams-cli   # openSUSE
+flatpak uninstall io.github.RandyNorthrup.ost
+rm ~/.local/bin/ost-desktop ~/.local/share/applications/io.github.RandyNorthrup.ost.desktop \
+   ~/.local/share/icons/hicolor/256x256/apps/io.github.RandyNorthrup.ost.png \
+   ~/.local/share/metainfo/io.github.RandyNorthrup.ost.metainfo.xml   # AppImage with install-user.sh
+```
+
+To remove your settings and caches as well: `~/.config/ost`,
+`~/.config/teams-cli`, `~/.local/state/ost`, `~/.cache/ost` and
+`~/.local/share/ost` (for the Flatpak,
+`~/.var/app/io.github.RandyNorthrup.ost`). Your sign-in tokens are in the
+keyring under the service name `ost`.
