@@ -40,6 +40,8 @@ in manually** with the meeting's numbers (Toll and Toll-Free, **Get local
 numbers**) and the conference ID. Your organization needs Audio
 Conferencing for this.
 
+![Meeting audio dialog (Call me / Dial in manually) after joining with Phone audio](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-phone-audio.png)
+
 ## The lobby
 
 - If the organizer holds you in the lobby, OST waits there ("Hi, *name*.

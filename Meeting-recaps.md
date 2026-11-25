@@ -55,6 +55,8 @@ files, notes and (with Copilot or Intelligent recap) AI notes and tasks.
 
 ![The recap window: player, Speakers / Topics / Chapters, Transcript](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-window.png)
 
+![Recap window AI summary with notes and tasks](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-ai.png)
+
 ## Meeting Recaps app
 
 **Meeting Recaps** (in **View more apps**, or Events ▸ View audio recaps):

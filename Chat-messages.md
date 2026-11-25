@@ -40,6 +40,8 @@ posts and threads use the same compose box and message actions; see
 
 ![The picture viewer](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-lightbox.png)
 
+![A 1:1 chat with "Seen" under your last message and "OST Test 2 is typing" showing](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-typing.png)
+
 ## Writing messages
 
 ### The compose box

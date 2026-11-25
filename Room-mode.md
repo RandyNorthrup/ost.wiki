@@ -93,3 +93,5 @@ mode) as Teams does.
 paired Teams phones (see [Devices](Devices)).
 
 ![The Cast window: Select a nearby Teams Room / What do you want to cast?](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-cast.png)
+
+![Pre-join Room audio picker with tenant rooms and Nearby](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-audio.png)

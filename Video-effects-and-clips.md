@@ -37,6 +37,8 @@ hides the option, as Teams does on such devices.
 
 ![Filters (Frames / Styles) in the effects pane with one applied](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/effects-filters.png)
 
+![Green screen settings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/effects-green-screen.png)
+
 ## Video clip recorder
 
 **Record video clip** (from the compose box's **+**, or **Reply with a
@@ -62,6 +64,12 @@ video clip**) opens Teams' recorder:
 
 Sent clips play inline in the chat; see
 [Chat messages](Chat-messages#video-clips).
+
+![Recorder Backdrop panel (None, Upload, Blur, library)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/clip-backdrop.png)
+
+![Recorder Effects with the Stickers panel open and a sticker placed](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/clip-effects.png)
+
+![Recorder review step with Trim / Split / Music](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/clip-review.png)
 
 ## Differences from Teams
 

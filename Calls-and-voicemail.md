@@ -51,6 +51,8 @@ screen sharing, encrypted (SRTP) as Teams' are. For meetings, see
 
 ![A group call started from a group chat (three people)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-group.png)
 
+![The compact incoming call banner (Size Compact / Small window)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-call-compact.png)
+
 ## Hold, transfer, park, consult and merge
 
 In a 1:1 call, from **More (···)**:
@@ -101,6 +103,10 @@ person. Recording and transcription aren't available in these calls.
 
 See [Settings ▸ Calls](Settings#calls) for call forwarding, call groups,
 delegates and ringtones.
+
+![Record a greeting call window (Mic, dial pad, More, Leave) to own voicemail](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-greeting.png)
+
+![Voicemail answer rule with the transfer target picker (Type a name or number)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-vm-transfer.png)
 
 ## Intelligent call delegation
 

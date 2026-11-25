@@ -22,6 +22,8 @@ Microsoft's translations**. OST fetches them at runtime instead.
 layout, as Teams does: the app bar on the right, lists and menus mirrored,
 text right-aligned.
 
+![OST after switching the app language to Arabic (Save and restart): mirrored chat view](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/translations-rtl.png)
+
 ## What happens on first use of a language
 
 1. OST downloads that language's string resources from Microsoft's

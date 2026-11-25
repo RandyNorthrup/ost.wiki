@@ -40,6 +40,8 @@ RTT, Apps) over a list (View, Join info, Settings).
 
 ![Camera ▾ flyout open in a meeting (backgrounds, brightness, soft focus)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-camera.png)
 
+![Mic ▾ flyout open (devices, meter, noise suppression, spatial audio)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-mic.png)
+
 ### Raise and React
 
 - **Raise** puts up your hand: a gold outline and a hand on your tile, and

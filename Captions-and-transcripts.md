@@ -64,3 +64,7 @@ Teams; the speech recognition is Microsoft's, in the meeting.
 - **Language interpretation** with human interpreters: organizers turn on
   **Enable language interpretation** in Meeting options and add the
   interpreters; attendees then pick the language they hear.
+
+![Set up your Interpreter dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-interpreter.png)
+
+![Choose an Interpreter mode dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-interpreter-mode.png)

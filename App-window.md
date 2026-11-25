@@ -33,6 +33,8 @@ content on the right.
 
 ![Close-up of the title bar: back/forward, search box, Settings and more, picture, window buttons](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-titlebar.png)
 
+![OST started with OST_SYSTEM_FRAME=1, showing the desktop's own frame](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-system-frame.png)
+
 ## Settings and more
 
 **Settings and more (···)**, next to your picture, in Teams' order:

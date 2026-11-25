@@ -86,6 +86,8 @@ Teams too.
 
 ![Store See all list with the Filter panel open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-store-filter.png)
 
+![Manage your apps page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-manage.png)
+
 ## Apps OST draws natively
 
 - **People**: your Outlook contacts (see

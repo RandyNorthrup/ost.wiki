@@ -43,6 +43,8 @@ in Teams. **More ▸ Rooms** (or **Rooms** on the toolbar) opens the
 
 ![Breakout rooms settings dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-settings.png)
 
+![Meeting chat's Breakout Rooms tab before the meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-tab.png)
+
 ## For participants
 
 - When rooms open you see "You've been assigned to *room*" (**Join breakout

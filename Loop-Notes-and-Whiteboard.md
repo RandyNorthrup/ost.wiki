@@ -63,3 +63,5 @@ Loop**. The same notes are in the meeting chat and the recap.
   live (see [Sharing and presenting](Sharing-and-presenting#content)).
 
 ![The Whiteboard app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/whiteboard-app.png)
+
+![A meeting chat's Meeting Whiteboard tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/whiteboard-tab.png)

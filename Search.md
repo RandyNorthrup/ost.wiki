@@ -52,6 +52,10 @@ Tabs that don't fit fold into "+N".
 
 ![File results in Grid view](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-files.png)
 
+![Search results, Communities tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-communities.png)
+
+![Share this file dialog opened from a file result](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-share-file.png)
+
 ## Find in chat
 
 **Find in chat** (Ctrl+F, or the magnifier in a chat's header) opens a pane
