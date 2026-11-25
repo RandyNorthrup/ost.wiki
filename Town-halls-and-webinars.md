@@ -46,11 +46,21 @@ The form walks through Teams' three steps:
 - **Save** keeps a draft; **Publish** sends the invitations. **Save as
   template**, **Duplicate** and **Cancel** are in the event's menu.
 
+![Event branding (banner, color) editor](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-branding.png)
+
+![People and e-mails with the e-mail editor open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-emails.png)
+
+![Create event ▸ Town hall template's New event form with Set up experience and options open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-form.png)
+
+![New event form's co-organizer / presenter picker with OST Test 2 suggested](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-people.png)
+
 ### After the event
 
 **Highlights**: the event's recording with AI-generated highlights (pick
 the recording, regenerate, **Download** the video or transcript, choose the
 included content, publish to attendees).
+
+![Discover with My events on (as the invitee)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-myevents.png)
 
 ## Running an event
 
@@ -66,6 +76,8 @@ included content, publish to attendees).
   "*Event* has started." / "has ended." rows.
 - **Town hall apps and Q&A**: the event's **Q&A** and the apps your
   organization allows for town halls (**Add**, **Uninstall**).
+
+![A town hall's Manage apps card with Q&A](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-apps.png)
 
 ## Differences from Teams
 

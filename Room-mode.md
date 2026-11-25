@@ -87,3 +87,5 @@ mode) as Teams does.
 
 **Settings ▸ Devices ▸ Manage devices** lists connected room devices and
 paired Teams phones (see [Devices](Devices)).
+
+![The Cast window: Select a nearby Teams Room / What do you want to cast?](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-cast.png)

@@ -26,6 +26,8 @@ you read is marked read in Teams too.
 What shows in Activity, and what also pops up as a banner, is set in
 **Settings ▸ Notifications and activity** (see [Notifications](Notifications)).
 
+![Activity feed showing app items (Q&A, Planner, bot) with app icons and titles](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-apps.png)
+
 ## Other accounts and orgs
 
 With more than one account on this computer (see
@@ -45,3 +47,7 @@ accounts' unread activity.
 OST in the dark theme:
 
 ![Activity in the dark theme](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-dark.png)
+
+![Activity in other accounts and orgs flyout open from the bottom of the app bar, OST Test 2's account with…](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-hub.png)
+
+![A pinned org's tile in the app bar with its flyout and Tenant settings (Switch / Unpin this org) open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-pinned-org.png)

@@ -120,6 +120,14 @@ for you:
 - **Notifications**: **Display banner for answered calls**.
 - **Make a test call** tries the delegate.
 
+![Settings ▸ Calls › Intelligent call delegation main page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation.png)
+
+![Intelligent call delegation › Follow-ups with Use custom hours](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-followups.png)
+
+![Intelligent call delegation › Custom instructions with an @mention pill](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-instructions.png)
+
+![Intelligent call delegation › Voice and greeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-voice.png)
+
 ## Test call
 
 **Settings ▸ Devices ▸ Make a test call** calls Teams' echo service: record

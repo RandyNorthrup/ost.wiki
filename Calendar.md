@@ -36,6 +36,8 @@ with **Clear filters**.
 
 ![The calendar Filter menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-filter.png)
 
+![Week view with an all-day event, overlapping events and a midnight-crossing event](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-allday.png)
+
 ## The event card
 
 Select an event for its card:
@@ -59,6 +61,8 @@ Select an event for its card:
 **Propose new time** picks a new start and end with a message; the
 organizer sees "*Name* proposed new time" with **Accept the proposed
 time**.
+
+![Edit ▾ (or Cancel ▾) menu on your own recurring test event's card](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-series-edit.png)
 
 ## New meetings
 
@@ -92,6 +96,8 @@ time**.
 ![Live meetings dialog listing a meeting going on now](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-live.png)
 
 ![The Meeting started bar at the top of the calendar with Join](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-started.png)
+
+![Scheduling Assistant view of the scheduling form with attendees' availability](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-scheduling.png)
 
 ## The event page
 
@@ -132,12 +138,36 @@ event form.
 
 ![Your event's page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-own.png)
 
+![Acceptable times dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-acceptable-times.png)
+
+![Event charm picker open on your event page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-charm.png)
+
+![Microsoft Editor Settings dialog from the event description](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-editor-settings.png)
+
+![Email reminder dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-email-reminder.png)
+
+![Event page attendees with Response options menu open (Allow forwarding)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-attendees.png)
+
+![Event page description with the Graphics pane (emoji, stock images) open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-graphics.png)
+
+![Event page Location with Add a room list open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-room.png)
+
+![Event page Time panel with Time suggestions and the Scheduler](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-time.png)
+
+![The event page opened in its own window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-window.png)
+
+![Create new category dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-new-category.png)
+
+![Upload to (OneDrive folder) dialog from the description's attach](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-upload-to.png)
+
 ### Tracking
 
 **Tracking** lists every attendee with their response (Accepted, Declined,
 Tentative, Didn't respond) and counts, with search and sorting, **Copy
 attendee names**, **Copy all tracking information** and **Download as
 CSV**.
+
+![Tracking card on your event page (counts, Download as CSV)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-tracking.png)
 
 ### Invitations
 
@@ -156,3 +186,5 @@ calendar's **Copilot** (**Chat with Copilot**) answers questions such as
 focus time". See [Copilot](Copilot).
 
 See [Meetings](Meetings) for joining and the meeting window.
+
+![Prepare for this meeting card on an upcoming meeting and/or calendar Copilot chat open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-copilot.png)

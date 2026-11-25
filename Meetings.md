@@ -81,6 +81,8 @@ Conferencing for this.
 
 ![Meeting info pane (join link, dial-in)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-info.png)
 
+![An in-call alert in the call window (someone joined, recording started)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-alert.png)
+
 ## Leaving
 
 - **Leave** (Ctrl+Shift+H) leaves the meeting. Its **▾** has **Leave on all
@@ -92,6 +94,8 @@ Conferencing for this.
   the meeting") with **Rejoin** or **Dismiss**.
 
 ![Leave ▾](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-leave.png)
+
+![A call-ended screen (denied / not admitted in time / removed) with Rejoin](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-ended.png)
 
 ## Related pages
 

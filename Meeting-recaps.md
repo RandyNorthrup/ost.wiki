@@ -19,6 +19,10 @@ files, notes and (with Copilot or Intelligent recap) AI notes and tasks.
 
 ![A meeting chat's Recap tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-recap.png)
 
+![Attendance view (with the attendance card) for a test meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-attendance.png)
+
+![A recap card on a meeting-ended row in a test meeting chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-card.png)
+
 ## The recap window
 
 **View recap** opens the recap in its own window:
@@ -39,6 +43,18 @@ files, notes and (with Copilot or Intelligent recap) AI notes and tasks.
   **Manage** (expiration: **Extend by 60 days**, **Remove expiration**);
   **Open Copilot** (with Copilot) to ask about the meeting.
 
+![Attendance opened from the recap window in its own chat window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-attendance-window.png)
+
+![Recap window header with Open in Clipchamp, Manage and Copilot](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-extras.png)
+
+![Recap window Mentions and Notes (Add notes)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-notes.png)
+
+![Share recap access dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-share.png)
+
+![Custom summary template editor](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-template.png)
+
+![The recap window: player, Speakers / Topics / Chapters, Transcript](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recap-window.png)
+
 ## Meeting Recaps app
 
 **Meeting Recaps** (in **View more apps**, or Events ▸ View audio recaps):
@@ -56,3 +72,6 @@ files, notes and (with Copilot or Intelligent recap) AI notes and tasks.
 
 ![Meeting Recaps](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recaps.png)
 
+![Generate audio recap dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recaps-generate.png)
+
+![Meeting Recaps Home with meetings picked for an audio recap](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recaps-pick.png)

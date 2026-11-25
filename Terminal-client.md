@@ -62,6 +62,16 @@ teams-cli tui
 - **Desktop notifications**: a message that @mentions you raises a desktop
   notification.
 
+![The TUI with the debug log pane open (Ctrl+D)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/tui-debug.png)
+
+![The TUI on an empty channel](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/tui-empty.png)
+
+![The TUI's help popup (?) listing all keys](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/tui-help.png)
+
+![The TUI's Ctrl+K search overlay with results](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/tui-search.png)
+
+![A channel in the TUI with a thread expanded, reactions, a mention, formatting and a meeting event](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/tui-thread.png)
+
 ## TUI keys
 
 | Area | Keys | What they do |

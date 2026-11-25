@@ -29,6 +29,8 @@ Teams; the speech recognition is Microsoft's, in the meeting.
 
 ![Captions popped out into their own window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-window.png)
 
+![RTT box in a meeting with text typed, and the other side's RTT text](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-rtt.png)
+
 ## Recording and transcript
 
 - **More ▸ Record** or **Transcribe** asks first, as Teams does: **Choose
