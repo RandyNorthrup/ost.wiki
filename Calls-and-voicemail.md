@@ -88,6 +88,8 @@ encrypted. The call window shows the encryption shield; select it for the
 verification numbers, the same ones Teams shows, to compare with the other
 person. Recording and transcription aren't available in these calls.
 
+![End-to-end encrypted 1:1 call with the shield and verification numbers open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-e2ee.png)
+
 ## Voicemail
 
 - **New voicemail** shows in [Activity](Activity) with the voicemail icon;
@@ -143,8 +145,12 @@ a short message, hear it played back, and see the report (microphone,
 speaker, camera and network, each **Connected** or not), with **Show Device
 Settings** to change devices on the spot.
 
+![Test call report after the echo call (Show Device Settings)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-test-call.png)
+
 ## Call quality survey
 
 With **Settings ▸ Privacy ▸ Ask me about call quality after calls** on,
 OST sometimes asks "How was the call quality?" after a call. See
 [Help and feedback](Help-and-feedback#feedback-from-other-places).
+
+![How was the call quality? survey after a call, Had issues page with reasons](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-call-quality.png)

@@ -119,6 +119,8 @@ A file's **···** (or right-click):
 
 ![A folder's Request files dialog, or its Folder color submenu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-request.png)
 
+![Add to playlist picker for a test video](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-playlist.png)
+
 ## Viewing files
 
 - **Preview** opens Teams' file viewer for pictures, PDFs, video, audio,
@@ -183,6 +185,8 @@ channel's files to attach from.
 Sharing a file in a meeting's chat asks **Share with all participants?**:
 everyone invited to the meeting gets access ("People invited to this
 meeting can edit").
+
+![Share with all participants? dialog when sharing a file into a meeting chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-meeting-share.png)
 
 ## Differences from Teams
 

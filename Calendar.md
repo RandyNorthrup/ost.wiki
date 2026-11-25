@@ -64,6 +64,10 @@ time**.
 
 ![Edit ▾ (or Cancel ▾) menu on your own recurring test event's card](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-series-edit.png)
 
+![Propose new time panel on an invitation](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-propose.png)
+
+![An invitation's card with Accept ▾ (with a message) open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-rsvp.png)
+
 ## New meetings
 
 - **New** (Alt+N) opens Teams' scheduling form: **Add title**, **Add

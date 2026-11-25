@@ -54,6 +54,8 @@ The form walks through Teams' three steps:
 
 ![New event form's co-organizer / presenter picker with OST Test 2 suggested](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-people.png)
 
+![Immersive collections page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-collections.png)
+
 ### After the event
 
 **Highlights**: the event's recording with AI-generated highlights (pick

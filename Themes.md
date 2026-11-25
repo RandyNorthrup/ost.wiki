@@ -45,3 +45,7 @@ Web apps that Teams hosts (Planner, Whiteboard and others) get the theme
 through TeamsJS, as in Teams, and draw it themselves.
 
 ![A chat in the Classic theme (purple title bar)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/theme-classic.png)
+
+![A Loop page (chat Notes or channel Page) in high contrast](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/theme-loop-hc.png)
+
+![The meeting window with new meeting controls in the dark theme](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/theme-nmc-dark.png)

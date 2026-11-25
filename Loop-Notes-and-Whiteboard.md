@@ -17,6 +17,8 @@ does, signed in with your account.
 
 ![A Loop component in a chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-loop.png)
 
+![A Loop paragraph/table being written in the compose box (Discard visible)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-compose.png)
+
 ## Loop pages
 
 - **Notes** in a chat's header is the chat's own Loop page, "Only
@@ -33,6 +35,12 @@ does, signed in with your account.
 ![A chat's Notes tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-notes.png)
 
 ![A channel's Page tab (Loop page)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-page.png)
+
+![See who has access popover on a Loop page or component](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-access.png)
+
+![Add an existing page dialog (+ ▸ Existing page)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-existing.png)
+
+![Loop formatting toolbar open in a page with a nested component](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-format.png)
 
 ## OneNote
 

@@ -60,6 +60,8 @@ where Teams does and draws the rest natively.
 
 ![Copilot in a meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-meeting.png)
 
+![Test call window with Copilot](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-test-call.png)
+
 ## Elsewhere
 
 - Calendar: **Prepare for this meeting** and calendar Copilot (see

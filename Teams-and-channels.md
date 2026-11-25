@@ -91,6 +91,10 @@ actions (see [Chat messages](Chat-messages#the-message-menu)).
 
 ![A live channel meeting post with Join](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-post.png)
 
+![A scheduled channel meeting's calendar card in a post](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-card.png)
+
+![A post with an inline picture](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-post-picture.png)
+
 ## Threads channels
 
 A channel with the **Threads** layout reads like a chat, in its

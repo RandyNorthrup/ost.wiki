@@ -45,6 +45,8 @@ How banners behave:
 
 ![Compact banners in the top-left corner after changing Position and Size](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-position.png)
 
+![OST's notification shown by GNOME's own notifications (or with OST_SYSTEM_NOTIFICATIONS=1)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-system.png)
+
 ## Where banners appear
 
 | Desktop | Banners |

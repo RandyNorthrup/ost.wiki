@@ -71,6 +71,8 @@ Sent clips play inline in the chat; see
 
 ![Recorder review step with Trim / Split / Music](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/clip-review.png)
 
+![Draw on the recorder bar during screen recording](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/clip-draw.png)
+
 ## Differences from Teams
 
 Teams offers the Snapchat and Maybelline third-party filter apps; OST

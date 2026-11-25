@@ -50,6 +50,8 @@ Teams; the speech recognition is Microsoft's, in the meeting.
 
 ![Start recording and transcription dialog (Choose what to record, Spoken language)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-record.png)
 
+![End-to-end encrypted 1:1 call's More menu with Record/Transcribe unavailable](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-e2ee.png)
+
 ## Interpretation
 
 - **Interpreter** (AI interpretation; with Copilot or your organization's

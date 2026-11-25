@@ -41,6 +41,8 @@ shows under their name in the chat header.
 
 ![Full profile Overview with Show more contact information expanded (OST Test 2)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/profile-more.png)
 
+![A 1:1 chat with OST Test 2 whose status message shows under the name in the header](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/profile-header-status.png)
+
 ## Pictures
 
 Everyone's profile photo comes from Microsoft 365, refreshed daily (cached

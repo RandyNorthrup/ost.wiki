@@ -47,6 +47,8 @@ Accessibility** (see [Settings](Settings#accessibility)).
 
 ![Settings ▸ Accessibility TTY card after turning it on: "Changes will be applied for your next call"](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/a11y-tty.png)
 
+![Meeting window in Sign language view with ost-test1 as Signer and OST Test 2 as Interpreter pinned, signer…](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/a11y-sign-language.png)
+
 ## Reading
 
 - **Immersive Reader** (a message's **··· ▸ More actions ▸ Immersive

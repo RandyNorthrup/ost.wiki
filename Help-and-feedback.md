@@ -29,6 +29,8 @@ apps**, opens the Help window.
 
 ![Help window header's More Help actions (···) menu open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/help-menu.png)
 
+![Help opened from a meeting's More ▸ Help](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/help-meeting.png)
+
 ## Feedback
 
 **Settings and more ▸ Feedback ▸** has Teams' three items:

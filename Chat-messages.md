@@ -266,6 +266,8 @@ top.
 
 ![Share conversation over email](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-outlook.png)
 
+![A translated message ("Translated from …") with the Translation submenu open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-translate.png)
+
 ## Cards and previews
 
 - **File cards**: the file's icon, name and place, **Share**, **···**
@@ -312,6 +314,12 @@ channels), OST shows Teams' suggestions under an incoming message:
 - **Suggested reply feedback**: "Help us improve our suggestions" opens a
   public issue on OST's GitHub that you review and submit.
 
+![Suggested reply chips under an incoming message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-suggested.png)
+
+![Suggested reply feedback dialog (Help us improve our suggestions)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-suggested-feedback.png)
+
+![Workflows dialog opened from a suggestion](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-workflows.png)
+
 ## Video clips
 
 A video clip (see [Video effects and clips](Video-effects-and-clips#video-clip-recorder))
@@ -320,3 +328,7 @@ play and pause, skip, volume, **Playback options** (speed, captions,
 quality), full screen, and **Options ▸ Download video**. Your own clips
 have **Re-upload video clip** and **Remove video clip**; **Reply with a
 video clip** records an answer.
+
+![A video clip card in a chat (poster, length)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-clip.png)
+
+![A video clip playing inline with Playback options open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-clip-player.png)

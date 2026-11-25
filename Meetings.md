@@ -85,6 +85,8 @@ Conferencing for this.
 
 ![An in-call alert in the call window (someone joined, recording started)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-alert.png)
 
+!["You're muted" notice in a meeting while speaking with the mic off](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/a11y-muted.png)
+
 ## Leaving
 
 - **Leave** (Ctrl+Shift+H) leaves the meeting. Its **▾** has **Leave on all

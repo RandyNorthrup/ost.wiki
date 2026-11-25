@@ -51,6 +51,8 @@ Use a separate profile for the room account (`OST_PROFILE=room`), see
 
 ![The room's meeting window after accepting a proximity invite](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-meeting.png)
 
+![About to leave meeting ... dialog on the room (Leave now / Snooze)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-auto-exit.png)
+
 ## Settings
 
 | Variable | Effect |

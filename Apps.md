@@ -128,6 +128,8 @@ signed in with your account:
 
 ![Workflows app open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-workflows.png)
 
+![An app's task module dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-task-module.png)
+
 ## Tabs
 
 **+** (**Add a tab**) next to a chat's or channel's tabs. In a channel it
@@ -148,6 +150,10 @@ list** and **Apps**; in chats it opens the app picker at once.
 ![Add a tab: channel + menu (New page … Apps) or the Add an app picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-add-tab.png)
 
 ![An app tab popped out into its own window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-tab-window.png)
+
+![Lists (or SharePoint) tab after + ▸ New list](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-lists-tab.png)
+
+![Website tab configuration dialog (Tab name, URL)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-website-tab.png)
 
 ## Apps in conversations
 

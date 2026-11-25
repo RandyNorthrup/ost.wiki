@@ -28,6 +28,8 @@ What shows in Activity, and what also pops up as a banner, is set in
 
 ![Activity feed showing app items (Q&A, Planner, bot) with app icons and titles](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-apps.png)
 
+![Activity with Filter open and @Mentions selected (feed filtered), or the type-to-filter box with text](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-filter.png)
+
 ## Other accounts and orgs
 
 With more than one account on this computer (see
