@@ -11,9 +11,26 @@ Every [release](https://github.com/RandyNorthrup/ost/releases/latest) has:
 
 Arch Linux packages on the AUR are coming soon.
 
+## OST 0.2.1
+
+The current release is [0.2.1](https://github.com/RandyNorthrup/ost/releases/tag/v0.2.1)
+(November 25, 2026). Its files:
+
+| System | Desktop app | Terminal client (optional) |
+| --- | --- | --- |
+| Ubuntu 26.04 | [`ost-desktop_0.2.1-1.ubuntu26.04_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop_0.2.1-1.ubuntu26.04_amd64.deb) | [`teams-cli_0.2.1-1.ubuntu26.04_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli_0.2.1-1.ubuntu26.04_amd64.deb) |
+| Debian testing (forky) | [`ost-desktop_0.2.1-1.debian.forky_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop_0.2.1-1.debian.forky_amd64.deb) | [`teams-cli_0.2.1-1.debian.forky_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli_0.2.1-1.debian.forky_amd64.deb) |
+| Fedora 45 | [`ost-desktop-0.2.1-1.fc45.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop-0.2.1-1.fc45.x86_64.rpm) | [`teams-cli-0.2.1-1.fc45.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli-0.2.1-1.fc45.x86_64.rpm) |
+| openSUSE Tumbleweed | [`ost-desktop-0.2.1-1.suse.tw.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop-0.2.1-1.suse.tw.x86_64.rpm) | [`teams-cli-0.2.1-1.suse.tw.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli-0.2.1-1.suse.tw.x86_64.rpm) |
+| Any distribution with Flatpak | [`OST-0.2.1-x86_64.flatpak`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/OST-0.2.1-x86_64.flatpak) | |
+| Any distribution (glibc 2.43+) | [`OST-0.2.1-x86_64.AppImage`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/OST-0.2.1-x86_64.AppImage), or [`ost-0.2.1-linux-x86_64.tar.gz`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-0.2.1-linux-x86_64.tar.gz) with the install scripts | in the AppImage |
+
+Checksums: [`SHA256SUMS`](https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/SHA256SUMS).
+
 Each one has the desktop app `ost-desktop` (menu entry **OST**) and the
 terminal client `teams-cli`. The .deb and .rpm packages put `teams-cli` in
-its own package. Check your download against the release's `SHA256SUMS`:
+its own package. Check your download against the release's `SHA256SUMS`
+(in the folder you downloaded to):
 
 ```bash
 sha256sum -c SHA256SUMS --ignore-missing
@@ -38,11 +55,16 @@ sha256sum -c SHA256SUMS --ignore-missing
 ## Ubuntu 26.04 and Debian testing (.deb)
 
 Download the files for your system: `….ubuntu26.04_amd64.deb` for Ubuntu
-26.04, `….debian.forky_amd64.deb` for Debian testing (forky). Then:
+26.04, `….debian.forky_amd64.deb` for Debian testing (forky). For example,
+for 0.2.1 on Ubuntu 26.04:
 
 ```bash
-sudo apt install ./ost-desktop_*.ubuntu26.04_amd64.deb ./teams-cli_*.ubuntu26.04_amd64.deb
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop_0.2.1-1.ubuntu26.04_amd64.deb \
+     https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli_0.2.1-1.ubuntu26.04_amd64.deb
+sudo apt install ./ost-desktop_0.2.1-1.ubuntu26.04_amd64.deb ./teams-cli_0.2.1-1.ubuntu26.04_amd64.deb
 ```
+
+On Debian testing, use `debian.forky` in place of `ubuntu26.04`.
 
 (`teams-cli` is optional.) apt installs Qt 6, QtWebEngine, FFmpeg and the
 rest from your distribution. Start **OST** from your app menu, or run
@@ -62,12 +84,17 @@ release's package, or [[build from source|Building-from-source]].
 
 ## Fedora 45 and openSUSE Tumbleweed (.rpm)
 
+For example, for 0.2.1:
+
 ```bash
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop-0.2.1-1.fc45.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli-0.2.1-1.fc45.x86_64.rpm            # Fedora
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-desktop-0.2.1-1.suse.tw.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/teams-cli-0.2.1-1.suse.tw.x86_64.rpm      # openSUSE
 sudo dnf install ./ost-desktop-*.fc45.x86_64.rpm ./teams-cli-*.fc45.x86_64.rpm                              # Fedora
 sudo zypper install --allow-unsigned-rpm ./ost-desktop-*.suse.tw.x86_64.rpm ./teams-cli-*.suse.tw.x86_64.rpm  # openSUSE
 ```
 
-The files are the same as for the .deb. Fedora's and openSUSE's own FFmpeg
+The packages aren't signed, so zypper needs `--allow-unsigned-rpm`; check
+them against `SHA256SUMS` first. The files are the same as for the .deb. Fedora's and openSUSE's own FFmpeg
 leave out some patented codecs. If a video clip or a video background
 doesn't play, install the full FFmpeg from
 [RPM Fusion](https://rpmfusion.org/Howto/Multimedia) (Fedora) or Packman
@@ -81,7 +108,8 @@ distribution with Flatpak. It runs sandboxed on the KDE runtime, which
 
 ```bash
 flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ./OST-<version>-x86_64.flatpak
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/OST-0.2.1-x86_64.flatpak
+flatpak install --user ./OST-0.2.1-x86_64.flatpak
 flatpak run io.github.RandyNorthrup.ost
 ```
 
@@ -122,6 +150,7 @@ processing library inside. It needs **glibc 2.43 or newer**. Download
 `OST-<version>-x86_64.AppImage` and run it:
 
 ```bash
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/OST-0.2.1-x86_64.AppImage
 chmod +x OST-*-x86_64.AppImage
 ./OST-*-x86_64.AppImage
 ```
@@ -136,6 +165,7 @@ The release's `ost-<version>-linux-x86_64.tar.gz` holds the same AppImage
 with the install scripts:
 
 ```bash
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.2.1/ost-0.2.1-linux-x86_64.tar.gz
 tar xf ost-*-linux-x86_64.tar.gz
 cd ost-*-linux-x86_64
 sh packaging/install-user.sh ./OST-*-x86_64.AppImage
@@ -189,7 +219,9 @@ Wayland, OST uses the desktop's notifications. See [[Notifications]].
 **Settings ▸ About OST** checks for a newer release on GitHub, soon after
 OST starts and then daily. When one is out, it shows **Update now**, which
 opens the release page. Install the new package the same way, or replace
-the AppImage. Your settings and sign-in are kept.
+the AppImage. Your settings and sign-in are kept. Users of 0.2.0's AppImage
+can update by running 0.2.1's `install-user.sh`, which also replaces the old
+`ost-desktop` menu entry and icon.
 
 ## Uninstalling
 
