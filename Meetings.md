@@ -56,6 +56,10 @@ Conferencing for this.
   ("External bots might record or transcribe your meeting…"), with **This
   isn't a bot**.
 
+![OST Test 2 waiting in the lobby of ost-test1's meeting ("Someone will let you in shortly")](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby.png)
+
+![Organizer's Waiting in the lobby toast with Admit / Deny / View Lobby](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby-toast.png)
+
 ## In the meeting
 
 - **The stage**: a gallery of video tiles (names, mute state, raised

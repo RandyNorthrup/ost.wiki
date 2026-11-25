@@ -81,6 +81,8 @@ intelligent**, **More protected**, **More engaging**) and **Start your free
 benefits**, and the dialog the days left, tips and **Cancel trial**. Requesting a license opens
 Microsoft 365's request page in your browser.
 
+![Teams Premium dialog (trial state)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-premium.png)
+
 ## Other windows
 
 OST opens Teams' pop-out windows, each with its own small title bar (and

@@ -27,6 +27,10 @@ Teams too.
 
 ![View more apps](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/more-apps.png)
 
+![Close-up of the app bar with pinned apps, View more apps and Store (Show app names on)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-bar.png)
+
+![Customize app bar flyout/dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-customize.png)
+
 ## App details and sharing
 
 - **About** opens the app's details: **Details** (description, **Created
@@ -44,6 +48,12 @@ Teams too.
 - An app's permissions (camera, microphone, location, notifications and
   others) open in the **App permissions** dialog; Settings ▸ App
   permissions has the same switches for every app.
+
+![About this bot dialog for a notification-only bot](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-about-bot.png)
+
+![An app's About / details dialog (Details tab)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-details.png)
+
+![App permissions dialog for an app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-permissions.png)
 
 ## The Store
 
@@ -67,6 +77,12 @@ Teams too.
 - **Manage your apps**: **Installed apps** with search and sort, **Recently
   used**, **View details**, **Copy link**, **Remove**, **Upload an app** and
   **Submit an app to your org**.
+
+![An app's page in the Store with Add](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-store-app.png)
+
+![Store Devices with a device's details or Your cart open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-store-devices.png)
+
+![Store See all list with the Filter panel open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-store-filter.png)
 
 ## Apps OST draws natively
 
@@ -103,6 +119,10 @@ signed in with your account:
   over the window.
 - **Web app windows**: pages an app opens in a new window show in an OST
   window with the page title.
+
+![Shifts (or Clipchamp) open in OST](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-shifts.png)
+
+![Workflows app open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-workflows.png)
 
 ## Tabs
 

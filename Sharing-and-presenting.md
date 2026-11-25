@@ -69,3 +69,6 @@ without the picker.
 
 ![Whiteboard in a meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-whiteboard.png)
 
+![Excel Live on the stage](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-excel.png)
+
+![PowerPoint Live presenter view with a test deck](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-ppt.png)

@@ -33,6 +33,16 @@ in Teams. **More ▸ Rooms** (or **Rooms** on the toolbar) opens the
 
 ![Assign participants](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-assign.png)
 
+![Make an announcement dialog (or Rename)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-announce.png)
+
+![Import CSV file to assign participants dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-csv.png)
+
+![Organizer inside a room with the main meeting's held window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-held.png)
+
+![Breakout rooms pane with rooms open and people in them](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-open.png)
+
+![Breakout rooms settings dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-settings.png)
+
 ## For participants
 
 - When rooms open you see "You've been assigned to *room*" (**Join breakout
@@ -46,6 +56,8 @@ in Teams. **More ▸ Rooms** (or **Rooms** on the toolbar) opens the
 - If a room can't be joined ("The room isn't open yet, or you might have
   been assigned to a different one."), OST shows Teams' retry screen with
   **Rejoin**.
+
+!["You've been assigned to …" Join breakout room? alert for OST Test 2](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/breakout-invite.png)
 
 ## Differences from Teams
 

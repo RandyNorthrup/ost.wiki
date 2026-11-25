@@ -55,3 +55,5 @@ Loop**. The same notes are in the meeting chat and the recap.
 - A meeting's **Meeting Whiteboard** tab (in the meeting chat) is the
   board shared in that meeting; **Share ▸ Microsoft Whiteboard** shares it
   live (see [Sharing and presenting](Sharing-and-presenting#content)).
+
+![The Whiteboard app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/whiteboard-app.png)

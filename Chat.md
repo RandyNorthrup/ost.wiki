@@ -113,6 +113,8 @@ The others see that you left.
 
 ![Reordering a chat with Start reordering](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-reorder.png)
 
+![Chat ▸ Quick views ▸ Saved with a saved message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-saved.png)
+
 ## New chat
 
 **New chat** (the pen at the top of the list, Ctrl+N) opens the new chat
@@ -192,6 +194,8 @@ conversation**, which stops the bot messaging you; **Unblock bot
 conversation** undoes it (see [Apps](Apps#the-app-bar)).
 
 ![A group chat's header with the Meet now ▾ menu open and the rename pencil showing](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-group-header.png)
+
+![An app bar tile's right-click menu (Open in new window, About, Share app, Move up/down, Unpin, Customize…](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-bar-menu.png)
 
 ## Pop-out chats
 

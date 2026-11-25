@@ -51,6 +51,10 @@ viewer.
 - **Switch view options**: **List**, **Compact List** or **Tiles**.
 - **Details** (Open the details pane).
 
+![OneDrive Create or upload menu open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-create.png)
+
+![OneDrive My files with the Sort ▾ menu open (and the view switch visible)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-sort.png)
+
 ### Columns and filters
 
 - A column header's menu sorts (**A to Z**, **Newer to older**, **Smaller to
@@ -60,6 +64,10 @@ viewer.
   months, In the last year) and **Modified By** (people, with search);
   **Clear all** removes the filter.
 
+![A column header's menu with Column settings (Widen column, Narrow column) open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-columns.png)
+
+![Filter by Modified By pane open on My files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-filter-by.png)
+
 ### Selecting files
 
 Select a row's circle (or Ctrl-click rows) for the **selection bar**:
@@ -67,6 +75,8 @@ Select a row's circle (or Ctrl-click rows) for the **selection bar**:
 to**, **Rename** and more for one item, fewer for several; "*N*
 selected" and **Clear selection**. Several items, or a folder, download as
 one zip file.
+
+![Two files selected in My files with the selection bar](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-selection.png)
 
 ## Item actions
 
@@ -105,6 +115,10 @@ A file's **···** (or right-click):
 
 ![Teams' sharing dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-share.png)
 
+![Move to picker (places, search, New folder, person filter) for a test file](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-move.png)
+
+![A folder's Request files dialog, or its Folder color submenu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-request.png)
+
 ## Viewing files
 
 - **Preview** opens Teams' file viewer for pictures, PDFs, video, audio,
@@ -128,6 +142,10 @@ A file's **···** (or right-click):
 ![Version history](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-versions.png)
 
 ![The Details pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-details.png)
+
+![A Word test document opened in Office for the web inside OST](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-office.png)
+
+![A PDF or picture from a chat message's file card opened in OST's viewer](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-viewer.png)
 
 ## Files in chats and channels
 
@@ -155,6 +173,10 @@ attached as links with **Link settings** (who can open them).
 
 **Browse Teams and Channels** lists your teams and channels and opens a
 channel's files to attach from.
+
+![Attach ▸ Browse Teams and Channels with a channel's files listed](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-picker-channels.png)
+
+![Cloud file picker on Media in the Timeline or Waterfall layout](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-picker-media.png)
 
 ## Files in meetings
 

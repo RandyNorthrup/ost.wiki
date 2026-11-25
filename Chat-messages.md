@@ -128,6 +128,10 @@ bot**, **Manage your apps**).
 
 ![A pasted picture in the compose box](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-paste-picture.png)
 
+![Attach (paper clip) menu open with Recent cloud files and the menu items](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-attach.png)
+
+![An attached cloud file card in the compose box with its Link settings open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-link-settings.png)
+
 ### Delivery options and scheduling
 
 - **Set delivery options** (the exclamation mark): **Standard**,
@@ -306,4 +310,3 @@ play and pause, skip, volume, **Playback options** (speed, captions,
 quality), full screen, and **Options ▸ Download video**. Your own clips
 have **Re-upload video clip** and **Remove video clip**; **Reply with a
 video clip** records an answer.
-
