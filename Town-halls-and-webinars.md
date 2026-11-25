@@ -62,6 +62,8 @@ included content, publish to attendees).
 
 ![Discover with My events on (as the invitee)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-myevents.png)
 
+![An event's Highlights tab with the player](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-highlights.png)
+
 ## Running an event
 
 - **Green room**: organizers and presenters join before attendees, with
@@ -78,6 +80,14 @@ included content, publish to attendees).
   organization allows for town halls (**Add**, **Uninstall**).
 
 ![A town hall's Manage apps card with Q&A](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-apps.png)
+
+![Town hall attendee view (stream player) as OST Test 2](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-attendee.png)
+
+![The event group chat with its title, join line and started/ended rows](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-chat.png)
+
+![Green room with the stage preview and recording notice](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-green-room.png)
+
+![A webinar in progress](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/events-webinar.png)
 
 ## Differences from Teams
 

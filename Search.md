@@ -68,3 +68,5 @@ links shared in that chat.
   window) has **Find in post** in its **···**.
 
 ![Find in chat pane open (Ctrl+F) with a keyword, results and the Date filter open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-find.png)
+
+![Find in post in a post/thread window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-find-post.png)

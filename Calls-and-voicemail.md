@@ -49,6 +49,8 @@ screen sharing, encrypted (SRTP) as Teams' are. For meetings, see
 
 ![A 1:1 call with video](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-1to1.png)
 
+![A group call started from a group chat (three people)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-group.png)
+
 ## Hold, transfer, park, consult and merge
 
 In a 1:1 call, from **More (···)**:

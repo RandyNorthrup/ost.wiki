@@ -32,6 +32,8 @@ does, signed in with your account.
 
 ![A chat's Notes tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-notes.png)
 
+![A channel's Page tab (Loop page)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-page.png)
+
 ## OneNote
 
 - A channel's **Notes** tab (in teams that have one) is the team's OneNote
@@ -39,6 +41,10 @@ does, signed in with your account.
   read and edit its pages in place.
 - The **OneNote** app (in **View more apps**) opens your notebooks: read,
   create and edit pages.
+
+![The OneNote app with a notebook page open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/onenote-app.png)
+
+![A channel's OneNote Notes tab with a page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/onenote-tab.png)
 
 ## Meeting notes
 

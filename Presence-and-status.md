@@ -52,6 +52,10 @@ Where your organization uses work location (Microsoft Places):
 
 ![Profile flyout's Set work location submenu (Office / Remote, Clear work location)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-work-location.png)
 
+![Why set my work location automatically? dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-auto-location.png)
+
+![The work location first-run banner (or check-out banner) at the top of the window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-wl-banner.png)
+
 ## Out of office
 
 **Schedule out of office** opens the out of office page (also Settings ▸

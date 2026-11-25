@@ -41,6 +41,10 @@ How banners behave:
   in Activity** or **Off**. Channel posts notify only when they mention you,
   unless you change a channel's notifications.
 
+![An @mention banner](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-mention.png)
+
+![Compact banners in the top-left corner after changing Position and Size](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-position.png)
+
 ## Where banners appear
 
 | Desktop | Banners |

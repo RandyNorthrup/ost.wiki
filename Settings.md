@@ -453,3 +453,5 @@ Your status, status message, work location and accounts are under your
 picture, not in Settings; see [Presence and status](Presence-and-status).
 
 ![Settings with "pri" typed in Find in Settings, the page list narrowed to Privacy](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-find.png)
+
+![Voice capture dialog (Create your voice profile) before Start voice capture: mic picker and the text to read](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/recognition-voice.png)

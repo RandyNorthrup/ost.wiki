@@ -17,6 +17,8 @@ where Teams does and draws the rest natively.
 
 ![The Copilot app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-app.png)
 
+![Title bar search box focused showing "Look for people, messages, files and more or ask Copilot"](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-search.png)
+
 ## In chats and channels
 
 - **Open Copilot** (Alt+C) in a chat's, channel's or thread's header opens
@@ -39,6 +41,10 @@ where Teams does and draws the rest natively.
 ![Copilot beside a chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-chat.png)
 
 ![Write with Copilot: a Rewrite result](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-write.png)
+
+![Write with Copilot open on a sent message's edit box](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-edit.png)
+
+![Copilot history pane from a post's ··· ▸ View Copilot history](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-history.png)
 
 ## In meetings and calls
 

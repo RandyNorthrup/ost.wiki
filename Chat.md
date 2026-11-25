@@ -115,6 +115,8 @@ The others see that you left.
 
 ![Chat ▸ Quick views ▸ Saved with a saved message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-saved.png)
 
+![Close-up of the chat list: group chats with split-circle member pictures, a generated name, photos, team…](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-list-avatars.png)
+
 ## New chat
 
 **New chat** (the pen at the top of the list, Ctrl+N) opens the new chat

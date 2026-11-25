@@ -289,6 +289,14 @@ top.
 
 ![An app link card](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-app-card.png)
 
+![An adaptive card from a bot or workflow with buttons and the response bar](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-adaptive.png)
+
+![A hero, list or connector card in a message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-hero.png)
+
+![A Polls card with votes / results](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-poll.png)
+
+![A shared app card (AppCardFooter) in a chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-shared-app.png)
+
 ## Suggested replies
 
 With **Show suggested replies in chat** on (Settings ▸ Chats and

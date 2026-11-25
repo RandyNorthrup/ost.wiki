@@ -55,6 +55,8 @@ Teams too.
 
 ![App permissions dialog for an app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-permissions.png)
 
+![Share app form with a test chat picked](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-share.png)
+
 ## The Store
 
 **Store** is your organization's Teams app catalog, as Teams shows it.
@@ -140,6 +142,10 @@ list** and **Apps**; in chats it opens the app picker at once.
   tab. **Settings** in the tab's menu opens the configuration again.
 - App tabs run inside OST; **Open tab in new window** pops one out into its
   own window.
+
+![Add a tab: channel + menu (New page … Apps) or the Add an app picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-add-tab.png)
+
+![An app tab popped out into its own window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-tab-window.png)
 
 ## Apps in conversations
 

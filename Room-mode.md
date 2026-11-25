@@ -47,6 +47,10 @@ Use a separate profile for the room account (`OST_PROFILE=room`), see
 
 ![Incoming call on the room's home screen (Accept / Decline)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-incoming.png)
 
+![The room showing live captions (turned on from the Room Remote)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-captions.png)
+
+![The room's meeting window after accepting a proximity invite](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-meeting.png)
+
 ## Settings
 
 | Variable | Effect |
