@@ -4,18 +4,45 @@
 - [[Installation]]
 - [[Building from source|Building-from-source]]
 - [[First sign-in|First-sign-in]]
+- [[The app window|App-window]]
 
 **Feature tour**
+
+*Chat and channels*
 - [[Chat]]
+- [[Chat messages|Chat-messages]]
 - [[Teams and channels|Teams-and-channels]]
 - [[Activity]]
+- [[Search]]
+- [[Notifications]]
+- [[Copilot]]
+
+*Meetings and calls*
 - [[Calendar]]
 - [[Calls and meetings|Calls-and-meetings]]
+- [[Calls and voicemail|Calls-and-voicemail]]
+- [[Meetings]]
+- [[Meeting controls|Meeting-controls]]
+- [[Sharing and presenting|Sharing-and-presenting]]
+- [[Captions and transcripts|Captions-and-transcripts]]
+- [[Breakout rooms|Breakout-rooms]]
+- [[Town halls and webinars|Town-halls-and-webinars]]
+- [[Meeting recaps|Meeting-recaps]]
+- [[Video effects and clips|Video-effects-and-clips]]
+- [[Room mode|Room-mode]]
+
+*Apps and files*
 - [[Files]]
 - [[Apps]]
+- [[Loop, Notes and Whiteboard|Loop-Notes-and-Whiteboard]]
+
+*You and settings*
 - [[Settings]]
-- [[Notifications]]
-- [[Room mode|Room-mode]]
+- [[Presence and status|Presence-and-status]]
+- [[People and profile cards|People-and-profile-cards]]
+- [[Devices]]
+- [[Themes]]
+- [[Accessibility]]
 - [[Terminal client|Terminal-client]]
 
 **Reference**
@@ -23,9 +50,11 @@
 - [[Configuration and environment variables|Configuration]]
 - [[Bluetooth headsets|Bluetooth-headsets]]
 - [[Translations]]
+- [[Privacy and data|Privacy-and-data]]
 - [[Differences from Teams|Differences-from-Teams]]
 
 **Help**
+- [[Help and feedback|Help-and-feedback]]
 - [[Troubleshooting]]
 - [[FAQ]]
 - [[Contributing]]

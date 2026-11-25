@@ -10,12 +10,17 @@ Microsoft's translations**. OST fetches them at runtime instead.
 **Settings ▸ General ▸ Language and regional formats**:
 
 - **Follow OS settings** (on by default) uses your desktop's language and
-  formats.
-- Turn it off to pick an **App language** (any of Teams' languages,
-  including right-to-left ones such as Arabic and Hebrew), a **Date format**
-  and a **Time format**.
+  formats (**Manage OS settings** opens your desktop's settings).
+- Turn it off to pick an **App language** (any of Teams' languages), a
+  **Date format** and a **Time format**.
 - **Save and restart** applies a new language; date and time formats apply
   at once.
+
+![Settings ▸ General ▸ Language and regional formats](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-language.png)
+
+**Right-to-left languages** (Arabic, Hebrew and others) mirror the whole
+layout, as Teams does: the app bar on the right, lists and menus mirrored,
+text right-aligned.
 
 ## What happens on first use of a language
 
@@ -24,12 +29,18 @@ Microsoft's translations**. OST fetches them at runtime instead.
    to one Teams build.
 2. It also downloads the string tables of the parts Teams loads from other
    bundles (OneDrive, the video recorders, the Stream player, Outlook's
-   calendar, Planner, the profile card, the Events app).
+   calendar, Planner, the profile card, the Events app, meeting options,
+   and the Teams Rooms remote). Each bundle's wording is used only on that
+   bundle's screens, as in Teams.
 3. It builds a catalog of only the strings OST uses, on your computer,
    and keeps it in `~/.cache/ost/i18n/<language>.json`.
 
 Until the catalog is there (for example while offline), OST shows
 English. Delete the cache folder to make OST fetch the language again.
+
+Names OST makes up the way Teams does follow the language too: an unnamed
+group chat's generated name ("A, B and C", "+N") uses the app language's
+list format.
 
 Large models are handled the same way: voice isolation's model, for
 example, is downloaded to `~/.cache/ost/models/` the first time it's

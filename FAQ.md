@@ -62,7 +62,23 @@ AI-generated submissions. See [[Installation]], or
 Yes: 1:1 and group calls with audio and video, meetings with Teams'
 meeting controls, screen and window sharing, live captions, breakout rooms,
 recordings and recaps, raise hand, reactions and more. See
-[[Calls and meetings|Calls-and-meetings]].
+[[Calls and voicemail|Calls-and-voicemail]] and [[Meetings]].
+
+### Can I use Teams Premium, Copilot or Teams Phone features?
+
+Yes, when your account has the license, exactly as in Teams: OST shows
+Copilot everywhere Teams does with a Microsoft 365 Copilot license, Teams
+Premium features (such as translated captions) with Teams Premium, and
+phone numbers, call forwarding to numbers, call groups and delegates with
+Teams Phone. Without the license they don't show. See [[Copilot]] and
+[[Differences from Teams|Differences-from-Teams]].
+
+### Can I run two accounts at once?
+
+Yes. Select your picture ▸ **Add another account**; each account runs as
+its own profile in its own window, side by side, and **Activity in other
+accounts and orgs** shows the other accounts' activity. See
+[Configuration](Configuration#several-accounts).
 
 ### Why does OST show English after I picked another language?
 

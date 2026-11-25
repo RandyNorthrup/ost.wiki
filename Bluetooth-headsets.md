@@ -41,6 +41,14 @@ user's PipeWire gateway can see OST's calls or answer and end them;
 NetworkManager, GeoClue and other services see a ModemManager without
 modems.
 
+## In a call
+
+With the setup done, the headset rings for an incoming OST call. Its call
+button answers, rejects while ringing (where the headset has that
+gesture) and ends the call; mute and unmute work from the headset and from
+OST alike, each following the other. Only your own user's
+PipeWire can see or end OST's calls; other users and services can't.
+
 ## Undo it
 
 ```bash

@@ -17,8 +17,10 @@ section. The most common problems:
 - The AppImage can't mount itself (an error about FUSE or `fusermount3`):
   install your distribution's `fuse3` package, or run it with
   `--appimage-extract-and-run`.
-- The log is in `~/.local/state/ost/ost-desktop.log`. `RUST_LOG=info
-  ost-desktop` prints more.
+- The log is in `~/.local/state/ost/ost-desktop.log`
+  (`ost-desktop-<profile>.log` for other profiles). `RUST_LOG=info
+  ost-desktop` prints more, and **Settings ▸ Privacy ▸ Extended
+  diagnostics data** keeps a longer log.
 - Launching OST while it already runs brings the running window to the
   front instead of starting a second copy. If it's hidden in the system
   tray, use the tray icon.
@@ -34,6 +36,11 @@ section. The most common problems:
   clients, sign-in fails with Microsoft's message about it; only your IT
   admin can change that.
 - See [[First sign-in|First-sign-in]].
+- `teams-cli login` says the profile uses OST desktop's browser sign-in and
+  exits: that's on purpose, so the desktop's embedded apps keep working.
+  Run `ost-desktop` to sign in again, or `teams-cli login --device-code`
+  to switch the profile to a device-code sign-in (see
+  [[Terminal client|Terminal-client]]).
 
 ## No sound, wrong microphone, no camera
 

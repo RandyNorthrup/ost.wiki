@@ -1,45 +1,168 @@
 # Files
 
+OST shows your files the way Teams does: the **OneDrive** app, the files
+shared in chats and channels, the cloud file picker, and Teams' file
+viewer.
+
 ## OneDrive
 
-**OneDrive** in the app bar is Teams' OneDrive app:
+**OneDrive** in the app bar is Teams' OneDrive app. The left pane has
+**Home**, **My files**, **Shared**, **Favorites**, **Libraries** and
+**Recycle bin**, then **Browse files by** **People**, **Meetings** and
+**Media**, and **Quick access**.
+
+![OneDrive Home](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-home.png)
+
+- **Home**: your recent files (**Opened**, **Shared**, **Favorites**
+  filters).
+- **My files**: your OneDrive. Each row has a selection circle, the file's
+  icon and name, **Share**, **Show more actions for this item (···)**, a
+  favorite star, **Modified**, **Modified By**, **File size**, **Sharing**
+  and **Activity**. Your **Shortcuts** to shared folders and libraries are
+  listed with your folders.
+- **Shared**: **Shared with you** and shared by you.
+- **Favorites**: files you starred.
+- **Libraries**: your teams' SharePoint document libraries; **Quick
+  access** lists the libraries you opened, and **Pin to Quick access**
+  keeps one there.
+- **Recycle bin**: deleted files with **Date deleted**, **Deleted by** and
+  **Original location**; **Restore** or **Delete permanently**.
+- **Browse files by**: **People** (files from a person), **Meetings**
+  (files and recordings from your meetings) and **Media** (your photos and
+  videos).
 
 ![OneDrive's My files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/onedrive.png)
 
-- **Home** (recent files), **My files**, **Shared** (with you and by you),
-  **Favorites**, **Libraries** (your teams' SharePoint document libraries)
-  and the **Recycle bin** (Restore, Delete permanently).
-- **Browse files by** People, Meetings (recordings) and Media (photos and
-  videos), and **Quick access** to libraries you've opened.
-- **Create or upload:** folders, files and Office documents.
-- Each file's menu: Open (in the browser, in OST, or in your desktop's app),
-  Preview, Share and Copy link (with Teams' sharing dialog and link
-  settings), Download, Rename (with suggested names), Move to, Copy to,
-  Add to favorites, Add shortcut to OneDrive, Version history, Details,
-  Delete.
-- Column headers sort and filter (**Filter by** Modified By and Modified),
-  columns resize, and List, Compact List and Tiles views are there.
-- Selecting several files gives Teams' selection bar; folders download as a
-  zip.
+![Shared](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shared.png)
+
+![Libraries](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-libraries.png)
+
+![Recycle bin](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-recycle.png)
+
+![Browse files by Media](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-media.png)
+
+### The command bar
+
+- **Create or upload**: **Create a folder**, Word, Excel and PowerPoint
+  documents and other new files, **Upload files** and **Files upload**
+  (folders).
+- **Sort ▾**: by name, modified, file size and more, **Ascending** or
+  **Descending**.
+- **Switch view options**: **List**, **Compact List** or **Tiles**.
+- **Details** (Open the details pane).
+
+### Columns and filters
+
+- A column header's menu sorts (**A to Z**, **Newer to older**, **Smaller to
+  larger** and back), opens **Filter by** and **Column settings** (**Widen
+  column**, **Narrow column**). Drag a header's edge to resize it.
+- **Filter by** on **Modified** (Today, Last 7 days, Last 30 days, Last 3
+  months, In the last year) and **Modified By** (people, with search);
+  **Clear all** removes the filter.
+
+### Selecting files
+
+Select a row's circle (or Ctrl-click rows) for the **selection bar**:
+**Share**, **Copy link**, **Download**, **Delete**, **Move to**, **Copy
+to**, **Rename** and more for one item, fewer for several; "*N*
+selected" and **Clear selection**. Several items, or a folder, download as
+one zip file.
+
+## Item actions
+
+A file's **···** (or right-click):
+
+- **Open ▸** **Open in browser**, **Open in app** (your desktop's app for
+  the file type) or in OST, and **Preview**
+- **Share** and **Copy link**, **Manage access**
+- **Download**, **Delete**, **Rename**, **Move to**, **Copy to**,
+  **Duplicate**
+- **Add to favorites** / **Remove from favorites**
+- **Add shortcut ▸** (to My files, for shared folders and library items)
+- **Version history**, **Details**
+- Folders: **Request files** and **Folder color**
+- Videos and audio: **Add to playlist**
+
+![A file's ··· menu in My files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-item-menu.png)
+
+- **Share** opens Teams' sharing dialog: add names, groups or e-mail
+  addresses with **Can view** or **Can edit**, **Add a message**, **Send**
+  or **Copy link**. **Link settings** pick who the link works for
+  (**Anyone**, **People in** your organization, **People with existing
+  access**, **People you choose**), whether they can edit, an expiration
+  date and a password where allowed. **Manage access** lists the links and
+  people with access (**Stop sharing**, **Remove link**).
+- **Rename** with Copilot (where licensed) shows **Suggested names** for
+  the file; **Get new suggestions** asks again.
+- **Move to** and **Copy to** open a folder picker: **My files**, **Quick
+  access**, **Shared libraries**, **More places...**, search, a person
+  filter, **New folder**, **Pin to Quick access**, then **Move here** or
+  **Copy here**. Progress and results show as notices.
+- **Request files** asks people to upload files to a folder: name the
+  request, then copy the upload link or send it by e-mail.
+- **Add to playlist** adds a video to a Stream playlist (**New playlist**,
+  **Recent lists**, **My lists**).
+
+![Teams' sharing dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-share.png)
+
+## Viewing files
+
+- **Preview** opens Teams' file viewer for pictures, PDFs, video, audio,
+  text and Office files: **Previous** / **Next**, **Show comments**,
+  **Share ▾** (Share, Copy link, Manage access, Embed), **Download**,
+  **Favorite**, **Open ▾**, **Info** and **More**.
+- **Version history**: every version with its date and author; **Restore**
+  or **Delete Version**, and open an older one.
+- **Details**: the file's type, size, path, created and modified dates,
+  **Has access** with **Manage access**, **Activity** (all activity or
+  comments) and **Comments**: add, **Edit comment**, **Reply**, like,
+  @mention people, **Delete comment**. The bell turns notifications for
+  the item's activity on or off.
+- File cards in chats and channels open the same viewer.
+- Word, Excel and PowerPoint files open in Office for the web inside OST
+  by default (Settings ▸ Files and links ▸ **Teams**), or in your browser or
+  desktop app as you choose there.
+
+![The file viewer showing a text file](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-preview.png)
+
+![Version history](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-versions.png)
+
+![The Details pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-details.png)
 
 ## Files in chats and channels
 
-- A chat's **Shared** tab lists every file and link shared in it; a
-  channel's **Shared** tab is the channel's folder in the team's SharePoint
-  library (breadcrumb, Share, Copy link, Add shortcut to OneDrive, Create or
-  upload, open and delete).
-- File cards in messages open a **preview** (pictures, PDFs, video, text and
-  Office files) with comments, Share and Download.
-- Word, Excel and PowerPoint files open in Office for the web inside OST
-  (Settings ▸ Files and links ▸ Teams, the default), or in your browser or
-  desktop app, as you choose there.
+- A chat's **Shared** tab lists every file and link shared in it.
+- A channel's **Shared** tab is the channel's folder in the team's
+  SharePoint library: breadcrumb, **Share**, **Copy link**, **Add shortcut
+  to OneDrive**, **Create or upload**, open and delete.
+- **Settings ▸ Files and links ▸ File previews** turns file preview cards in
+  chats and channels on or off.
 
 ## The cloud file picker
 
-**Attach** under the message box shows recent cloud files, a search, **Attach
-cloud files**, **Browse Teams and Channels** and **Upload from this device**.
-**Attach cloud files** opens Teams' cloud file picker: Home, My files, Shared, People, Meetings, Media, Quick access and
-your teams' libraries, with search, views and New folder. Picked files are
+**Attach files** under the message box shows recent cloud files, a search,
+**Attach cloud files**, **Browse Teams and Channels** and **Upload from this
+device**.
+
+**Attach cloud files** opens Teams' cloud file picker: **Home**, **My
+files**, **Shared**, **Favorites**, **People**, **Meetings**, **Media**,
+**Quick access** and **Shared libraries**, with search, **New folder**, the
+**View as** menu (List, Compact List, Tiles) and **Attach**. Media has
+Teams' **Timeline** and **Waterfall** layouts with zoom. Picked files are
 attached as links with **Link settings** (who can open them).
 
 ![The cloud file picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/file-picker.png)
+
+**Browse Teams and Channels** lists your teams and channels and opens a
+channel's files to attach from.
+
+## Files in meetings
+
+Sharing a file in a meeting's chat asks **Share with all participants?**:
+everyone invited to the meeting gets access ("People invited to this
+meeting can edit").
+
+## Differences from Teams
+
+Teams can favorite folders in OneDrive; OST can favorite files only. See
+[Differences from Teams](Differences-from-Teams).

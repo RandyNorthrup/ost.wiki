@@ -36,7 +36,7 @@ else that differs is a bug: please
 | Downloads list | Teams shows WebView2's downloads hub; OST draws the same flyout over its own download history, and Open containing folder uses your file manager. |
 | Bluetooth headset buttons | On Windows they work with no setup. On Linux, answer and hang-up need a one-time setup; mute works without it. See [Bluetooth headsets](Bluetooth-headsets). |
 | Super resolution | Teams can upscale incoming video on capable hardware. OST's CPU-only version is too slow, so OST behaves as an incapable device and hides the option. |
-| Network strength | Teams desktop rates network strength in its native media stack; OST follows Teams' web calling stack's rating. |
+| Voice isolation | Teams' voice isolation model runs only on Windows. OST uses an open speaker model (downloaded on first use, hash-pinned) with the same voice profile and the same settings. || Network strength | Teams desktop rates network strength in its native media stack; OST follows Teams' web calling stack's rating. |
 | Efficiency mode | Teams' automatic efficiency mode uses its own low-end-device rule, which isn't public. OST treats a computer with fewer than 4 processors or under about 7.5 GB of memory as low-end. |
 
 ## Decided differently

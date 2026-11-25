@@ -23,18 +23,55 @@ services Teams does.
 
 ## Feature tour
 
+### Chat and channels
+
 | | |
 | --- | --- |
-| [Chat](Chat) | 1:1 and group chats, formatting, reactions, files, Loop components, code blocks, scheduled messages |
-| [Teams and channels](Teams-and-channels) | Posts and threads layouts, replies, channel tabs, shared and private channels |
-| [Activity](Activity) | Teams' activity feed, live |
-| [Calendar](Calendar) | Day, work week, week and month views, event pages, scheduling, RSVP |
-| [Calls and meetings](Calls-and-meetings) | 1:1 and group calls, meetings with video, screen sharing, captions, breakout rooms, recaps |
-| [Files](Files) | OneDrive, channel files, the cloud file picker, previews and sharing |
-| [Apps](Apps) | The app bar, View more apps, the Store, Planner, OneNote, People, Events and hosted Teams apps |
-| [Settings](Settings) | Teams' Settings pages, synced with your account |
-| [Notifications](Notifications) | Teams' notification banners with quick reply |
-| [Room mode](Room-mode) | Run OST as a Teams Rooms device |
+| [The app window](App-window) | Sign-in, the title bar, Settings and more, Downloads, Teams Premium, pop-out windows |
+| [Chat](Chat) | The chat list, quick views, filters, sections, new chats, the chat header and its tabs |
+| [Chat messages](Chat-messages) | Formatting, emoji and GIFs, mentions, files, scheduling, reactions, message actions, cards, suggested replies, video clips |
+| [Teams and channels](Teams-and-channels) | Posts and threads channels, channel menus, managing teams and channels, tags, channel tabs |
+| [Activity](Activity) | Teams' activity feed, and activity in your other accounts |
+| [Search](Search) | The search box, the results page, Find in chat |
+| [Notifications](Notifications) | Teams' banners with quick reply, sounds, Do not disturb |
+| [Copilot](Copilot) | Copilot in chats, compose, meetings and the app bar |
+
+### Meetings and calls
+
+| | |
+| --- | --- |
+| [Calendar](Calendar) | Day, work week, week and month views, event cards and pages, scheduling, RSVP |
+| [Calls and meetings](Calls-and-meetings) | Overview of everything below |
+| [Calls and voicemail](Calls-and-voicemail) | 1:1 and group calls, hold, transfer, park, encryption, voicemail, call delegation |
+| [Meetings](Meetings) | Joining, the pre-join screen, the lobby, the meeting window |
+| [Meeting controls](Meeting-controls) | The toolbar, People, View, More, organizer controls, timer, call health |
+| [Sharing and presenting](Sharing-and-presenting) | Screen sharing, presenter modes, PowerPoint Live, Whiteboard, annotation |
+| [Captions and transcripts](Captions-and-transcripts) | Live captions, RTT, recording, transcripts, Interpreter |
+| [Breakout rooms](Breakout-rooms) | Rooms for organizers and participants |
+| [Town halls and webinars](Town-halls-and-webinars) | The Events app and running events |
+| [Meeting recaps](Meeting-recaps) | Recaps, AI summaries, attendance, audio recaps |
+| [Video effects and clips](Video-effects-and-clips) | Backgrounds, filters, avatars, the clip recorder |
+| [Room mode](Room-mode) | Run OST as a Teams Rooms device, and cast to a room |
+
+### Apps and files
+
+| | |
+| --- | --- |
+| [Files](Files) | OneDrive, files in chats and channels, the cloud file picker, the file viewer, sharing |
+| [Apps](Apps) | The app bar, the Store, hosted apps (Planner, Shifts, Workflows), tabs |
+| [Loop, Notes and Whiteboard](Loop-Notes-and-Whiteboard) | Loop components and pages, OneNote, meeting notes, Whiteboard |
+
+### You and settings
+
+| | |
+| --- | --- |
+| [Settings](Settings) | Every Settings page and option |
+| [Presence and status](Presence-and-status) | Status, status message, work location, out of office, accounts, the tray |
+| [People and profile cards](People-and-profile-cards) | Profile cards, org charts, the People app |
+| [Devices](Devices) | Speakers, microphones, cameras, headsets, room devices |
+| [Themes](Themes) | Light, dark, classic and high contrast |
+| [Accessibility](Accessibility) | Keyboard, screen readers, TTY, sign language, Immersive Reader |
+| [Help and feedback](Help-and-feedback) | Built-in Help, Report a problem, ideas |
 | [Terminal client](Terminal-client) | `teams-cli`: a terminal interface and commands |
 
 ## Reference
@@ -43,6 +80,7 @@ services Teams does.
 - [[Configuration and environment variables|Configuration]]
 - [[Bluetooth headsets|Bluetooth-headsets]]
 - [[Translations]]
+- [[Privacy and data|Privacy-and-data]]
 - [[Differences from Teams|Differences-from-Teams]]
 - [[Troubleshooting]] and [[FAQ]]
 - [[Contributing]]

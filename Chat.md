@@ -1,85 +1,199 @@
 # Chat
 
 **Chat** in the app bar holds your 1:1 and group chats, meeting chats, your
-own notes chat ("(You)"), and your teams and channels, as in Teams.
+own notes chat, and (in the combined view) your teams and channels, as in
+Teams. The list is on the left and the open conversation on the right.
 
 ![A group chat with formatting, a file, reactions and a code block](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat.png)
 
+This page covers the chat list, starting chats and the chat header. For
+reading and writing messages see [Chat messages](Chat-messages); for
+channels see [Teams and channels](Teams-and-channels).
+
 ## The chat list
 
-- **Copilot** (with a Microsoft 365 Copilot license), **Quick views**
-  (Mentions, Followed threads, Saved, Drafts), **Favorites**, your own
-  sections, **Chats** and **Teams and channels**.
-- Filters **Unread**, **Channels** and **Chats**, and a name filter
-  (Ctrl+Shift+F).
-- Each chat's **···** menu: Mark as read or unread, Move to section,
-  Mute or Manage notifications, Notify when available, Open in new window,
-  Copy link, Hide, Leave and more.
-- Drag chats between sections, or use **Start reordering** with the keyboard.
-- **New message** (the pen, Ctrl+N) starts a 1:1 or group chat with a
-  people picker; give a group chat a name if you like.
+From the top:
 
-## Messages
+- **Copilot** (with a Microsoft 365 Copilot license): opens the Copilot
+  app (see [Copilot](Copilot)). **Settings ▸ Chats and channels ▸ Copilot**
+  hides it.
+- **Quick views**:
+  - **Mentions**: messages that @mention you, newest first.
+  - **Followed threads**: the channel threads and posts you follow. Select
+    one to read it beside the list, meeting posts included.
+  - **Saved**: messages you saved.
+  - **Drafts**: every chat and channel with an unsent draft.
+- **Favorites**, with your own notes chat, "*Your name* (You)": a chat with
+  yourself for notes, files and links.
+- **Your own sections**, then **Chats** and **Teams and channels**.
 
-![The start of the conversation: a file card and a reaction](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-top.png)
+![Quick views ▸ Mentions](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-mentions.png)
 
-- **Formatting:** select **Format** under the box for bold, italic,
-  underline, strikethrough, colors, headings, lists, quotes, links, inline
-  code, **code blocks** (with syntax colors, the language detected as you
-  type) and tables.
-- **Emoji, GIFs and stickers** from the fun picker, **custom emoji** of your
-  organization, and **reactions** (point at a message; select a reaction
-  again to remove it).
-- **Files:** Attach (Alt+Shift+O) a file from this computer or from
-  OneDrive and SharePoint through Teams' cloud file picker, with Link
-  settings. Pasted pictures go inline. Every file shared in a chat is in its
-  **Shared** tab.
-- **Loop components:** the Loop button puts a live Loop paragraph, table,
-  checklist or task list into the message; everyone in the chat can edit it
-  in place.
-- **Video clips:** record a clip (camera or screen) with Teams' effects and
-  send it.
-- **Reply with quote, Forward, Copy link, Save, Pin for everyone, Edit,
-  Delete (with Undo), Mark as unread, Translate, Immersive Reader, Share to
-  Outlook** from a message's **···** menu.
-- **Schedule message** from **+**: the message waits grayed in the chat until
-  it goes; edit or delete it until then.
-- **Delivery options:** Important and Urgent.
-- **@mentions** of people, tags and @Everyone in group chats.
-- **Link previews** and app cards for links, adaptive cards from bots and
-  workflows, polls.
-- **Typing indicators, read receipts** and the **Last read** line.
-- **Find in chat** (Ctrl+F) with Teams' filters, and **search** (Ctrl+E) for
-  people, chats, channels, messages and files.
-- **Drafts** are kept per chat, with their formatting, until you send them.
+![Quick views ▸ Followed threads with a thread open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-followed.png)
 
-![A Loop component in a chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-loop.png)
+![Quick views ▸ Drafts](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-drafts.png)
+
+What each row shows:
+
+- Profile photos for 1:1 chats and team pictures for teams. A group chat
+  without a picture shows up to its first members in a split circle.
+- A group chat without a name gets Teams' generated name: the first three
+  other members by first name, then "+N" for the rest.
+- Unread chats, channels and teams are bold, with a count for @mentions.
+- OST lists the same chats Teams does, in the same order (most recent
+  activity first): chats with no messages yet are listed, but empty 1:1
+  chats, lobby chats and breakout room chats are not.
+
+### Filters
+
+- The filter pills **Unread**, **Channels**, **Chats** and **Meeting
+  chats** (**More filters** shows them all; **Clear filters**, Ctrl+Alt+Z,
+  removes them). Ctrl+Alt+U, Ctrl+Alt+C and Ctrl+Alt+A jump to Unread,
+  Chats and Channels. **Settings ▸ Chats and channels ▸ Filters** hides the
+  pills.
+- **Filter by name** (Ctrl+Shift+F, or the funnel) narrows the list as you
+  type.
+
+![The chat list filtered by Unread, with the name filter open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-filter.png)
+
+### The list's ··· menu
+
+**More list options (···)** at the top of the list:
+
+- **Mark all as read** (Shift+Esc): asks first. In the combined list it is
+  split into **All**, **All chats** and **All channels**.
+- **Collapse all sections** (Alt+Q).
+- **Customize view**: opens **Settings ▸ Chats and channels**.
+
+![The chat list's More list options menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-list-menu.png)
+
+The list is resizable: drag its right edge (280 to 400 pixels wide).
+
+### A chat's ··· menu
+
+Point at a chat and select **···**, or right-click it:
+
+- **Open in new window**
+- **Start reordering** (with single pointer controls on)
+- **Mark as read** / **Mark as unread**
+- **Manage notifications ▸** (group chats): **Select what content notifies
+  you**: **All new messages** or **Mute**, and **Customize**. "Customized"
+  shows when you changed its parts.
+- **Move to section ▸**: Favorites, your sections, or **New section**.
+- **Remove from section**
+- **Mute** / **Unmute** (1:1 chats)
+- **Notify when available** (1:1 chats): OST tells you when the person
+  becomes available; **Turn off notifications** stops it.
+- **Manage apps**, **Set workflows**, **Copy link**
+- **Remove chat history** (1:1 and small chats), **Leave** (group chats of
+  three or more), **Hide** / **Unhide**
+- **Report a concern** (meeting chats)
+
+![A chat's ··· menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-item-menu.png)
+
+![Manage notifications for a group chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-notify.png)
+
+**Hide** takes the chat out of the list until someone posts in it again.
+**Leave** asks **Leave this chat?**: you can also **Remove chat history**,
+which takes the chat out of your list and search (it affects only you).
+The others see that you left.
+
+![Leave this chat?](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-leave.png)
+
+### Sections and order
+
+- **Move to section ▸ New section** opens **Create a new section**. A
+  section's own **···** has **Rename section**, **Remove section**, **Move
+  Up** and **Move Down**. Sections are shared with Teams.
+- Drag chats, sections, teams and channels to reorder them. With **Settings
+  ▸ Accessibility ▸ Turn on single pointer controls**, a chat's menu has
+  **Start reordering**, which moves it with the arrow keys instead.
+
+![Create a new section](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-section.png)
+
+![Reordering a chat with Start reordering](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-reorder.png)
+
+## New chat
+
+**New chat** (the pen at the top of the list, Ctrl+N) opens the new chat
+form in the conversation area: "You're starting a new conversation".
+
+- **To:** type names, e-mail addresses or tags; suggestions appear as you
+  type. Add two or more people for a group chat, and expand the arrow to
+  give it a **Group name**.
+- Type the first message below and send. The compose box has the usual
+  attach, formatting, emoji and delivery options (Important, Urgent).
+- Adding people to an existing 1:1 starts a new group chat; adding to a
+  group chat asks how much history to include (**Don't include chat
+  history**, **Include history from the past number of days**, **Include
+  all chat history**).
+
+![The new chat form](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-new.png)
 
 ## The chat header
 
-Tabs (**Chat**, **Shared**, **Notes**, **Recap** for meetings, and apps you
-add with **+**), **Meet now** or **Video call / Audio call**, the people in
-the chat (add and remove people), **Find**, the **details pane** (Alt+P)
-and **···** for more.
+![A 1:1 chat header: Video call, tabs, Find, details](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-header.png)
 
-## People
+- **Calls**: a 1:1 chat has **Video call** with **Audio call** in its
+  split button. A group chat has **Meet now ▾** (start a meeting in the
+  chat, or schedule one). While a call runs in a group chat, the header
+  shows the people in it and **Join**.
+- **People**: the roster count (**View and add participants**) opens the
+  participants flyout: everyone in the chat, **Add people**, and **Remove**
+  on others in a group chat.
+- **Rename**: select the pencil next to a group chat's name (**Name group
+  chat**).
+- **Tabs**, as Teams lists them: a group chat has **Chat**, **Shared**,
+  **Notes** and **Recap**; a 1:1 chat also has **Storyline**; your notes
+  chat has Chat, Shared, Notes and Storyline; a meeting chat has Chat,
+  Shared, Recap and its meeting tabs (see [Meetings](Meetings)). Apps you
+  added follow, then **+** (**Add a tab**). When the header is narrow the
+  tabs collapse into a dropdown ("+N"). Alt+1 to Alt+5 select tabs.
+  - **Shared** lists the files and links shared in the chat (see
+    [Files](Files#files-in-chats-and-channels)).
+  - **Notes** is the chat's Loop page (see
+    [Loop, Notes and Whiteboard](Loop-Notes-and-Whiteboard)).
+  - **Recap** holds meeting recaps (see [Meeting recaps](Meeting-recaps)).
+  - **Storyline** shows the person's Viva Engage storyline (yours in your
+    notes chat), where your organization uses Viva Engage.
+- **Find in chat** (Ctrl+F, see [Search](Search#find-in-chat)).
+- **Open chat details** (Alt+P): the details pane with the people, files
+  and settings of the chat.
+- **Open Copilot** (Alt+C, with Copilot, see [Copilot](Copilot)).
 
-Point at someone's name or picture for their **profile card**; **Profile ›**
-opens the full card with their contact details, organization chart and
-LinkedIn.
+![The participants flyout](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-participants.png)
 
-![A profile card](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/profile-card.png)
+![The Shared tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-shared.png)
 
-## Copilot
+![The details pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-details.png)
 
-With a Microsoft 365 Copilot license, as in Teams:
+![The Storyline tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-storyline.png)
 
-- **Copilot** sits at the top of the chat list.
-- A chat's header has **Copilot** (Alt+C), which opens Microsoft 365
-  Copilot beside the conversation, told about that chat: ask it to
-  summarize, find what was decided, or answer from the chat. Its sources
-  jump to the messages they came from. Meeting chats send Copilot the
-  meeting (with its recap and transcript), and pop-out chat windows have it
-  too.
-- **Write with Copilot** in the message box rewrites, adjusts or proofreads
-  your draft, also while you edit a sent message.
+### More chat options
+
+**More chat options (···)** at the right of the header. What didn't fit in
+a narrow header comes first (**Find in chat**, **In this chat**,
+**Participants**, **Meeting details**), then:
+
+- **Open in new window** (Ctrl+O)
+- **Schedule meeting**, **Share screen** (Ctrl+Shift+E: calls the chat and
+  shares once it connects)
+- **Mark as unread**, **Move to section ▸**, **Remove from section**,
+  **Mute** / **Unmute**, **Copy link**
+- **Remove chat history**, or **Report a concern** in a meeting chat
+
+![More chat options](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-more-menu.png)
+
+### Bots
+
+A chat with a bot shows the bot's cards and suggested actions. When the
+bot's app is on the app bar, its menu (right-click the icon) has **Block bot
+conversation**, which stops the bot messaging you; **Unblock bot
+conversation** undoes it (see [Apps](Apps#the-app-bar)).
+
+## Pop-out chats
+
+**Open in new window** moves a chat into its own window, with its own title
+bar, header, messages and compose box, as Teams does. The main window
+keeps working; close the pop-out when you're done.
+

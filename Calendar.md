@@ -6,57 +6,149 @@
 
 ## Views
 
-- **Day, Work week, Week and Month** (the view menu next to the date range),
-  with Split view, the time scale and saved views.
-- **Today**, ‹ ›, and the month picker on the left; **My calendars** and
-  other calendars you have, with **Show all**.
-- **Filter** by meetings, categories and Show as, and appointments on or off.
-- Busy, tentative, unanswered and free events are drawn with Teams' colors
-  and patterns; overlapping events share the day side by side.
+- **Day**, **Work week**, **Week** and **Month**, from the view menu next
+  to the date range. The same menu has **Split view** (several days side by
+  side), the time scale (**5 minutes - Most space for details** to **60
+  minutes - Least space for details**) and **Saved views** (**Save current
+  view**, **Edit view**, **Delete view**).
+- **Today** (Go to today), ‹ › (previous and next day, week or month), and
+  the date range, which jumps to a date.
+- The navigation pane on the left (**Show navigation pane** / **Hide
+  navigation pane**): a mini month, **My calendars** and your other
+  calendars and groups, with **Show all**.
+- **Month** shows each day's events; a day with more than fit has a
+  "+N" button that lists them all.
+- All-day events sit in a strip above the hours. Overlapping events share
+  the day side by side, and an event that crosses midnight continues on the
+  next day.
+- Busy, tentative, out of office, free and unanswered events are drawn with
+  Teams' colors and patterns.
 
-## Events
+![The view menu with Split view and the time scale](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-views.png)
 
-- Select an event for its **card**: time, location, organizer, **Join**
-  (or Copy join link) for Teams meetings, **Chat**, and RSVP (Accept,
-  Tentative, Decline, with a note if you like, or propose a new time). On
-  your own series, **Edit ▾** and **Cancel ▾** offer this event, this and all
-  following events, or all events in the series; Cancel lets you add a
-  message to the attendees.
-- **View event** opens the event's page as Teams desktop shows it: Outlook's
-  event form.
-  - **Your events:** the command bar (Cancel, Share, Duplicate, Show as,
-    Reminder, Categories, Private, Print), attendees with tracking and
-    response options, the time with **Time suggestions** and the
-    Scheduler, the location with **Add a room**, the Teams meeting switch
-    with Facilitator and Options, and the description with Outlook's
-    editor: formatting, graphics and emoji, file links (Share link, Upload
-    and share to a OneDrive folder you pick), custom e-mail reminders and
-    spelling. **Send** sends the update; a series edits as one event, this
-    and the following events, or the whole series.
-  - **Invitations:** Accept, Decline, Follow, RSVP with note, Propose new
-    time, with the event's details read-only.
-  - **Tracking** lists who answered, with search, sorting, copy and CSV
-    export; **Open in new window** moves the page into its own window.
+![The month view](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-month.png)
 
-![An invitation's page, Outlook's event form (its join details blurred here)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/event-page.png)
-- A meeting that's on now shows a **Join** button in the calendar and the
-  meeting's chat, and Teams' "Meeting started" bar and banner.
+**Filter** (Apply or remove calendar event filters): **Meetings**,
+**Appointments**, **I'm the organizer**, **I'm an attendee**, **Show as**
+(Free, Tentative, Busy, Away, Out of office), categories and channel
+meetings. While a filter is on, the calendar shows **Filter applied**
+with **Clear filters**.
+
+![The calendar Filter menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-filter.png)
+
+## The event card
+
+Select an event for its card:
+
+- The title, time, recurrence, location and the organizer.
+- For Teams meetings: **Join** (with **More join options**), **Copy join
+  link**, and **Chat** (**Chat with participants**).
+- The response row: **Accept**, **Tentative** and **Decline**, each with a
+  message if you like (**Add a message (optional)**), **Follow** (keep it on
+  your calendar without attending), and **Propose new time**. For a series,
+  each answers this event or **All events in the series**.
+- Attendees' answers ("*Name* accepted.", "… didn't respond.").
+- On your own events: **Edit ▾** and **Cancel ▾**. For a series both offer
+  this event, this and all following events, or all events in the series;
+  **Cancel** lets you add a message to the attendees ("Cancel event and
+  notify attendees"). A non-meeting appointment has **Delete**.
+- **View event** opens the event page (below).
+
+![An event card with Join and RSVP](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-card.png)
+
+**Propose new time** picks a new start and end with a message; the
+organizer sees "*Name* proposed new time" with **Accept the proposed
+time**.
 
 ## New meetings
 
-- **New** (Alt+N) opens Teams' scheduling form: title, attendees with
-  their availability, start and end, **Repeat** (daily, weekly, monthly,
-  yearly, custom), a channel, location, description with formatting, and
-  the Teams meeting toggle. **New ▸ Event** makes a town hall or webinar
-  draft in the Events app.
-- **Meet now** starts a meeting at once (with a link to share), and **Join
-  with an ID** joins with a meeting ID and passcode.
+- **New** (Alt+N) opens Teams' scheduling form: **Add title**, **Add
+  required attendees** and **Add optional attendees** (with their
+  availability), start and end with date and time pickers, **All day**,
+  **Repeat** (**Does not repeat**, **Daily**, **Every weekday (Mon -
+  Fri)**, **Weekly**, **Monthly**, **Yearly**, **Custom**), **Add channel**,
+  **Add location**, the details with formatting, and the Teams meeting
+  toggle. **Save** or **Send** sends the invitation.
+- **Scheduling Assistant** shows everyone's busy times side by side and
+  suggests free times.
+- **New ▾ ▸ Event** creates a town hall or webinar draft in the Events app
+  (see [Town halls and webinars](Town-halls-and-webinars)).
+- **Meet now ▾**: **Start meeting** (an instant meeting, with **Get a link
+  to share**) or **Join with an ID** (**Meeting ID** and **Meeting
+  passcode**).
+- **Live meetings** lists meetings that are going on now that you're
+  invited to, with **Join** and **Chat**.
+- A meeting that's on now shows Teams' "Meeting started" bar at the top of
+  the calendar, with **Join**, and a banner (see
+  [Notifications](Notifications)).
 - A channel's **Schedule a meeting** schedules a channel meeting.
+
+![The scheduling form](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-new.png)
+
+![New ▾ with Event](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-new-menu.png)
+
+![Join a meeting with an ID](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-join-id.png)
+
+## The event page
+
+**View event** opens the event's page as Teams desktop shows it: Outlook's
+event form.
+
+### Your events
+
+- **Command bar**: **Cancel** (Cancel meeting, with a cancellation note),
+  **Share** (Forward this event), **Duplicate event**, **Show as**,
+  **Reminder**, **Categories** (with **Create new category**: name, color
+  and favorite), **Private**, **Print**, and **Save as .ics**.
+- **Attendees**: required and optional, each with their response;
+  **Tracking** (attendee tracking) and **Response options** (**Request
+  responses**, **Allow forwarding**, **Hide attendee list**).
+- **Time**: start, end, **All day**, **Make recurring**; **Time
+  suggestions** (free times for everyone) and the **Scheduler**.
+  **Acceptable times** (with Copilot) sets the days and times (**Morning**,
+  **Midday**, **Afternoon**, **Custom**) when Copilot may reschedule the
+  event if conflicts come up.
+- **Location**: a place or **Add a room** (rooms with their availability;
+  **Add a room with Copilot** where licensed).
+- **Teams meeting** switch, with **Facilitator** and the meeting options.
+- **Description** in Outlook's editor: formatting, tables, links, **Insert
+  emoji, images and stickers** (the **Graphics** pane with emoji and stock
+  images), **Insert Loop component**, **Attach** files as links (**Share
+  link**, or upload to a OneDrive folder you pick in **Upload to**), and
+  spelling with Microsoft Editor (**Microsoft Editor Settings**: proofing
+  language, Spelling, Grammar, Refinements).
+- **Add email reminder**: send a custom e-mail to yourself or **Send to
+  attendees** at a time before the event, with a message.
+- **Event charm**: an icon for the event (Balloon, Bike, Books, Cake, Plane
+  and others).
+- **Send** sends the update (**Send update** on a non-meeting event with
+  attendees); a series edits as one event, this and the following events,
+  or the whole series (**Edit series**).
+- **Open in new window** moves the page into its own window.
+
+![Your event's page](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-event-own.png)
+
+### Tracking
+
+**Tracking** lists every attendee with their response (Accepted, Declined,
+Tentative, Didn't respond) and counts, with search and sorting, **Copy
+attendee names**, **Copy all tracking information** and **Download as
+CSV**.
+
+### Invitations
+
+An invitation's page has **Accept**, **Tentative**, **Decline** (each with
+a note), **Follow** and **Propose new time**, with the event's details
+read-only.
+
+![An invitation's page, Outlook's event form (its join details blurred here)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/event-page.png)
 
 ## Copilot
 
-With a Microsoft 365 Copilot license, the calendar's Copilot suggestions
-and pane are there as in Teams.
+With a Microsoft 365 Copilot license, an upcoming meeting's page shows
+**Prepare for this meeting** (**Chat with Copilot to get ready**), and the
+calendar's **Copilot** (**Chat with Copilot**) answers questions such as
+"Show me meetings I haven't responded to next week" or "Schedule 1 hour of
+focus time". See [Copilot](Copilot).
 
-See [[Calls and meetings|Calls-and-meetings]] for joining and the meeting
-window.
+See [Meetings](Meetings) for joining and the meeting window.
