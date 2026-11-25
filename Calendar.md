@@ -89,6 +89,10 @@ time**.
 
 ![Join a meeting with an ID](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-join-id.png)
 
+![Live meetings dialog listing a meeting going on now](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-live.png)
+
+![The Meeting started bar at the top of the calendar with Join](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-started.png)
+
 ## The event page
 
 **View event** opens the event's page as Teams desktop shows it: Outlook's

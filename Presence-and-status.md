@@ -50,6 +50,8 @@ Where your organization uses work location (Microsoft Places):
   building, a check-out banner offers **Open settings** (to set a
   [Stationary device location](Settings#privacy)) or **Don't show again**.
 
+![Profile flyout's Set work location submenu (Office / Remote, Clear work location)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-work-location.png)
+
 ## Out of office
 
 **Schedule out of office** opens the out of office page (also Settings ▸
@@ -67,6 +69,8 @@ banners and sounds until the time you pick (**Pause notifications until**;
 **Edit pause duration**, **Resume notifications**). The flyout says
 **Notifications paused** until then, and **Notifications settings** opens
 Settings ▸ Notifications and activity.
+
+![Pause notifications dialog (Pause notifications until)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-pause.png)
 
 ## Accounts
 
@@ -89,4 +93,3 @@ See [Configuration](Configuration#several-accounts).
 - The unread count (or your presence) is drawn on the window icon, and the
   count is sent as a launcher badge (KDE task manager, GNOME docks), as
   Teams overlays its taskbar button.
-

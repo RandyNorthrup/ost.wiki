@@ -45,6 +45,8 @@ Use a separate profile for the room account (`OST_PROFILE=room`), see
   "About to leave meeting ..." dialog counts down, with **Leave now** and
   **Snooze**, and the room returns to the home screen.
 
+![Incoming call on the room's home screen (Accept / Decline)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/room-incoming.png)
+
 ## Settings
 
 | Variable | Effect |

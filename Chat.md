@@ -191,9 +191,10 @@ bot's app is on the app bar, its menu (right-click the icon) has **Block bot
 conversation**, which stops the bot messaging you; **Unblock bot
 conversation** undoes it (see [Apps](Apps#the-app-bar)).
 
+![A group chat's header with the Meet now ▾ menu open and the rename pencil showing](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-group-header.png)
+
 ## Pop-out chats
 
 **Open in new window** moves a chat into its own window, with its own title
 bar, header, messages and compose box, as Teams does. The main window
 keeps working; close the pop-out when you're done.
-

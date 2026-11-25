@@ -451,3 +451,5 @@ You can't change a profile while you're in a meeting.
 
 Your status, status message, work location and accounts are under your
 picture, not in Settings; see [Presence and status](Presence-and-status).
+
+![Settings with "pri" typed in Find in Settings, the page list narrowed to Privacy](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-find.png)

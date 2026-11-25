@@ -33,6 +33,10 @@ Teams can upscale incoming video on capable hardware. OST's CPU-only
 version is too slow, so OST behaves as a device without the capability and
 hides the option, as Teams does on such devices.
 
+![Show all background effects with Add new](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/effects-backgrounds.png)
+
+![Filters (Frames / Styles) in the effects pane with one applied](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/effects-filters.png)
+
 ## Video clip recorder
 
 **Record video clip** (from the compose box's **+**, or **Reply with a

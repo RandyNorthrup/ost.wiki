@@ -23,6 +23,12 @@ apps**, opens the Help window.
   **Share app**.
 - In a meeting, **More ▸ Help** opens the same Help.
 
+![A help article (e.g. Share your screen) scrolled to Was this information helpful? and the edit link](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/help-article.png)
+
+![Help window home (F1): Search help, featured cards, Browse all help, Featured topics](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/help-home.png)
+
+![Help window header's More Help actions (···) menu open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/help-menu.png)
+
 ## Feedback
 
 **Settings and more ▸ Feedback ▸** has Teams' three items:
@@ -72,8 +78,12 @@ feedback portal works.
   and **Send feedback** opens Report a problem with the reasons and the
   call's technical details (no one's name).
 
+![The Send feedback thumbs footer at the end of search results (or Find in chat)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-footer.png)
+
 ## Support files
 
 For a fuller log: right-click OST's tray icon ▸ **Help ▸ Collect Support
 Files**. OST writes a folder with its log and version to your Desktop;
 look through it before attaching anything. See [Troubleshooting](Troubleshooting).
+
+![Give a compliment form](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-compliment.png)

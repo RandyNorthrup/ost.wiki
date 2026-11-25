@@ -47,10 +47,11 @@ shared with everyone invited) beside the stage: agenda, notes and follow-up
 tasks, with **See who has access**, **Copy component** and **Open in
 Loop**. The same notes are in the meeting chat and the recap.
 
+![Meeting notes pane in the call window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/loop-meeting-notes.png)
+
 ## Whiteboard
 
 - The **Whiteboard** app (in **View more apps**) opens your boards.
 - A meeting's **Meeting Whiteboard** tab (in the meeting chat) is the
   board shared in that meeting; **Share ▸ Microsoft Whiteboard** shares it
   live (see [Sharing and presenting](Sharing-and-presenting#content)).
-

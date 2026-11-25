@@ -39,6 +39,8 @@ The card shows:
 In a 1:1 chat, the other person's status message (and out of office note)
 shows under their name in the chat header.
 
+![Full profile Overview with Show more contact information expanded (OST Test 2)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/profile-more.png)
+
 ## Pictures
 
 Everyone's profile photo comes from Microsoft 365, refreshed daily (cached
@@ -60,3 +62,4 @@ badge on the picture.
 info** puts a person's contact card into your message. They won't be
 @mentioned or notified.
 
+![Share someone's contact info dialog from the compose box](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-share-contact.png)

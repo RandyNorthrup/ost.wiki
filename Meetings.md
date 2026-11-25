@@ -75,6 +75,8 @@ Conferencing for this.
 
 ![The meeting chat during a meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-chat-pane.png)
 
+![Meeting info pane (join link, dial-in)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-info.png)
+
 ## Leaving
 
 - **Leave** (Ctrl+Shift+H) leaves the meeting. Its **▾** has **Leave on all

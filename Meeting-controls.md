@@ -25,6 +25,10 @@ RTT, Apps) over a list (View, Join info, Settings).
 - **Arrange the controls**: drag a control from the bar into **More**, or
   from More onto the bar; your order is kept.
 
+![New meeting controls: a control being dragged between the bar and More](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-drag.png)
+
+![The meeting window with New meeting controls on, More's grid open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-new-controls.png)
+
 ### Camera and Mic
 
 - **Camera ▾**: the camera, **Backgrounds** (None, blur, images),
@@ -33,6 +37,8 @@ RTT, Apps) over a list (View, Join info, Settings).
 - **Mic ▾**: the microphone and speaker with a live meter and the speaker
   volume (**Mute speaker**), **Noise suppression**, **Spatial audio** and
   **More audio settings** (Ctrl+Shift+M mutes or unmutes).
+
+![Camera ▾ flyout open in a meeting (backgrounds, brightness, soft focus)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-camera.png)
 
 ### Raise and React
 
@@ -43,6 +49,8 @@ RTT, Apps) over a list (View, Join info, Settings).
   floats over the stage for everyone; others' reactions float over theirs.
 
 ![Reactions over the stage](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-react.png)
+
+![The meeting window toolbar (classic layout) in a narrow window so some controls overflow into More](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-toolbar.png)
 
 ## People
 
@@ -70,6 +78,8 @@ RTT, Apps) over a list (View, Join info, Settings).
 
 ![Invite people to join you](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-invite.png)
 
+![Change role? dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-role.png)
+
 ## View
 
 **View**: **Gallery**, **Speaker**, **Focus on content**, the gallery's
@@ -85,6 +95,8 @@ hand**, **Bring on screen**, **Switch camera**, and on a Teams Room,
 ![The View menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-view.png)
 
 ![A video tile's ··· menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-tile-menu.png)
+
+![Speaker view with the active speaker (OST Test 2) large](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-speaker.png)
 
 ## More
 
@@ -112,6 +124,8 @@ settings**, **Audio settings**, **Optimize for room**); **Pop out**;
 
 ![The meeting's Accessibility pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-accessibility.png)
 
+![Report a security concern dialog from More ▸ Report a concern](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-report-concern.png)
+
 ## Organizer controls
 
 **Controls** (organizers and co-organizers):
@@ -133,6 +147,8 @@ settings**, **Audio settings**, **Optimize for room**); **Pop out**;
 
 ![The Controls menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-controls.png)
 
+![Meeting options dialog from Controls ▸ View more options](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-options.png)
+
 ## Timer and Facilitator
 
 - **Timer** (More ▸ Timer) puts a countdown strip over the stage for
@@ -142,6 +158,8 @@ settings**, **Audio settings**, **Optimize for room**); **Pop out**;
 - **Facilitator** (with Copilot): an **Agenda timer** with the meeting's
   topics (**Add topic**, mark as **Discussed**, resize sections, move
   left or right), and Facilitator's notes.
+
+![Meeting timer strip counting down over the stage](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-timer.png)
 
 ## Call health and network
 
@@ -166,3 +184,5 @@ settings**, **Audio settings**, **Optimize for room**); **Pop out**;
 `Ctrl+Spacebar` (hold) to unmute for a moment, `Ctrl+Alt+Shift+S` announce
 the active speaker. See
 [Keyboard shortcuts](Keyboard-shortcuts).
+
+![Report a security concern for a participant (Report participants) from People ▸ ··· ▸ Report](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-report.png)

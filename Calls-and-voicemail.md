@@ -66,6 +66,16 @@ In a 1:1 call, from **More (···)**:
 
 ![A call on hold](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-hold.png)
 
+![Consult then transfer: the held call and the consult call with Transfer / Resume](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-consult.png)
+
+![The dial pad open in a call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-dialpad.png)
+
+![Merge calls offered with a held and an active call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-merge.png)
+
+![A parked call's park code dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-park.png)
+
+![Transfer picker in a 1:1 call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-transfer.png)
+
 ## End-to-end encryption
 
 With **Settings ▸ Privacy ▸ End-to-end encrypted calls** on for both

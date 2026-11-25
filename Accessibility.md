@@ -45,6 +45,8 @@ Accessibility** (see [Settings](Settings#accessibility)).
 - **Keyboard shortcut to unmute**: press and hold Ctrl+Spacebar to talk
   while muted (Settings ▸ Privacy).
 
+![Settings ▸ Accessibility TTY card after turning it on: "Changes will be applied for your next call"](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/a11y-tty.png)
+
 ## Reading
 
 - **Immersive Reader** (a message's **··· ▸ More actions ▸ Immersive

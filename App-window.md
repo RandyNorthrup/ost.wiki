@@ -31,6 +31,8 @@ content on the right.
   resize it; double-click to maximize. Start OST with `OST_SYSTEM_FRAME=1`
   to use your desktop's own window frame instead.
 
+![Close-up of the title bar: back/forward, search box, Settings and more, picture, window buttons](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-titlebar.png)
+
 ## Settings and more
 
 **Settings and more (···)**, next to your picture, in Teams' order:
@@ -60,11 +62,15 @@ OST, newest first, each with **Open file**, **Open containing folder** (in
 your file manager) and **Delete file**; **Open downloads folder** and
 **Clear all download history**.
 
+![Downloads flyout with a few downloaded test files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-downloads.png)
+
 ### Get the mobile app
 
 **Get the mobile app** opens **Get the Teams mobile app**: a QR code to
 scan with your phone, and the **Download on the Apple App Store** and **Get
 it on the Google Play** badges.
+
+![Get the Teams mobile app dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-mobile.png)
 
 ### Teams Premium
 
@@ -88,6 +94,8 @@ OST opens Teams' pop-out windows, each with its own small title bar (and
 
 **Settings ▸ General ▸ Opening content in OST windows** decides whether
 links, notifications and new chats open in the main window or a new one.
+
+![A chat popped out into its own window (child window title bar)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-popout.png)
 
 ## One OST at a time
 

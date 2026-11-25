@@ -31,6 +31,8 @@ screen, or during a call.
 - `OST_MIC_DEVICE` and `OST_SPEAKER_DEVICE` pick this instance's devices
   from the environment (see [Configuration](Configuration#environment-variables)).
 
+![Settings ▸ Devices with Spatial audio enabled (stereo output)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/devices-spatial.png)
+
 ## Video
 
 - **Camera** with its **Preview**. A camera another app holds can't be
@@ -67,4 +69,3 @@ activate meeting room mode when in a meeting** on, a room display gets a
 shared display window with only the meeting content ("Your gallery appears
 on the display. Controls and private data stay on this device."). See
 [Room mode](Room-mode#using-a-room-from-ost).
-

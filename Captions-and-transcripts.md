@@ -25,6 +25,10 @@ Teams; the speech recognition is Microsoft's, in the meeting.
 
 ![The captions settings menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-menu.png)
 
+![Caption styles side pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-styles.png)
+
+![Captions popped out into their own window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-window.png)
+
 ## Recording and transcript
 
 - **More ▸ Record** or **Transcribe** asks first, as Teams does: **Choose
@@ -42,6 +46,8 @@ Teams; the speech recognition is Microsoft's, in the meeting.
 
 ![The transcript pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-transcript.png)
 
+![Start recording and transcription dialog (Choose what to record, Spoken language)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/captions-record.png)
+
 ## Interpretation
 
 - **Interpreter** (AI interpretation; with Copilot or your organization's
@@ -56,4 +62,3 @@ Teams; the speech recognition is Microsoft's, in the meeting.
 - **Language interpretation** with human interpreters: organizers turn on
   **Enable language interpretation** in Meeting options and add the
   interpreters; attendees then pick the language they hear.
-
