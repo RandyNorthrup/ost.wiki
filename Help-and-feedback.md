@@ -47,13 +47,25 @@ opens Teams' form, "Submit feedback to OST":
 - **Add more details**: **Capture screenshot** (OST's window) and **Attach
   file**, or drag and drop and paste a picture.
 - **Share relevant content samples and additional log files?** (**Yes,
-  share** adds OST's recent log lines, with names, addresses, message text
-  and tokens masked first) and **May we contact you about your feedback?**
-- **Submit** opens GitHub's new-issue page with the form filled in (title,
-  text, OST's version, the OS, Qt and build, where it came from, the log if
-  shared). OST copies the first screenshot to the clipboard and opens the
-  folder with the other files; you paste and attach them on GitHub, check
-  the issue and select **Create**. Issues are public.
+  share** adds OST's recent log lines to the details file, with names,
+  e-mail addresses, phone numbers, ids, message text and tokens masked
+  first) and **May we contact you about your feedback?**
+- **Submit** opens GitHub's new-issue page with only your text (and a
+  title from its first line) and your contact answer filled in. Nothing
+  else leaves your device when the page opens.
+- At the same time OST opens the report's folder on your device
+  (`~/.cache/ost/feedback/<time>/`, readable only by you). It holds **OST
+  report details.txt**: OST's version, your operating system, where in
+  OST you sent it from, the names of your screenshots and files and, if
+  you chose **Yes, share**, the masked log lines. Your screenshots and files are there too, and the first
+  screenshot is on the clipboard (Ctrl+V).
+- Review the details file, drop it and any screenshots you want to share
+  into the issue, and select **Create**. Issues are public; nothing is
+  posted until you do.
+
+OST's logs never hold tokens: tokens, cookies and token, code and
+signature parameters in addresses are removed from every line before it
+is written. See [Privacy and data](Privacy-and-data#feedback).
 
 ### Give a compliment
 
@@ -72,13 +84,17 @@ feedback portal works.
 - **Send feedback** footers with 👍 and 👎 at the end of **Find in chat**
   and the **search results**: 👍 opens Give a compliment and 👎 Report a
   problem, with the search filled in.
-- **Suggested reply feedback** ("Help us improve our suggestions").
+- **Suggested reply feedback** ("Help us improve our suggestions"): the
+  issue form holds your comment or the reasons you picked; the details,
+  including the message the suggestions were for when you choose to attach
+  it, go to a details file for you to review and attach.
 - **Call quality survey**: with **Settings ▸ Privacy ▸ Ask me about call
   quality after calls** on (off by default), OST sometimes asks "How was
   the call quality?" after a call. **Good** sends nothing. **Had issues**
   asks "What could've been better?" (Audio, Video, Screenshare reasons),
-  and **Send feedback** opens Report a problem with the reasons and the
-  call's technical details (no one's name).
+  and **Send feedback** opens Report a problem with the reasons as its
+  text and the call's technical details (no one's name) in the details
+  file.
 
 ![The Send feedback thumbs footer at the end of search results (or Find in chat)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-footer.png)
 

@@ -3,7 +3,10 @@
 OST makes and receives Teams calls and joins Teams meetings with its own
 media engine: audio (Opus, with noise suppression and voice isolation),
 video (H.264) and screen sharing, encrypted (SRTP) as Teams' are. Video is
-your camera, with Teams' background effects.
+your camera, with Teams' background effects. Cameras come from PipeWire:
+USB webcams, libcamera cameras such as Intel IPU6 built-in cameras, and
+virtual cameras, each listed once by its name (in the Flatpak, through the
+camera portal); see [Devices](Devices#video).
 
 ![A meeting with video and a raised hand](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting.png)
 

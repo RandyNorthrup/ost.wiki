@@ -31,6 +31,24 @@ viewer.
   (files and recordings from your meetings) and **Media** (your photos and
   videos).
 
+**Home**'s recent files, **Shared ▸ Shared with you** and **People** come
+from OneDrive's own services (SharePoint's recent files, shared-with-you
+and collaborator lists on your OneDrive's site), the ones Teams' OneDrive
+app and file picker read, with OneDrive's own rules for which items to
+leave out. So they list the same items in the same order as Teams.
+Microsoft Graph's recent and shared-with-me lists, which OST used before,
+stop returning data after November 2026.
+
+- **Shared with you** leaves out hidden files and files you shared
+  yourself, and sorts by **Date shared**; each row has **Date shared**,
+  **Shared by** and **Activity**.
+- **People** groups files by who shared them (you're left out), in the
+  order of your collaborators. A person's page also lists the files that
+  person owns, with their **Date shared** and **Shared by**.
+- The cloud file picker's **Shared with you** and **People**, and the
+  **Move to** and **Copy to** dialogs' shared places (folders only), use
+  the same lists.
+
 ![OneDrive's My files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/onedrive.png)
 
 ![Shared](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shared.png)

@@ -2,6 +2,7 @@
 
 **Get started**
 - [[Installation]]
+  - [Verifying downloads](Installation#verifying-downloads)
 - [[Building from source|Building-from-source]]
 - [[First sign-in|First-sign-in]]
 - [[The app window|App-window]]
@@ -51,10 +52,14 @@
 - [[Bluetooth headsets|Bluetooth-headsets]]
 - [[Translations]]
 - [[Privacy and data|Privacy-and-data]]
+  - [Sign-in storage](Privacy-and-data#sign-in-storage)
+  - [Flatpak permissions](Privacy-and-data#flatpak-permissions)
 - [[Differences from Teams|Differences-from-Teams]]
 
 **Help**
 - [[Help and feedback|Help-and-feedback]]
 - [[Troubleshooting]]
+  - [Camera not listed](Troubleshooting#camera-not-listed)
+  - [Sign in at every start](Troubleshooting#i-have-to-sign-in-at-every-start)
 - [[FAQ]]
 - [[Contributing]]

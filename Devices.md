@@ -1,6 +1,8 @@
 # Devices
 
-OST uses PipeWire for audio and V4L2 for cameras. Pick devices in
+OST uses PipeWire for audio and for cameras (the way Chromium, and so
+Teams on the web, gets its cameras), with V4L2 for cameras PipeWire doesn't
+offer. Pick devices in
 **Settings ▸ Devices** (see [Settings](Settings#devices)), on the pre-join
 screen, or during a call.
 
@@ -35,18 +37,49 @@ screen, or during a call.
 
 ## Video
 
-- **Camera** with its **Preview**. A camera another app holds can't be
-  opened; close the other app. `OST_CAMERA_DEVICE=/dev/videoN` picks this
-  instance's camera.
+- **Camera** with its **Preview**. The list comes from PipeWire's cameras,
+  with their proper names:
+  - USB (UVC) webcams;
+  - cameras only libcamera can drive, such as the built-in cameras of
+    laptops with Intel IPU6;
+  - virtual cameras that PipeWire offers as cameras.
+
+  V4L2 devices that PipeWire doesn't offer are listed too, such as a
+  v4l2loopback device while something writes to it (with
+  `exclusive_caps=0`, always), or the cameras of a system without
+  PipeWire. Raw device nodes that can't deliver a picture by themselves
+  (an IPU6's dozens of "ipu6" nodes, metadata, output-only and converter
+  nodes) aren't listed, and a camera that PipeWire offers both through
+  V4L2 and libcamera, or also as a V4L2 node, appears once. Built-in and
+  USB cameras come before virtual ones, so the default camera is the real
+  one. A camera saved as `/dev/videoN` that PipeWire now offers resolves
+  to that PipeWire camera, so your choice is kept.
+- **In the Flatpak** (or with `OST_CAMERA_PORTAL=1`), the cameras come
+  through the desktop's camera portal, which asks you once and then offers
+  only the cameras; OST lists and opens nothing else. A v4l2loopback device
+  that PipeWire doesn't offer isn't seen there.
+- **Pre-join to call**: the camera you turned on in the pre-join screen is
+  handed to the call when you join, and turning it off and straight on
+  again works too, without "Device or resource busy" or a lingering "Your
+  camera failed".
+- A camera another app holds can't be opened; close the other app.
+  `OST_CAMERA_DEVICE=/dev/videoN` or `pipewire:<node name>` picks this
+  instance's camera (see [Configuration](Configuration#environment-variables)).
 - **Automatically adjust camera controls** drives the camera's own
   automatic exposure, white balance, focus and gain (V4L2). Turned off,
   **Open camera settings** opens OST's **Camera settings** dialog: sliders
   and **Auto** boxes for the controls the camera offers, and **Restore
-  defaults**.
+  defaults**. A PipeWire camera uses the controls of the V4L2 device behind
+  it; libcamera cameras, and cameras through the camera portal, have no
+  such controls.
+
+If a camera is missing, see
+[Troubleshooting](Troubleshooting#camera-not-listed).
 
 ## Headsets and phones
 
-- **USB headset buttons**: OST reads the headset's telephony buttons and
+- **USB headset buttons** (not in the Flatpak, see
+  [Installation](Installation#flatpak)): OST reads the headset's telephony buttons and
   lights as Teams does. Known headsets answer (off-hook), hang up
   (on-hook), reject and mute; unknown vendors get mute, or full call
   control when the headset says it's a headset. **Settings ▸ Devices ▸

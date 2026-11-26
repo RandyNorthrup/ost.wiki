@@ -29,12 +29,50 @@ Checksums: [`SHA256SUMS`](https://github.com/RandyNorthrup/ost/releases/download
 
 Each one has the desktop app `ost-desktop` (menu entry **OST**) and the
 terminal client `teams-cli`. The .deb and .rpm packages put `teams-cli` in
-its own package. Check your download against the release's `SHA256SUMS`
-(in the folder you downloaded to):
+its own package. Before you install a download, verify it (see
+[Verifying downloads](#verifying-downloads)).
+
+## Verifying downloads
+
+From 0.3.0 on, every file on a release (the AppImage, the tarball, the
+.deb, .rpm and .flatpak packages, and `SHA256SUMS`) has a GitHub
+build-provenance attestation, signed through Sigstore. It proves that the
+file was built by the repository's release workflow
+(`.github/workflows/release.yml`) on GitHub's runners from the tagged
+commit, and that it hasn't changed since. Check a file with the
+[GitHub CLI](https://cli.github.com/) (2.49 or newer), in the folder you
+downloaded it to:
+
+```bash
+gh attestation verify OST-0.3.0-x86_64.AppImage -R RandyNorthrup/ost
+```
+
+To also require the release workflow and the release's tag:
+
+```bash
+gh attestation verify OST-0.3.0-x86_64.AppImage -R RandyNorthrup/ost \
+  --signer-workflow RandyNorthrup/ost/.github/workflows/release.yml \
+  --source-ref refs/tags/v0.3.0 --deny-self-hosted-runners
+```
+
+Use the file name and tag of the release you downloaded.
+
+The checksums in `SHA256SUMS` check the files you downloaded against it:
 
 ```bash
 sha256sum -c SHA256SUMS --ignore-missing
 ```
+
+On its own this only shows that the files weren't damaged on the way,
+since anyone who can change a file can change its checksum too. It proves
+that the files are the released ones once `SHA256SUMS` itself has passed
+`gh attestation verify`. Releases before 0.3.0, including 0.2.1 above,
+have checksums only.
+
+The AUR packages (coming soon) are built from the same release files: `ost-bin` checks
+the AppImage against the SHA-256 recorded when the release was published,
+and `ost` builds the tagged source. How the releases are built is in
+[SECURITY.md](https://github.com/RandyNorthrup/ost/blob/main/SECURITY.md#how-the-releases-are-built).
 
 ## Supported systems
 
@@ -93,11 +131,12 @@ sudo dnf install ./ost-desktop-*.fc45.x86_64.rpm ./teams-cli-*.fc45.x86_64.rpm  
 sudo zypper install --allow-unsigned-rpm ./ost-desktop-*.suse.tw.x86_64.rpm ./teams-cli-*.suse.tw.x86_64.rpm  # openSUSE
 ```
 
-The packages aren't signed, so zypper needs `--allow-unsigned-rpm`; check
-them against `SHA256SUMS` first. The files are the same as for the .deb. Fedora's and openSUSE's own FFmpeg
-leave out some patented codecs. If a video clip or a video background
-doesn't play, install the full FFmpeg from
-[RPM Fusion](https://rpmfusion.org/Howto/Multimedia) (Fedora) or Packman
+The packages aren't signed with an RPM key, so zypper needs
+`--allow-unsigned-rpm`; verify them first (see
+[Verifying downloads](#verifying-downloads)). The files are the same as
+for the .deb. Fedora's and openSUSE's own FFmpeg leave out some patented
+codecs. If a video clip or a video background doesn't play, install the
+full FFmpeg from [RPM Fusion](https://rpmfusion.org/Howto/Multimedia) (Fedora) or Packman
 (openSUSE). Calls and meetings don't need it.
 
 ## Flatpak
@@ -115,13 +154,24 @@ flatpak run io.github.RandyNorthrup.ost
 
 The sandbox has its own settings and sign-in
 (`~/.var/app/io.github.RandyNorthrup.ost`), so you sign in there once more.
-Screen sharing goes through your desktop's portal. The bundle doesn't update
+Screen sharing, opening links and picking files go through your desktop's
+portals. The bundle doesn't update
 itself: install the next release's bundle the same way. OST isn't on
 Flathub, because Flathub's policy doesn't accept AI-generated manifests or
 submissions.
 
+The Flatpak has access to the GPU only, not to other devices. Cameras
+come through the desktop's camera portal (`xdg-desktop-portal`), which
+asks you once and then shows OST only the cameras PipeWire offers; a
+v4l2loopback device that PipeWire doesn't offer isn't seen. Each of the
+Flatpak's permissions is listed in
+[Privacy and data](Privacy-and-data#flatpak-permissions).
+
 In the Flatpak:
 
+- USB headsets' call buttons, lights and ring aren't available: they need
+  access to all devices, which the Flatpak doesn't have. Use the .deb,
+  .rpm or AppImage for them.
 - The Bluetooth headset answer and hang-up setup isn't available, because
   it needs a system D-Bus name the sandbox can't own. Mute works.
 - **Start with the computer** isn't available yet.
@@ -205,7 +255,9 @@ sh /usr/share/ost-desktop/install-hfp-calls.sh   # .deb and .rpm
 sh packaging/install-hfp-calls.sh                # from the tarball's folder
 ```
 
-See [[Bluetooth headsets|Bluetooth-headsets]].
+The script lists every change and asks before it makes any;
+`--dry-run` only lists them. It isn't available in the Flatpak. See
+[[Bluetooth headsets|Bluetooth-headsets]].
 
 ## Optional: Teams-style banners on Wayland
 
@@ -245,7 +297,7 @@ rm ~/.local/bin/ost-desktop ~/.local/share/applications/io.github.RandyNorthrup.
 ```
 
 To remove your settings and caches as well: `~/.config/ost`,
-`~/.config/teams-cli`, `~/.local/state/ost`, `~/.cache/ost` and
-`~/.local/share/ost` (for the Flatpak,
-`~/.var/app/io.github.RandyNorthrup.ost`). Your sign-in tokens are in the
-keyring under the service name `ost`.
+`~/.config/teams-cli`, `~/.local/state/ost`, `~/.cache/ost`,
+`~/.local/share/ost`, and the web profiles in `~/.local/share/OST` and
+`~/.cache/OST` (for the Flatpak, `~/.var/app/io.github.RandyNorthrup.ost`).
+Your sign-in tokens are in the keyring under the service name `ost`.

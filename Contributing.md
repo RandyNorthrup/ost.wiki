@@ -42,7 +42,12 @@ Things that knowingly differ are listed on
 
 1. Fork the repository and branch from `main`.
 2. Build and test: `cargo test --workspace` and `just check` (rustfmt,
-   clippy). See [[Building from source|Building-from-source]].
+   clippy). Runs of the desktop test harness need a
+   `cargo build -p ost-desktop --features test-harness` build. See
+   [[Building from source|Building-from-source]]. CI also audits the
+   dependencies on every push and pull request (`cargo deny` and
+   `cargo audit`: RustSec advisories, licenses, sources); a new dependency
+   must come from crates.io under a permissive license.
 3. For interface changes, compare with Teams side by side at the same
    window size and scale, and include before and after pictures taken with
    a test account.

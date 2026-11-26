@@ -16,7 +16,8 @@ services Teams does.
 
 ## Get started
 
-1. [[Install OST|Installation]] from the latest release, or
+1. [[Install OST|Installation]] from the latest release
+   ([verify the download](Installation#verifying-downloads)), or
    [[build it from source|Building-from-source]].
 2. [[Sign in|First-sign-in]] with your work or school account.
 3. Take the feature tour below, or press **F1** in OST for its built-in Help.
@@ -80,7 +81,10 @@ services Teams does.
 - [[Configuration and environment variables|Configuration]]
 - [[Bluetooth headsets|Bluetooth-headsets]]
 - [[Translations]]
-- [[Privacy and data|Privacy-and-data]]
+- [[Privacy and data|Privacy-and-data]]: [sign-in storage](Privacy-and-data#sign-in-storage),
+  [Flatpak permissions](Privacy-and-data#flatpak-permissions),
+  [optional system changes](Privacy-and-data#optional-system-changes)
+- [Verifying downloads](Installation#verifying-downloads)
 - [[Differences from Teams|Differences-from-Teams]]
 - [[Troubleshooting]] and [[FAQ]]
 - [[Contributing]]
@@ -91,6 +95,7 @@ services Teams does.
 - [Report a problem](https://github.com/RandyNorthrup/ost/issues/new?template=report-a-problem.yml)
 - [Ideas and Q&A](https://github.com/RandyNorthrup/ost/discussions)
 - [Privacy](https://github.com/RandyNorthrup/ost/blob/main/PRIVACY.md)
+- [Security](https://github.com/RandyNorthrup/ost/blob/main/SECURITY.md)
 - [MIT license](https://github.com/RandyNorthrup/ost/blob/main/LICENSE)
 
 Microsoft, Microsoft Teams, Microsoft 365, OneDrive, Outlook, Loop and

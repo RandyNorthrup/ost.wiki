@@ -22,7 +22,10 @@ preview and lets you set up before **Join now**:
 
 - **Camera** on or off, and **Effects and avatars** (the quick picker of
   backgrounds, filters and avatars; see
-  [Video effects and clips](Video-effects-and-clips)).
+  [Video effects and clips](Video-effects-and-clips)). With the camera on,
+  **Join now** hands the preview's camera to the call, so it stays on
+  without "Device or resource busy". The cameras listed are those in
+  [Devices](Devices#video).
 - **Microphone** on or off, with the speaker and microphone choice.
 - The audio choice: **Computer audio**, **Phone audio** ("We'll give you a
   number to call after you join, or we can call you."), **Room audio**

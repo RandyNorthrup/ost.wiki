@@ -109,7 +109,10 @@ flatpak build-bundle repo OST-0.2.1-x86_64.flatpak io.github.RandyNorthrup.ost -
 
 `desktop/packaging/flatpak/cargo-sources.json` must match `Cargo.lock`.
 Regenerate it with flatpak-builder-tools' `flatpak-cargo-generator.py
-Cargo.lock -o desktop/packaging/flatpak/cargo-sources.json`.
+Cargo.lock -o desktop/packaging/flatpak/cargo-sources.json`. The release
+workflow uses the generator at a pinned commit, checked against its
+SHA-256, with its Python dependencies installed by hash from
+`desktop/packaging/flatpak/cargo-generator-requirements.txt`.
 
 ## Install what you built
 
@@ -134,16 +137,46 @@ just check                 # rustfmt check, clippy, and compile the tests
 
 The desktop app is also its own end-to-end test driver: run with a PNG
 path as its first argument and a test flag, it drives itself against a
-**test account**, captures pictures and quits. The flags are listed in
+**test account**, captures pictures and quits. The harness is compiled in
+only with the `test-harness` cargo feature, which development and CI
+builds turn on and release packages never do:
+
+```bash
+cargo build -p ost-desktop --features test-harness
+```
+
+A build without it (every release package, and a plain `cargo build
+--release -p ost-desktop`) refuses the harness flags and positional
+capture paths at launch (`unrecognized option`, exit status 2), ignores
+`OST_QML_DIR`, `OST_CQF_ALWAYS` and `OST_VOICE_PROFILE_WAV`, and its
+script hooks (`--cal-page-steps`, `--loop-steps`) do nothing. CI checks
+that a release build refuses them.
+
+The flags are listed in
 [docs/desktop.md](https://github.com/RandyNorthrup/ost/blob/main/docs/desktop.md#test-harness).
+Among them:
+
+- `--prejoin-camera-test`: the camera handed from the pre-join preview to
+  the call, twice (join, camera toggles, leave, join again), with a solo
+  meeting it makes and deletes, or `--join-url=<link>`.
+- `--shared-files-test [--shots=<dir>]`: read only; OneDrive's Shared
+  rows, Browse files by People and the cloud file picker's Shared with you
+  and People, to compare with Teams.
+- `--sign-out-test`: signs out 15 s after signing in, as the profile menu
+  does; OST restarts and removes the profile's web storage. Use a spare
+  profile.
+
 Tests that talk to Teams act for real (they send messages, schedule
 meetings), so never run them on your own account.
 
 ## Development tips
 
-- `OST_QML_DIR=desktop/qml` makes a debug build load the QML from your
-  checkout instead of the compiled-in copy, so QML edits need only a restart.
+- `OST_QML_DIR=desktop/qml` makes a `test-harness` build load the QML from
+  your checkout instead of the compiled-in copy, so QML edits need only a
+  restart.
 - `RUST_LOG=info` logs the engine and backend to stderr. The app always
-  writes its own log to `~/.local/state/ost/ost-desktop.log`.
+  writes its own log to `~/.local/state/ost/ost-desktop.log`. Both have
+  tokens, cookies and token, code and signature parameters removed from
+  every line before it is written.
 - After changing dependencies, regenerate the third-party notices shown in
   Settings ▸ About: `just notices`.

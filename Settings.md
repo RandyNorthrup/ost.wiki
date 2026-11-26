@@ -226,6 +226,16 @@ Your current account has **Refresh license and restart** and **Manage**
 profile that runs in its own window; add one from your picture ▸ **Add
 another account** (see [Configuration](Configuration#several-accounts)).
 
+When OST can't keep your sign-in in the system keyring, an OST card here
+says so. "Your sign-in isn't saved" means there's no working keyring, so
+you'll sign in again the next time OST starts; start and unlock a keyring
+such as GNOME Keyring or KWallet, then restart OST. Its switch, **Stay
+signed in without a keyring**, keeps the sign-in in a file readable only by
+you instead, which is less secure than a keyring ("Your sign-in is saved in
+a file"); OST moves it to the keyring once one is available. With
+`OST_NO_KEYRING=1` set, the card says so and has no switch. See
+[Sign-in storage](Privacy-and-data#sign-in-storage).
+
 ![Settings ▸ Accounts and orgs](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-accounts.png)
 
 ## Privacy
@@ -259,7 +269,10 @@ another account** (see [Configuration](Configuration#several-accounts)).
   viewer** page: **Enable data viewing**, a **Diagnostic data viewer
   connection string** and **Connect**. OST sends Microsoft no telemetry;
   the viewer lists the few calls OST makes on its own (update check, Report
-  a problem, suggested-reply feedback).
+  a problem, suggested-reply feedback). It streams over plain HTTP only to
+  this device (a loopback address such as `127.0.0.1`); a viewer on another
+  device needs an `https://` address or an SSH tunnel (see
+  [Privacy and data](Privacy-and-data#view-diagnostic-data)).
 - **Extended diagnostics data**: keep a longer log for debugging.
 - **Identify me in attendance reports**: let a meeting or event organizer
   see your attendance.
@@ -328,10 +341,14 @@ See [Accessibility](Accessibility).
 
 **Video settings**
 
-- **Camera** and its **Preview**.
+- **Camera** and its **Preview**. The list has PipeWire's cameras (USB
+  webcams, libcamera cameras such as Intel IPU6 built-in cameras, virtual
+  cameras) and V4L2 devices PipeWire doesn't offer, each once; see
+  [Devices](Devices#video).
 - **Automatically adjust camera controls**, and **Open camera settings**
   for the camera's brightness, contrast and other controls (some cameras
-  don't offer all of them).
+  don't offer all of them; libcamera cameras and cameras through the
+  Flatpak's camera portal offer none).
 - **Green Screen** (with **What is your background color?**), **Mirror my
   video**, **Adjust brightness** and **Soft focus**.
 

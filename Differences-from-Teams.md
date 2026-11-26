@@ -13,7 +13,7 @@ else that differs is a bug: please
 | App name in menus | Teams says "Quit Teams" and "About Teams"; OST says "Quit OST" and "About OST". |
 | Fonts and icons | Teams uses Segoe UI, which OST can't ship. OST uses Segoe UI when your computer has it and the open Selawik font otherwise, Cascadia Mono for code (as Teams does), Fluent UI System Icons, and Teams' own glyphs where Fluent lacks them. |
 | Help | Teams' Help window shows Microsoft's help; OST's shows OST's own help articles (built in, offline). |
-| Feedback | Teams sends Report a problem, compliments and ideas to Microsoft. OST opens a pre-filled **public** issue on OST's GitHub that you review and submit yourself; it never posts anything or adds your e-mail address. |
+| Feedback | Teams sends Report a problem, compliments and ideas to Microsoft. OST opens a **public** issue on OST's GitHub with only your text and contact answer, which you review and submit yourself; the version, system and any log lines go to a local details file for you to review and attach. It never posts anything or adds your e-mail address. |
 | Telemetry | Teams sends telemetry to Microsoft; OST sends none. The few calls OST makes on its own (the update check, Report a problem, suggested-reply feedback) are listed in Settings ▸ Privacy ▸ View Diagnostic Data. |
 | Updates | Teams updates through Microsoft. OST checks OST's GitHub releases; **Update now** opens the release page. |
 | Translations | OST's repository holds none of Microsoft's translations; they're downloaded from Microsoft's CDN on first use of a language. See [Translations](Translations). |

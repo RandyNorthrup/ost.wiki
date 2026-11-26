@@ -11,8 +11,9 @@ content on the right.
 - The first start shows Microsoft's sign-in page inside OST's window (see
   [First sign-in](First-sign-in)). OST signs in the way Teams on the web
   does and renews the sign-in by itself afterwards.
-- **Sign out**: your picture ▸ **Sign out**. OST forgets the account's
-  tokens and shows the sign-in page again.
+- **Sign out**: your picture ▸ **Sign out**. OST deletes the account's
+  tokens, restarts, deletes that account's web data and shows the sign-in
+  page again (see [Privacy and data](Privacy-and-data#signing-out)).
 - **Switching accounts**: each account runs as its own profile in its own
   window; your picture lists the others (**Switch to account**) and **Add
   another account** (see [Presence and status](Presence-and-status#accounts)).

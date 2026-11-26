@@ -14,26 +14,48 @@ for an OST call and hand its buttons to OST. That needs a one-time setup.
 
 ## Set it up (stock PipeWire and WirePlumber)
 
-From `/usr/share/ost-desktop/` with the .deb or .rpm packages, the tarball's
-`packaging/` folder, or `desktop/packaging/` in a checkout (the Flatpak can't
-do this: the sandbox can't own the system D-Bus name it needs):
+The script is in `/usr/share/ost-desktop/` with the .deb or .rpm
+packages, in the tarball's `packaging/` folder, or in `desktop/packaging/`
+in a checkout. It isn't available in the Flatpak: the sandbox can't own the
+system D-Bus name it needs.
 
 ```bash
-sh install-hfp-calls.sh          # asks before changing ModemManager
-sh install-hfp-calls.sh --yes    # no questions
+sh install-hfp-calls.sh --dry-run                  # only list the changes
+sh install-hfp-calls.sh                            # list the changes and ask
+sh install-hfp-calls.sh --yes                      # the file changes, without asking
+sh install-hfp-calls.sh --disable-modemmanager     # also agree to stopping ModemManager
 ```
 
-What it does:
+Before it changes anything, the script lists every change.
 
-1. Installs `~/.config/wireplumber/wireplumber.conf.d/ost-hfp-calls.conf`,
-   which tells PipeWire's Bluetooth gateway to look for OST's modem (and
-   only OST's), then restarts WirePlumber.
-2. Installs `/etc/dbus-1/system.d/ost-hfp-calls.conf` with `sudo`, which
-   lets your user own ModemManager's name on the system bus.
-3. If ModemManager runs **without** a modem, it is stopped and disabled
-   (it holds that name otherwise). If you have a real modem, it is left
-   alone and the call buttons stay unavailable; mute still works. See
-   "Patched PipeWire" below for that case.
+- `--dry-run` only lists them and changes nothing.
+- A plain run asks before it makes them. Without a terminal to ask at, it
+  changes nothing.
+- `--yes` makes the file changes without asking. It leaves ModemManager
+  alone.
+- ModemManager is touched only with `--disable-modemmanager`, or when you
+  answer yes to its own separate question. With a modem present, it is
+  never touched.
+
+The changes:
+
+1. `~/.config/wireplumber/wireplumber.conf.d/ost-hfp-calls.conf`, which
+   tells PipeWire's Bluetooth gateway to look for OST's modem (and only
+   OST's, never a real modem's). WirePlumber is restarted, so audio pauses
+   for a moment.
+2. `/etc/dbus-1/system.d/ost-hfp-calls.conf`, installed with `sudo`, which
+   lets your user own ModemManager's name on the system bus. Nobody else
+   gains anything.
+3. Only with your separate yes: if ModemManager runs **without** a modem,
+   it is stopped and disabled, since it holds that name otherwise. A modem
+   plugged in later isn't detected until ModemManager is enabled again. If
+   you have a real modem, ModemManager is left alone and the call buttons
+   stay unavailable; mute still works. See "Patched PipeWire" below for
+   that case.
+
+A file of yours already in the way is backed up first. The script records
+what it changed (files it replaced, folders it created, ModemManager's
+earlier state) in `~/.local/share/ost/hfp-calls/` for `--uninstall`.
 
 OST holds the name only while it runs and has the headset's buttons
 (**Settings ▸ Devices**, Teams' "Transfer controls to this app"). Only your
@@ -52,11 +74,13 @@ PipeWire can see or end OST's calls; other users and services can't.
 ## Undo it
 
 ```bash
-sh install-hfp-calls.sh --uninstall
+sh install-hfp-calls.sh --uninstall             # add --dry-run to only list what it undoes
 ```
 
-This removes both files, restarts WirePlumber, and enables ModemManager
-again if the script had disabled it.
+This puts everything back as it was: files it replaced are restored, the
+files it added are removed, the folders it created are removed if they're
+empty, ModemManager is enabled and started again if it was before, and
+WirePlumber is restarted.
 
 ## Patched PipeWire (the other way)
 

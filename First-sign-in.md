@@ -14,10 +14,18 @@ sign-in page, shown inside OST's window.
    Authenticator, a code, a security key).
 4. OST opens on Chat. From now on it renews the sign-in by itself.
 
-OST keeps its tokens in your system keyring (GNOME Keyring, KWallet or
-another Secret Service), never in plain files unless you start it with
-`OST_NO_KEYRING=1`. Embedded apps (Loop, Planner, Whiteboard and others) are
-signed in through the same session, as in Teams.
+OST keeps its tokens only in your system keyring (GNOME Keyring, KWallet
+or another Secret Service). Without a working keyring it keeps them in
+memory and asks you to sign in again the next time it starts; **Settings ▸
+Accounts and orgs** says so. There, **Stay signed in without a keyring**
+(or starting OST with `OST_NO_KEYRING=1`) stores them in a file readable
+only by you, but not encrypted, which is weaker than a keyring. Tokens an
+older OST wrote to that file are moved out of it. See
+[Sign-in storage](Privacy-and-data#sign-in-storage).
+
+Embedded apps (Loop, Planner, Whiteboard and others) are signed in through
+the same session, as in Teams. Each account (`OST_PROFILE`) has its own web
+storage for them.
 
 ## More accounts
 
@@ -27,7 +35,10 @@ Each account runs as its own profile in its own window; see
 
 ## Signing out
 
-Select your picture ▸ **Sign out**. OST forgets the account's tokens.
+Select your picture ▸ **Sign out**. OST deletes the account's tokens and
+restarts, and before it opens again it deletes that account's web data
+(cookies, site storage, cache), so the next sign-in starts fresh. See
+[Privacy and data](Privacy-and-data#signing-out).
 
 ## The terminal client
 
