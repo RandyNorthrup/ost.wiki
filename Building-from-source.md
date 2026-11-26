@@ -162,6 +162,9 @@ Among them:
 - `--shared-files-test [--shots=<dir>]`: read only; OneDrive's Shared
   rows, Browse files by People and the cloud file picker's Shared with you
   and People, to compare with Teams.
+- `--chatlist-churn-test=<n>`: n chat-list updates in a row (a chat hidden, then
+  shown again, every 100 ms) without touching the server, to measure memory
+  and responsiveness during bursts; `--chatlist-watch` logs the list's state.
 - `--sign-out-test`: signs out 15 s after signing in, as the profile menu
   does; OST restarts and removes the profile's web storage. Use a spare
   profile.
