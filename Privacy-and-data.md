@@ -183,11 +183,14 @@ again if it was. The headset's mute button works without any of this.
 ## Feedback
 
 Report a problem and Give a compliment open a **public** issue on OST's
-GitHub in your browser. The issue form holds only what you typed and your
-answer to **May we contact you about your feedback?**; OST doesn't post
-anything itself, and nothing else leaves your device when the form opens.
-You review it and decide whether to submit it under your own GitHub
-account. Replies come on the issue. Your e-mail address is never added.
+GitHub in your browser. Before the browser opens, OST shows what GitHub
+will receive: the text you typed and your answer to **May we contact you
+about your feedback?** With **Open filled-in form** they're part of the
+page's address, so GitHub receives them as soon as the page opens, even if
+you never select Create. With **Copy text and open a blank form**, GitHub
+gets nothing you typed until you paste it in and select Create. OST
+doesn't post anything itself, and nothing else leaves your device. You
+decide whether to submit the issue under your own GitHub account. Replies come on the issue. Your e-mail address is never added.
 
 Everything else stays in a folder on your device that OST opens for you
 (`~/.cache/ost/feedback/<time>/`, readable only by you), for you to review

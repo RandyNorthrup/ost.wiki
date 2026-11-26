@@ -50,10 +50,18 @@ opens Teams' form, "Submit feedback to OST":
   share** adds OST's recent log lines to the details file, with names,
   e-mail addresses, phone numbers, ids, message text and tokens masked
   first) and **May we contact you about your feedback?**
-- **Submit** opens GitHub's new-issue page with only your text (and a
-  title from its first line) and your contact answer filled in. Nothing
-  else leaves your device when the page opens.
-- At the same time OST opens the report's folder on your device
+- **Submit** first shows what GitHub will receive: a title made from your
+  text's first line, your text, and your answer to **May we contact you
+  about your feedback?** Then choose:
+  - **Open filled-in form**: your browser opens the issue on OST's GitHub
+    with those filled in. They're part of the page's address, so **GitHub
+    receives them as soon as the page opens, even if you never select
+    Create**.
+  - **Copy text and open a blank form**: your text goes on the clipboard
+    and an empty issue form opens. GitHub gets nothing you typed until you
+    paste it in (Ctrl+V) and select **Create**.
+  - **Back**: return to the form.
+- Either way OST opens the report's folder on your device
   (`~/.cache/ost/feedback/<time>/`, readable only by you). It holds **OST
   report details.txt**: OST's version, your operating system, where in
   OST you sent it from, the names of your screenshots and files and, if
@@ -87,7 +95,10 @@ feedback portal works.
 - **Suggested reply feedback** ("Help us improve our suggestions"): the
   issue form holds your comment or the reasons you picked; the details,
   including the message the suggestions were for when you choose to attach
-  it, go to a details file for you to review and attach.
+  it, go to a details file for you to review and attach. Before you select
+  **Send**, the form tells you that GitHub receives your comment (or the
+  reasons you picked) as soon as the page opens, even if you never select
+  Create.
 - **Call quality survey**: with **Settings ▸ Privacy ▸ Ask me about call
   quality after calls** on (off by default), OST sometimes asks "How was
   the call quality?" after a call. **Good** sends nothing. **Had issues**
