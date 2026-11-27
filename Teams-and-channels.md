@@ -118,6 +118,12 @@ A channel with the **Threads** layout reads like a chat, in its
 
 ![A thread in its own window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-thread-window.png)
 
+!["A channel owner set this channel to a threads layout" above a threads channel, two threads with their replies](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-threads-banner.png)
+
+![Open threads: the channel's threads with their last reply; the header has folded the tabs into Conversation ▾](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-threads-list.png)
+
+![A thread in the side pane with Send to: thread only](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-thread-pane.png)
+
 ## Channel header and menu
 
 The channel header has **Meet now** (with **Schedule a meeting** in its

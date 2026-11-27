@@ -16,6 +16,7 @@ incoming calls, and the test notification. What notifies you is set in
   goes to the chat without opening OST) and **Send reaction** (a quick
   like). **More options** has **Go to Notification settings**; **Dismiss**
   closes it. Select the banner to open the chat.
+  ![A chat banner with a quick reply typed in](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-quick-reply.png)
 - **@mentions**: the same banner, marked as a mention, for personal,
   channel, team, tag and Everyone mentions.
 - **Meeting started**: the meeting's title with **Join** and **Chat**.

@@ -100,7 +100,11 @@ If a camera is missing, see
   Audio device button controls ▸ Sync audio device buttons when in use on
   this app** keeps them working while OST is in use.
 - **Transfer controls to this app**: when another app (or another OST
-  window) has the headset's buttons, this takes them over.
+  window) has the headset's buttons, this takes them over. When a headset
+  is plugged in while another OST has its buttons, OST asks **Transfer
+  audio device buttons to this app?** (**Transfer controls** / **Cancel**).
+
+  ![Transfer audio device buttons to this app? over Settings ▸ Devices](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/devices-headset.png)
 - **Bluetooth headsets**: see [Bluetooth headsets](Bluetooth-headsets).
 - **Better Together**: a Teams phone (desk phone) nearby can pair with OST.
   The phone's request shows Teams' "Connection request"; once paired it
