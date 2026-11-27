@@ -4,19 +4,33 @@ OST is a Microsoft Teams client. It talks to the same services Teams does,
 for your signed-in account only, and only to do what you ask. Your
 organization's Microsoft 365 policies apply as they do in Teams. The full
 statement is in
-[PRIVACY.md](https://github.com/RandyNorthrup/ost/blob/main/PRIVACY.md).
+[PRIVACY.md](https://github.com/RandyNorthrup/ost/blob/main/PRIVACY.md);
+how OST protects your sign-in and how the releases are built is in
+[SECURITY.md](https://github.com/RandyNorthrup/ost/blob/main/SECURITY.md).
 
 ## What OST sends
 
 - **No telemetry, no analytics, no crash reporting.** OST sends nothing to
   the OST project. The few things it fetches from outside Microsoft are
   listed below.
-- **Microsoft's services**, over HTTPS: Microsoft Teams and Skype's
-  services, Microsoft's sign-in, Microsoft Graph, Microsoft 365 (Substrate
-  search, Outlook, your organization's SharePoint and OneDrive, the Office
-  viewers, Loop, Whiteboard and Copilot), Microsoft's content networks for
-  Teams' own resources (backgrounds, emoji, Teams' translated strings), and
-  the media relays and servers Teams' services hand out for each call.
+- **Microsoft's services**, over HTTPS, for your account:
+  - Teams and Skype services: `teams.microsoft.com`,
+    `teams.cloud.microsoft`, `teams.live.com`,
+    `*.trouter.teams.microsoft.com` (notifications), `*.skype.com`
+    (registrar, chat, presence, calls), `ic3.teams.office.com`,
+    `config.teams.microsoft.com` (Teams' feature settings).
+  - Sign-in: `login.microsoftonline.com`, `login.microsoft.com`.
+  - Microsoft Graph: `graph.microsoft.com`.
+  - Microsoft 365: `substrate.office.com` (search), `outlook.office.com`,
+    your organization's `*.sharepoint.com` (files, OneDrive),
+    `*.officeapps.live.com` (Office viewers), Loop, Whiteboard and Copilot.
+  - Microsoft's content networks for Teams' own resources:
+    `statics.teams.cdn.office.net` (backgrounds, Teams' translated
+    strings), `teams.public.onecdn.static.microsoft` (emoji),
+    `res.public.onecdn.static.microsoft` (video clip music),
+    `res.cdn.office.net`.
+  - Calls and meetings: the media relays and servers Teams' services hand
+    out for each call.
 - **The Microsoft 365 web apps** that OST shows inside its window, as Teams
   does, run Microsoft's own web code, which can send Microsoft its usual
   web-app telemetry. OST neither adds to it nor blocks it.
@@ -136,14 +150,17 @@ its manifest
 ([`desktop/packaging/flatpak/io.github.RandyNorthrup.ost.yml`](https://github.com/RandyNorthrup/ost/blob/main/desktop/packaging/flatpak/io.github.RandyNorthrup.ost.yml)):
 
 - **Network**: Teams' services, calls and the embedded web apps.
-- **Wayland, or X11** where there's no Wayland session.
+- **Wayland, or X11** where there's no Wayland session (with X11's shared
+  memory, which X11 rendering needs).
 - **The GPU** only. Cameras come through the desktop's camera portal,
   which asks you once and then shows OST only the cameras (PipeWire's); no
   other devices are visible. USB headsets' call buttons, lights and ring
   (HID) would need access to all devices, so they aren't available in the
   Flatpak: use the .deb, .rpm or AppImage for them.
 - **PipeWire and PulseAudio**: microphones, speakers, ringtones and the
-  screen-share streams the desktop's portal hands over.
+  screen-share streams the desktop's portal hands over. With PulseAudio,
+  Flatpak also shows the sandbox the sound card nodes (`/dev/snd`); OST
+  doesn't open them.
 - **The Downloads folder** only: downloaded files go there, as in Teams.
   Nothing else in your home folder is visible to it.
 - **Session bus names**: notifications, the keyring (Secret Service), the
@@ -153,6 +170,10 @@ its manifest
   NetworkManager (work location from the Wi-Fi network's name), BlueZ (a
   Bluetooth scan for nearby Teams Rooms while the pre-join screen looks for
   them; nothing is paired or changed).
+
+The KDE runtime adds read access to KDE's global settings (`kdeglobals`:
+theme, fonts) and the bus names KDE apps use to follow settings changes and
+the global menu.
 
 Screen sharing, opening links and picking files go through the desktop
 portals, which ask you each time.
