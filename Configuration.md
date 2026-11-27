@@ -14,13 +14,15 @@ computer.
 | `ost-desktop -h` / `--help` | Prints the options and exits. |
 | `ost-desktop -V` / `--version` | Prints the version (`ost-desktop 0.2.1`) and exits. |
 | `ost-desktop --room` | Runs as a Teams Rooms device (see [Room mode](Room-mode)); the same as `OST_ROOM=1`. |
+| `ost-desktop '<Teams link>'` | Opens a Teams link (a meeting's join link, `msteams:…`, `https://teams.microsoft.com/l/…`) in the running window, or starts OST with it: a meeting's link shows its pre-join screen. Only Teams links are taken; see [Meeting links](Meeting-links). |
 
 OST has other arguments for its test harness (screenshots and scripted
 checks). They're for development, built in only with the `test-harness`
 cargo feature, and listed in
 [docs/desktop.md](https://github.com/RandyNorthrup/ost/blob/main/docs/desktop.md#test-harness).
 Release packages don't have them: there, any other argument is refused
-with `unrecognized option` and exit status 2 (Qt's own options such as
+with `unrecognized option` (a link that isn't Teams': `refused`) and exit
+status 2 (Qt's own options such as
 `-platform` still work). See
 [Building from source](Building-from-source#tests).
 

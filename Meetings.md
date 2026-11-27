@@ -14,6 +14,9 @@ see [Meeting controls](Meeting-controls); for calls see
   banner. A channel meeting's post has **Join** too.
 - **Join with an ID** (Calendar ▸ Meet now ▾) joins with a **Meeting ID**
   and **Meeting passcode**.
+- Open a meeting link: a link in a chat, `ost-desktop '<link>'` or an
+  `msteams:` link opens its pre-join screen in OST (see
+  [Meeting links](Meeting-links)).
 
 ### The pre-join screen
 
