@@ -14,6 +14,16 @@ endorsed by or supported by Microsoft**. You sign in with your own
 Microsoft work or school account, and OST talks to the same Microsoft 365
 services Teams does.
 
+## Sponsor OST
+
+OST is free and open source, built and maintained in the open. If it's useful
+to you, you can support its development:
+
+<p>
+  <a href="https://github.com/sponsors/RandyNorthrup"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor_on_GitHub-DB61A2?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
+  <a href="https://www.paypal.com/donate/?hosted_button_id=Q9VC7B42R7K82"><img alt="Donate with PayPal" src="https://img.shields.io/badge/Donate_with_PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white"></a>
+</p>
+
 ## Get started
 
 1. [[Install OST|Installation]] from the latest release

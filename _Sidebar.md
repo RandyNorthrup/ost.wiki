@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[Sponsor OST](https://github.com/sponsors/RandyNorthrup)** · [Donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=Q9VC7B42R7K82)
+
 **Get started**
 - [[Installation]]
   - [Verifying downloads](Installation#verifying-downloads)
