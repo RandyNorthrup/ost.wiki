@@ -42,7 +42,10 @@ Teams too.
   channels with **Say something about this**, or **Copy link**. It posts
   the app's card (see [Chat messages](Chat-messages#cards-and-previews)).
 - An app opened in the app bar has its own header menu: **Reload app**,
-  **About** and **Share app**.
+  **About** and **Share app**. It opens under its **···** button, right
+  edges aligned, at any window size.
+
+  ![Whiteboard's header menu (Reload app, About, Share app)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-header-menu.png)
 - A notification-only bot shows **About this bot**: "This bot sends
   notifications only. You're not able to chat with or @mention it."
 - An app's permissions (camera, microphone, location, notifications and
@@ -143,7 +146,9 @@ list** and **Apps**; in chats it opens the app picker at once.
 - **Lists** and **SharePoint**: a new or existing list, or a SharePoint
   page or library.
 - An app's own configuration page opens in OST's host; **Save** adds the
-  tab. **Settings** in the tab's menu opens the configuration again.
+  tab. **Settings** in the tab's menu opens the configuration again; as in
+  Teams, it's offered only for apps that can be set up again (not, for
+  example, a channel's Notes tab).
 - App tabs run inside OST; **Open tab in new window** pops one out into its
   own window.
 
@@ -154,6 +159,8 @@ list** and **Apps**; in chats it opens the app picker at once.
 ![Lists (or SharePoint) tab after + ▸ New list](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-lists-tab.png)
 
 ![Website tab configuration dialog (Tab name, URL)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-website-tab.png)
+
+![SharePoint's own tab configuration page in OST's host (Add content to your Teams channel from …)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/apps-tab-config.png)
 
 ## Apps in conversations
 

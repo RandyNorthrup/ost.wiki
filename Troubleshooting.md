@@ -149,4 +149,4 @@ To collect a fuller log for a report: right-click OST's tray icon ▸
 **Help ▸ Collect Support Files**. OST writes a folder with its log and
 version to your Desktop; look through it before attaching anything.
 
-![Report a problem form (Ctrl+Alt+Shift+R) with sample text, Yes, share selected](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-report.png)
+![Report a problem form (Ctrl+Alt+Shift+R) with sample text and a screenshot, Yes, share selected](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-report.png)

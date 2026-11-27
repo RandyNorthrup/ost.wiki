@@ -87,13 +87,21 @@ See [Configuration](Configuration#several-accounts).
 
 ## The tray and taskbar
 
-- OST's **tray icon** shows your presence. Its menu sets your status and
-  has **Help ▸ Collect Support Files** and **Quit OST**. Clicking the icon
-  shows or hides the window.
+- OST's **tray icon** shows your presence. Its menu has your name (and
+  organization; select it to show the window), your status with a submenu
+  to set it, **Help ▸ Collect Support Files** and **Quit OST**. Clicking
+  the icon shows or hides the window.
 - **Close to tray**: with **Settings ▸ General ▸ On close, keep the
   application running** on, closing the window leaves OST running in the
   tray, so calls and notifications still reach you. **Quit OST** in the
   tray menu ends it.
 - The unread count (or your presence) is drawn on the window icon, and the
   count is sent as a launcher badge (KDE task manager, GNOME docks), as
-  Teams overlays its taskbar button.
+  Teams overlays its taskbar button. Docks show the badge only for an app
+  with an installed desktop entry, so an OST started outside a package
+  writes its own entry and icon for your user (only when none with its id
+  is installed; never in Flatpak or Snap).
+
+![The tray menu on KDE Plasma: name, status, Help, Quit OST](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-tray.png)
+
+![The unread count on OST's KDE Plasma taskbar button](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-badge.png)

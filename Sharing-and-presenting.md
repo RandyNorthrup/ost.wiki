@@ -50,8 +50,24 @@ without the picker.
   and you **Give control** or **Deny** from the alert. When you share a
   single window on Wayland, OST can't find where the window is, so it
   answers that control isn't allowed, as Teams does when control is off.
+- **Viewers**: **Take control** in the bar asks "Request control?"
+  (**Request**); the button then reads **Waiting for approval** until the
+  presenter answers. People who join while someone already shares can
+  take control too. While you control someone's screen, your clicks and
+  typing go to it; **Stop control** ends it. On Linux the desktop asks the
+  presenter once (Remote Control) before input reaches their screen.
+- Your second share in the same call, and a camera turned off and on
+  again, reach everyone, OST and Teams alike.
 
 ![The sharing control bar](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-control-bar.png)
+
+![The share tray with Standout picked under Presenter mode](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-presenter-tray.png)
+
+![A viewer's stage: OST Test 3 presenting a window in Standout, the presenter cut out in front of the content](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-presenter.png)
+
+![A viewer's bar with Waiting for approval after Take control ▸ Request](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-control.png)
+
+![The presenter's alert under the sharing bar: "OST Test 1 is requesting control." with Deny / Give control](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-control-alert.png)
 
 ## Content
 
@@ -72,3 +88,7 @@ without the picker.
 ![Excel Live on the stage](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-excel.png)
 
 ![PowerPoint Live presenter view with a test deck](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-ppt.png)
+
+![Annotate on a shared screen as a viewer sees it, with Whiteboard's annotation toolbar](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-annotate.png)
+
+![Content from camera: a whiteboard through a camera, cleaned up, with Scan Again and Share](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/share-camera.png)

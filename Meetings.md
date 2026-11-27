@@ -55,7 +55,11 @@ Conferencing for this.
   **Deny** and **View Lobby**; People lists **Waiting in lobby** with
   **Admit all**. **Mute these notifications** silences lobby toasts for
   the rest of the meeting. Organizers can **Send message to lobby
-  participants** in the lobby chat.
+  participants**: the meeting chat's **Lobby** tab ("2 waiting") is a chat
+  only organizers and the people waiting see. People waiting get the
+  messages sent while they wait in a **Lobby** pane beside the waiting
+  screen (**Lobby chat** reopens it), from "Meeting Organizer"; they can
+  read them but not reply, as in Teams.
 - An external bot that the join shield flags shows as **Unverified** under
   **Suspected threats**; **Admit** asks **Admit this unverified bot?**
   ("External bots might record or transcribe your meeting…"), with **This
@@ -64,6 +68,10 @@ Conferencing for this.
 ![OST Test 2 waiting in the lobby of ost-test1's meeting ("Someone will let you in shortly")](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby.png)
 
 ![Organizer's Waiting in the lobby toast with Admit / Deny / View Lobby](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby-toast.png)
+
+![The organizer's meeting chat on its Lobby tab, with a message sent to the two people waiting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby-organizer.png)
+
+![The waiting screen with the organizer's message in the Lobby pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby-chat.png)
 
 ## In the meeting
 
@@ -77,8 +85,14 @@ Conferencing for this.
   info**), dial-in numbers and conference ID.
 - **Alerts** in the call window: someone joined or left, the recording
   started, you're the only one here, and others, as Teams shows them.
-- **"You've been muted"**: when an organizer mutes you, a callout says so,
-  with **Unmute**.
+- **"You've been muted"**: when an organizer mutes you (**Mute
+  participant**, or **Mute all**), a callout says so, with **Unmute**. If
+  you join while **Mute all** is in force, you join muted with the same
+  callout.
+- **Q&A**: in any meeting with Q&A turned on (Meeting options), the bar
+  shows **Q&A** after **Chat**, also for people let in from the lobby. It
+  opens Teams' Q&A (Viva Engage) in the side pane: ask a question or
+  start a discussion, upvote and reply; organizers can mark a best answer.
 - **"You're muted"**: when OST hears you speaking while your mic is off
   (Settings ▸ Accessibility ▸ Muted notification).
 
@@ -89,6 +103,10 @@ Conferencing for this.
 ![An in-call alert in the call window (someone joined, recording started)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-alert.png)
 
 !["You're muted" notice in a meeting while speaking with the mic off](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/a11y-muted.png)
+
+!["You've been muted" callout after the organizer muted OST Test 3](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-muted-by.png)
+
+![The Q&A side pane in a meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-qna.png)
 
 ## Leaving
 

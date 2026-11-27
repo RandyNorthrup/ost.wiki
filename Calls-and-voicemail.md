@@ -39,9 +39,15 @@ screen sharing, encrypted (SRTP) as Teams' are. For meetings, see
   self view, and Teams' call controls: **Chat**, **People**, **React**,
   **View**, **More**, **Camera**, **Mic**, **Share** and **Leave** (see
   [Meeting controls](Meeting-controls)).
-- **Minimized**: when you switch away, a compact call window floats on top
-  with **Mute mic**, **Turn camera on**, **Share**, **Leave** and **Maximize
-  meeting window**.
+- **Minimized**: when you minimize the call or meeting window, a compact
+  call view floats at the bottom right of the screen, on top of other
+  windows, with the video tiles and **Mute mic**, **Turn camera on**,
+  **Share**, **Raise**, **React**, **People**, **Leave**, and the title bar's
+  **Minimize** (puts it away until the call window shows again) and
+  **Maximize meeting window**. Drag it by its title bar. It works on
+  Wayland (KWin, Hyprland and other desktops with a layer shell; an
+  ordinary window on GNOME) and on X11. A covered call window that isn't
+  minimized gets no compact view, as in Teams.
 
 ![The calling screen](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-outgoing.png)
 
@@ -52,6 +58,8 @@ screen sharing, encrypted (SRTP) as Teams' are. For meetings, see
 ![A group call started from a group chat (three people)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-group.png)
 
 ![The compact incoming call banner (Size Compact / Small window)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/notif-call-compact.png)
+
+![The compact call view of a minimized meeting window](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-compact.png)
 
 ## Hold, transfer, park, consult and merge
 

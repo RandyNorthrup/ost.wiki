@@ -11,16 +11,36 @@ viewer.
 **Recycle bin**, then **Browse files by** **People**, **Meetings** and
 **Media**, and **Quick access**.
 
-![OneDrive Home](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-home.png)
+![OneDrive Home: For you cards above the Recent list with its filter pills](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-home.png)
 
-- **Home**: your recent files (**Opened**, **Shared**, **Favorites**
-  filters).
+- **Home**: **For you** cards, then **Recent**, scrolling as one page.
+  - **For you**: files OneDrive suggests (you open them often, someone
+    shared one with you in a chat, you edited it, a meeting was recorded),
+    each with the reason, when, and a button: **Open**, **Go to comment**,
+    **Summarize** or **Recap**.
+  - **Summarize** (and **Recap**) opens OneDrive's Copilot pane at the
+    right and asks Copilot to summarize that file, as Teams' OneDrive does
+    (needs a Microsoft 365 Copilot licence).
+  - **Recent**: the pills **All**, **Word**, **Excel**, **PowerPoint**,
+    **PDF** and **More ▾** (OneNote, Lists, Videos, Loop, Whiteboard, Power
+    BI, Markdown, HTML), and **Filter by name or person**. The list has
+    **Name** with the file's place under it (select the place to open that
+    folder), **Opened**, **Owner** and **Activity**.
 - **My files**: your OneDrive. Each row has a selection circle, the file's
   icon and name, **Share**, **Show more actions for this item (···)**, a
   favorite star, **Modified**, **Modified By**, **File size**, **Sharing**
-  and **Activity**. Your **Shortcuts** to shared folders and libraries are
-  listed with your folders.
-- **Shared**: **Shared with you** and shared by you.
+  and **Activity**. Your shortcuts to shared folders and channel folders
+  are listed with your folders (the row is the shortcut: **Delete** removes
+  only the shortcut, opening it goes to the folder, and **Sharing** reads
+  "Owner: {team}"), and the **Shortcuts** folder holds the ones added
+  there.
+- **Shared**: the **With you** and **By you** tabs. **With you** has the
+  pills **All**, **Folders**, **Word**, **Excel**, **PowerPoint**, **PDF**
+  and **More ▾** (Photos, Agent, Hidden), the filter box, and the columns
+  **Name**, **Date shared**, **Shared by** and **Activity**. **Name ▾**,
+  **Date shared ▾** and **Shared by ▾** open sort menus (A to Z / Z to A,
+  Older to newer / Newer to older); the default is Date shared, newest
+  first. **By you** lists the files you shared, with **Modified by**.
 - **Favorites**: files you starred.
 - **Libraries**: your teams' SharePoint document libraries; **Quick
   access** lists the libraries you opened, and **Pin to Quick access**
@@ -43,7 +63,9 @@ stop returning data after November 2026.
   yourself, and sorts by **Date shared**; each row has **Date shared**,
   **Shared by** and **Activity**.
 - **People** groups files by who shared them (you're left out), in the
-  order of your collaborators. A person's page also lists the files that
+  order of your collaborators: a row per person with their files as chips
+  (each with its activity, and "+n" for the rest) and **Filter by
+  person**. A person's page also lists the files that
   person owns, with their **Date shared** and **Shared by**.
 - The cloud file picker's **Shared with you** and **People**, and the
   **Move to** and **Copy to** dialogs' shared places (folders only), use
@@ -51,7 +73,15 @@ stop returning data after November 2026.
 
 ![OneDrive's My files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/onedrive.png)
 
-![Shared](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shared.png)
+![Shared ▸ With you with its pills and columns](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shared.png)
+
+![The Shared by ▾ column menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shared-column-menu.png)
+
+![Shared ▸ By you](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shared-by-you.png)
+
+![Browse files by People: a row per person with file chips](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-people.png)
+
+![Summarize on a For you card: OneDrive's Copilot pane with the summary](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-summarize.png)
 
 ![Libraries](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-libraries.png)
 
@@ -172,7 +202,14 @@ A file's **···** (or right-click):
 - A chat's **Shared** tab lists every file and link shared in it.
 - A channel's **Shared** tab is the channel's folder in the team's
   SharePoint library: breadcrumb, **Share**, **Copy link**, **Add shortcut
-  to OneDrive**, **Create or upload**, open and delete.
+  to OneDrive ▾**, **Create or upload**, open and delete. **Add shortcut to
+  OneDrive ▾** has Teams' two places, **Shortcuts** and **My files**; OST
+  says "Added 1 shortcut to My files in OneDrive", or that you already
+  have a shortcut to this folder.
+
+![A channel's Shared tab with Add shortcut to OneDrive ▾ open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shortcut-menu.png)
+
+![My files with the channel folder's shortcut (OST Test Team - General, Owner: OST Test Team)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-shortcuts.png)
 - **Settings ▸ Files and links ▸ File previews** turns file preview cards in
   chats and channels on or off.
 

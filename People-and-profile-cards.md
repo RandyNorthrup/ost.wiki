@@ -52,13 +52,43 @@ badge on the picture.
 
 ## People app
 
-**People** (in **View more apps**) is your Outlook contacts:
+**People** (in **View more apps**) is Teams' People app: your contacts,
+read from the same contacts service Teams uses, so the list matches Teams'.
 
-- **All contacts**, **Favorites** and **Categories**.
-- **Add contact**: **First name**, **Last name**, **Email**, **Mobile**,
-  **Phone**, **Company**, **Job title**.
-- A contact's **···**: **Add to favorites** / **Remove from favorites**,
-  **Copy email**, **Delete contact**.
+- The left pane: **All contacts** (with the count), **Favorites** and
+  **Categories** (each category you made; "When you create categories,
+  they will appear here." until then).
+- The list has **Name**, **Contact info** (email and phone), **Company**
+  and **Office location**. Select a column header to sort by it (↑ / ↓);
+  **···** at the right of the headers is **Manage column view**
+  (**Categories**, **Company**, **Office location**).
+- **Sort** (the button above the list): **First name**, **Last name**,
+  **Company** or **Recently added**, then **A to Z** / **Z to A** (or **New
+  to Old** / **Old to New**).
+- **Find a contact** searches names, emails and numbers as you type.
+- A row: the favorite star on hover, **Chat**, **Audio call** and **More
+  options**: **Edit**, **Add to favorites** / **Remove from favorites**,
+  **Add to speed dial**, **Add category ▸** (with **Create new
+  category**), **Chat**, **Audio call**, **Email** and **Delete**.
+
+![The People app: All contacts with a favorite and the Project team category](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-app.png)
+
+![The Sort menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-sort.png)
+
+![Manage column view](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-columns.png)
+
+![A category's contacts](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-category.png)
+
+**Add contact** (the person-plus button) opens Teams' **Add to contacts**:
+type a name or a number. Names come from your organization's directory
+(the typed words in bold, Guest marked); a number shows as External. Pick
+one and select **Add**: the **Add contact** form opens with the directory's
+name and email filled in (they can't be changed), or with the number,
+which needs a first name. **Save** adds the contact ("Contact saved.").
+
+![Add to contacts: directory matches for a typed name, and the number it spells](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-add-picker.png)
+
+![The Add contact form for a phone number](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/people-add-form.png)
 
 **Share contact**: from the compose box's **+**, **Share someone's contact
 info** puts a person's contact card into your message. They won't be

@@ -71,6 +71,10 @@ opens Teams' form, "Submit feedback to OST":
   into the issue, and select **Create**. Issues are public; nothing is
   posted until you do.
 
+![Report a problem filled in, with a captured screenshot and Yes, share selected](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-report.png)
+
+![Submit's review step: "Before your browser opens", What GitHub receives, Open filled-in form / Copy text and open a blank form / Back](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-review.png)
+
 OST's logs never hold tokens: tokens, cookies and token, code and
 signature parameters in addresses are removed from every line before it
 is written. See [Privacy and data](Privacy-and-data#feedback).

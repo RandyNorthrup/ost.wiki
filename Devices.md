@@ -54,6 +54,15 @@ screen, or during a call.
   USB cameras come before virtual ones, so the default camera is the real
   one. A camera saved as `/dev/videoN` that PipeWire now offers resolves
   to that PipeWire camera, so your choice is kept.
+  Building the list opens no camera: OST reads what PipeWire, sysfs and
+  udev say about each device, and opens a device only when none of them
+  describes it. The list is read again every 2 seconds while the page
+  shows, so a camera you plug in or remove appears or goes, and the
+  preview comes back when the chosen camera returns. A camera starts in
+  one of the modes it lists (the smallest size that covers what's wanted,
+  as Chromium picks), which also suits HDMI capture cards.
+
+  ![Settings ▸ Devices ▸ Video settings with the Camera list open (built-in camera, a USB capture card, a test camera)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/devices-camera-list.png)
 - **In the Flatpak** (or with `OST_CAMERA_PORTAL=1`), the cameras come
   through the desktop's camera portal, which asks you once and then offers
   only the cameras; OST lists and opens nothing else. A v4l2loopback device
@@ -72,6 +81,11 @@ screen, or during a call.
   defaults**. A PipeWire camera uses the controls of the V4L2 device behind
   it; libcamera cameras, and cameras through the camera portal, have no
   such controls.
+
+  ![The Camera settings dialog for a built-in camera's controls](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/devices-camera-settings.png)
+- The video clip recorder and face capture (Recognition) use the same
+  camera list and capture as calls, open the chosen camera only while they
+  show it, and close it at once. An idle OST holds no camera.
 
 If a camera is missing, see
 [Troubleshooting](Troubleshooting#camera-not-listed).

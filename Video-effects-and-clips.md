@@ -27,6 +27,15 @@ avatar instead of your camera. **Select an avatar**, **Preview** and
 **Apply avatars**; **Create your avatar** builds one in Teams' Avatars
 app.
 
+In the pre-join screen, **Effects and avatars** has the tabs **Video
+effects** and **Avatars**. On **Avatars** with your camera off, your avatar
+is your video: the camera panel previews it, and the picker below lists
+**None**, your avatars and **Create More**, then the avatar backgrounds,
+with **More avatar settings** for the full pane. Teams' notice "Changes are
+coming to Avatars in Teams" shows above them, as in Teams.
+
+![The pre-join screen with the Avatars tab: the avatar previewed as the camera, the avatar and background pickers](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/effects-avatars.png)
+
 ### Super resolution
 
 Teams can upscale incoming video on capable hardware. OST's CPU-only

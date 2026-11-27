@@ -64,7 +64,10 @@ RTT, Apps) over a list (View, Join info, Settings).
   first, in order.
 - **Type a name** to search; **Share invite** (**Invite people to join
   you**: **Copy meeting link**, **Share via default email**); **Mute all**
-  for organizers.
+  for organizers ("Mute everyone?"). **Mute participant** and **Mute all**
+  mute people's mics for everyone (they see "You've been muted" and can
+  unmute themselves); after **Mute all**, people who join later join
+  muted.
 - Each person's mic and camera state is shown as they set it themselves.
 - A person's **···**: **Mute participant**, **Pin for me**, **Spotlight for
   everyone**, **Bring on screen** / **Take off screen**, **Make a
@@ -76,7 +79,7 @@ RTT, Apps) over a list (View, Join info, Settings).
 
 ![The People pane with a raised hand](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-people.png)
 
-![A participant's ··· menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-participant-menu.png)
+![A participant's ··· menu (Mute participant first) with Mute all above the list](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-participant-menu.png)
 
 ![Invite people to join you](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-invite.png)
 
