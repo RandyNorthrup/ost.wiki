@@ -120,3 +120,7 @@ activate meeting room mode when in a meeting** on, a room display gets a
 shared display window with only the meeting content ("Your gallery appears
 on the display. Controls and private data stay on this device."). See
 [Room mode](Room-mode#using-a-room-from-ost).
+
+![Pre-join with Room audio (suggested): a connected speakerphone picked ("We'll add the room's audio system to the meeting after you join.")](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/devices-room-audio.png)
+
+![Settings ▸ Devices ▸ Connected devices: Manage devices and Automatically activate meeting room mode](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/devices-room-mode.png)
