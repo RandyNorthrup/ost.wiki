@@ -97,6 +97,7 @@ services Teams does.
 - [Privacy](https://github.com/RandyNorthrup/ost/blob/main/PRIVACY.md)
 - [Security](https://github.com/RandyNorthrup/ost/blob/main/SECURITY.md)
 - [MIT license](https://github.com/RandyNorthrup/ost/blob/main/LICENSE)
+- [Sponsor on GitHub](https://github.com/sponsors/RandyNorthrup) or [donate with PayPal](https://www.paypal.com/donate/?hosted_button_id=Q9VC7B42R7K82)
 
 Microsoft, Microsoft Teams, Microsoft 365, OneDrive, Outlook, Loop and
 Copilot are trademarks of the Microsoft group of companies.
