@@ -125,12 +125,23 @@ cards and People.
 ### Meet and calendar
 
 - **Meet** lists your meeting links, each with **Join** and **Share link**,
-  and has **Create a meeting link**, **Join with a meeting ID**, **Schedule
-  a meeting** and **Calls**.
+  and has **Create a meeting link**, **Join with a meeting ID** and
+  **Schedule a meeting**. **Calls** is Teams for personal use's *Recent
+  calls*: your 1:1 calls, newest first, each with the person, whether you
+  called or they did and for how long (or "Missed call"), the time or date,
+  **Call**, and ··· (**Chat**, **Block user**, **Remove from view**). Group
+  calls and meetings aren't listed, as in Teams.
 - **Calendar** shows your Outlook.com calendar, with **Join with an ID**,
   **Meet now** and **New meeting**. The new meeting form says what your plan
   allows ("With your current Teams plan, you get up to 60 minutes per
-  meeting with up to 100 participants.").
+  meeting with up to 100 participants."). It has no Show as, Category,
+  optional attendees or Online meeting switch, as in Teams.
+- **Meeting options** on the new meeting form makes the meeting and opens
+  its options, as Teams for personal use does: **Who can bypass the
+  lobby?** and **Who can present**. The options that need Microsoft 365
+  (meeting chat, microphones, cameras and reactions) carry a diamond and
+  can't be changed, under an **Unlock all meeting options** banner.
+  **Save** books the meeting the options were set on.
 - `https://teams.live.com/meet/…` links open in OST. In a work account's
   window they go to the personal account's window; see
   [Meeting links](Meeting-links#what-each-link-opens).
@@ -139,13 +150,18 @@ cards and People.
 
 ### Calls and meetings
 
-- Audio and video calls from a chat or from **Call** in People; incoming
-  calls ring as with a work account.
+- Audio and video calls from a 1:1 chat, from **Call** in People or in
+  Meet ▸ Calls; incoming calls ring as with a work account.
+- In a group chat, **Audio call** calls everyone in it, and **Meet now**
+  starts a meeting in the chat. A group call has the meeting bar (Raise and
+  React).
 - Meetings: Meet now, meeting links and scheduled meetings, with the lobby,
   and guests who join from a link.
-- The meeting bar is Teams for personal use's: Chat, People, Raise, React,
-  View and More, the camera, microphone and Share, and Leave. **Record**
-  (More ▸ Record and transcribe) offers Microsoft 365's plans. Features
+- The call bar is Teams for personal use's: **Record** (with the diamond),
+  Chat, People, Raise, React, View and More, the camera, microphone and
+  Share, and Leave (a 1:1 call has no Raise or React). Recording needs
+  Microsoft 365: **Record** opens **Settings ▸ Plans and upgrades** with
+  the Microsoft 365 offer. Features
   Teams doesn't offer personal accounts (breakout rooms, Whiteboard,
   avatars, meeting apps, Rooms) aren't there.
 
@@ -203,7 +219,8 @@ Teams, when your organization allows chat with them:
 - **The free plan's limits**: meetings for up to 100 people and 60 minutes
   (OST shows this on the new meeting form; in our tests Teams didn't end a
   free meeting at 60 minutes, and OST doesn't either), recording only with
-  a Microsoft 365 subscription (**Record** offers the plans), and 5 GB of
+  a Microsoft 365 subscription (**Record** opens Plans and upgrades), the
+  premium meeting options locked, and 5 GB of
   OneDrive storage for what you share. OST reads the meeting limits from
   your account's plan, so a Microsoft 365 Personal or Family plan shows its
   own.
@@ -219,6 +236,8 @@ These parts of Teams for personal use are still missing or different:
 - A scheduled meeting opens the work account's event page, not Teams for
   personal use's.
 - A video sent with **Attach media** goes as a file, without a preview.
+- Recording: **Record** always opens Plans and upgrades, even with a
+  Microsoft 365 subscription.
 
 Anything else that differs from Teams for personal use is a bug: please
 [report it](https://github.com/RandyNorthrup/ost/issues/new?template=report-a-problem.yml).
