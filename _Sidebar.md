@@ -7,6 +7,7 @@
   - [Verifying downloads](Installation#verifying-downloads)
 - [[Building from source|Building-from-source]]
 - [[First sign-in|First-sign-in]]
+- [[Personal accounts|Personal-accounts]]
 - [[The app window|App-window]]
 
 **Feature tour**

@@ -72,7 +72,7 @@ the handler.
 | `…/l/message/<chat or channel>/<message>` | The chat or channel at that message |
 | `…/l/file/…?objectUrl=…` | The file in OST's viewer (files on SharePoint) |
 | `…/l/app/<app>`, `…/l/settings/<page>` | The app's details, the Settings page |
-| `https://teams.live.com/meet/…` (Teams free) | "OST can't join Teams (free) meetings yet.", with **Open in browser**: personal accounts aren't supported yet |
+| `https://teams.live.com/meet/…`, `teams.live.com/l/meetup-join/…` (Teams free) | In a [personal account](Personal-accounts)'s window, the meeting (a `/meet/` link through Join with an ID). In a work account's window, the link goes to the personal account signed in next to it (its window starts if it isn't open); with no personal account, "Add a personal account to join this Teams (free) meeting.", with **Open in browser** |
 | Any other Teams link (`/l/call/…`, `/l/meeting/new`, …) | "OST can't open this kind of Teams link yet.", with **Open in browser** |
 
 Teams links in chat messages open the same way.

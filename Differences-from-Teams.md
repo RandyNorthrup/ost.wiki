@@ -24,7 +24,7 @@ else that differs is a bug: please
 | What | In OST |
 | --- | --- |
 | Sign-in | Teams on Windows signs in through Windows' account broker, which Linux doesn't have. OST signs in as Teams on the web does: Microsoft's sign-in page in OST's window, then silent renewal. See [First sign-in](First-sign-in). |
-| Several accounts | Teams keeps several accounts in one window. OST runs each account as its own profile in its own window; the profile menu lists the others, and **Add another account** starts a new profile's sign-in. |
+| Several accounts | Teams keeps several accounts in one window. OST runs each account as its own profile in its own window; the profile menu lists the others, and **Add another account** starts a new profile's sign-in. As in Teams, one of them can be a personal account ([Personal accounts](Personal-accounts)). |
 | Screen share picker | Teams has its own share tray picker; OST uses your desktop's screen-cast picker (xdg-desktop-portal). |
 | Controlling a shared window | Viewers can take control when you share a whole screen. On Wayland OST can't find where a single window is on screen, so for a shared window it answers that control isn't allowed, as Teams does when control is turned off. |
 | Notification banners | OST draws Teams' banners on X11 and on Wayland desktops with a layer shell (KDE Plasma, Hyprland, sway and other wlroots desktops; needs LayerShellQt). On GNOME's Wayland, or without LayerShellQt, it uses the desktop's own notifications. |
@@ -49,6 +49,7 @@ else that differs is a bug: please
 | Breakout rooms | Teams moves its own participants into rooms with a server invite. OST receives the room assignment and shows Teams' "We'll move you" alerts itself. |
 | Favorite folders | Teams can favorite folders in OneDrive; OST can favorite files only. |
 | Teams Premium license request | Teams embeds Microsoft 365's license-request app in its Premium dialog; OST opens the same app in your browser. |
+| Personal-account people from a work account | When a work user types a personal address Microsoft's search doesn't find, Teams invites that person to the organization as a guest. OST only starts chats with people the search finds and never creates guests. |
 | Run of Show | Teams' Run of Show for town halls and webinars is only switched on in Microsoft's internal builds, so OST, which matches released Teams, leaves it out. |
 
 ## Depends on your organization or licenses
@@ -63,5 +64,10 @@ turns them on, exactly as in Teams:
 - **Reply drafts roaming** between devices and **@Nearby** mentions follow
   Microsoft-side feature flags for your tenant (draft roaming can be forced
   on with `OST_ROAM_DRAFTS=1`).
+- **Personal accounts** follow their plan, as in Teams for personal use:
+  the free plan's meetings are for up to 100 people and 60 minutes,
+  recording needs Microsoft 365, and calls between personal and work
+  accounts aren't possible. The parts of Teams for personal use OST doesn't
+  have yet are listed in [Personal accounts](Personal-accounts#not-in-ost-yet).
 - **Buildings** in work location and Stationary device location come from
   your organization's Microsoft Places setup.

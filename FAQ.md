@@ -24,9 +24,11 @@ tabs and sign-in windows. Calls and meetings use OST's own media engine
 
 ### Which accounts work?
 
-Microsoft work or school accounts with Teams (Microsoft 365 / Entra ID).
-What you see depends on your organization's policies and your licenses,
-exactly as in Teams.
+Microsoft work or school accounts with Teams (Microsoft 365 / Entra ID),
+and personal Microsoft accounts (outlook.com, hotmail.com, live.com) with
+Teams for personal use, which come after release 0.3.0. What you see
+depends on your organization's policies and your licenses, or your personal
+plan, exactly as in Teams. See [[Personal accounts|Personal-accounts]].
 
 ### Is it allowed by my organization?
 
@@ -79,6 +81,13 @@ Yes. Select your picture ▸ **Add another account**; each account runs as
 its own profile in its own window, side by side, and **Activity in other
 accounts and orgs** shows the other accounts' activity. See
 [Configuration](Configuration#several-accounts).
+
+### Can I use my personal Microsoft account?
+
+Yes, one personal account next to your work accounts, as in Teams: its own
+window with Teams for personal use's chats, Meet, People, calendar, calls
+and meetings. A personal account can't call a work account, and the free
+plan's limits apply. See [[Personal accounts|Personal-accounts]].
 
 ### Why does OST show English after I picked another language?
 

@@ -5,7 +5,9 @@
 Select your picture (top right) for the profile flyout: your name and
 address, **View account**, your status, status message and work location,
 **Pause notifications**, **Schedule out of office**, the other accounts on
-this computer, **Add another account** and **Sign out**.
+this computer, **Add another account** and **Sign out**. In a
+[personal account](Personal-accounts)'s window it says **Personal** and
+**My Microsoft account**, without Pause notifications or work location.
 
 ![The profile flyout with the status submenu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/status-menu.png)
 

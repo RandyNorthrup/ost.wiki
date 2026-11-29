@@ -11,8 +11,8 @@ original terminal client, `teams-cli`.
 
 OST is an independent open-source project. It is **not affiliated with,
 endorsed by or supported by Microsoft**. You sign in with your own
-Microsoft work or school account, and OST talks to the same Microsoft 365
-services Teams does.
+Microsoft work or school account, or your personal Microsoft account, and
+OST talks to the same Microsoft 365 services Teams does.
 
 ## Sponsor OST
 
@@ -29,7 +29,8 @@ to you, you can support its development:
 1. [[Install OST|Installation]] from the latest release
    ([verify the download](Installation#verifying-downloads)), or
    [[build it from source|Building-from-source]].
-2. [[Sign in|First-sign-in]] with your work or school account.
+2. [[Sign in|First-sign-in]] with your work or school account, or your
+   [[personal Microsoft account|Personal-accounts]].
 3. Take the feature tour below, or press **F1** in OST for its built-in Help.
 
 ## Feature tour
@@ -38,6 +39,7 @@ to you, you can support its development:
 
 | | |
 | --- | --- |
+| [Personal accounts](Personal-accounts) | Teams for personal use next to your work accounts: what works, and the limits |
 | [The app window](App-window) | Sign-in, the title bar, Settings and more, Downloads, Teams Premium, pop-out windows |
 | [Chat](Chat) | The chat list, quick views, filters, sections, new chats, the chat header and its tabs |
 | [Chat messages](Chat-messages) | Formatting, emoji and GIFs, mentions, files, scheduling, reactions, message actions, cards, suggested replies, video clips |

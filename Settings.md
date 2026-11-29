@@ -4,7 +4,9 @@
 page list is on the left and **Find in Settings** (Ctrl+F) is at the top.
 A setting that Teams keeps for your account is saved to the same place, so
 it follows you between OST and Teams. A device setting (theme, window
-behavior, devices, downloads) stays on this computer.
+behavior, devices, downloads) stays on this computer. A personal account
+has Teams for personal use's own pages (including Privacy, People, Plans and
+upgrades and Teams Insider); see [Personal accounts](Personal-accounts#settings-copilot-and-plans).
 
 ![Settings ▸ General](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-general.png)
 
@@ -220,7 +222,8 @@ See [Notifications](Notifications) for how banners look and behave.
 
 ## Accounts and orgs
 
-Every account on this computer, in the order added, with its organization.
+Every account on this computer, in the order added, with its organization
+("Personal" for a [personal account](Personal-accounts)).
 Your current account has **Refresh license and restart** and **Manage**
 (your Microsoft account page in the browser). In OST each account is a
 profile that runs in its own window; add one from your picture ▸ **Add

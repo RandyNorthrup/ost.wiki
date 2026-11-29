@@ -1,0 +1,224 @@
+# Personal accounts
+
+OST signs in with a **personal Microsoft account** (outlook.com,
+hotmail.com, live.com and other Microsoft account addresses), the account
+Teams for personal use (Teams free) signs in with, as well as with work or
+school accounts. A personal account gets Teams for personal use's own app,
+in its own window, next to your work accounts.
+
+> Personal accounts are new since OST 0.3.0: they come with the next
+> release, or [[build OST from source|Building-from-source]] now.
+
+![A personal account's chat with another personal account, with the Chat, Files and Photos tabs (OST's test accounts)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-chat.png)
+
+## Adding a personal account
+
+1. If OST isn't signed in yet, sign in with the personal account as in
+   [First sign-in](First-sign-in). Otherwise select your picture ▸ **Add
+   another account**.
+2. On Microsoft's sign-in page, enter your personal address. Microsoft hands
+   it over to the personal account's sign-in, and OST continues there with
+   the same address: your password, and the code Microsoft sends you if it
+   asks for one.
+3. The account opens in its own window, titled with **Personal** and your
+   address once you have more than one account.
+
+You can have **one personal account** in OST on this computer, next to any
+number of work or school accounts, as in Teams. A second personal account is
+refused after its sign-in with Teams' dialog: "Multiple personal accounts
+aren't supported in Teams yet." with **Open Teams on the web** and
+**Cancel**, and OST removes what that sign-in stored.
+
+OST keeps the personal account signed in as it does a work account (its
+tokens in your keyring, renewed by itself; see
+[Sign-in storage](Privacy-and-data#sign-in-storage)). If Microsoft stops
+accepting the renewal, OST shows the sign-in page again.
+
+### Switching and signing out
+
+- Your picture's menu in the personal window has **Personal**, **My
+  Microsoft account**, your status and status message, the other accounts
+  (**Switch to account** brings that account's window forward) and **Sign
+  out**. It has no Pause notifications or work location, as in Teams.
+- **Activity in other accounts and orgs** at the bottom of the app bar
+  shows the other accounts' unread activity. In the personal window it's
+  Teams for personal use's simpler flyout: each other account with
+  **Switch** and a pin, then the kinds of activity waiting.
+- **Sign out** signs out of that account only: its window closes and its
+  sign-in, settings and web data are removed. Your other accounts stay
+  signed in.
+- **Settings ▸ Accounts and orgs** lists every account; the personal one
+  shows "Personal" under its address.
+
+![A personal account's profile menu: Personal, Sign out, My Microsoft account, status and status message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-menu.png)
+
+### The terminal client
+
+`teams-cli login --personal` signs a personal account in with a device code,
+as Teams' own app for personal accounts does. Use its own profile
+(`OST_PROFILE=<name>`): OST keeps personal and work profiles apart. See
+[[Terminal client|Terminal-client]].
+
+## What a personal account has
+
+The app bar is Teams for personal use's: **Chat**, **Meet**, **People**,
+**Copilot**, **Communities**, **Calendar** and **Activity**, with
+**Upgrade** (the diamond) above the other-accounts button. It has no app
+menus, Store or View more apps. Work features (teams and channels, Files,
+the Calls app, the Apps store, Teams Premium) don't show, as in Teams.
+
+### Chat
+
+- Teams for personal use's chat list, with the **Unread**, **Meeting chats**
+  and **Unmuted** filters, and **Requests** above Favorites.
+- Reading, sending, editing, deleting and reactions in 1:1 and group
+  chats.
+- **New chat** finds people by name, email address or phone number, and
+  makes the chat as Teams does (the person is added to your contacts).
+- **Requests**: chats from people who aren't your contacts yet. Open one to
+  preview the messages, then **Accept** or **Block**.
+- Work users in a chat show their address under the name and Teams' banner
+  that they're part of an external organization.
+- Polls, tasks, location sharing and SMS, which Microsoft retired for
+  personal accounts, aren't shown.
+- Messages, typing, Seen and reactions arrive as they happen, with Teams'
+  banners for new messages.
+
+### Files and photos
+
+- **Attach files** uploads to your OneDrive's *Microsoft Teams Chat Files*
+  folder and shares it with a link anyone can edit, as Teams for personal
+  use does ("Anyone with the link can edit" on the file in the box). Attach
+  cloud files picks from your OneDrive (My files, Recent, Photos, Shared).
+- **Attach media** sends pictures, shown in the chat as pictures.
+- A received file is a chip: click it to open it in the browser, or ···
+  for **Open in Browser**, **Download** and **Copy link**. Pictures open in
+  the picture viewer.
+- Each chat has **Chat**, **Files** and **Photos** tabs: Files lists every
+  file shared there, Photos the pictures by day.
+- When your OneDrive is full, the compose box says "Attachment storage is
+  full", with **Manage** and **Get more storage**.
+
+![Attach cloud files: the OneDrive picker at My files ▸ Microsoft Teams Chat Files](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-files.png)
+
+### People and contacts
+
+- **People** lists your contacts (**All contacts**, **Active now**) with
+  their presence, **Chat**, **Call** and ··· (**Block**, **Delete**), and
+  **Find a contact**.
+- **Invite to Teams** copies your invitation link.
+- **Settings ▸ People ▸ Blocked users** lists who you've blocked, with
+  **Unblock** and **Delete**.
+- Profile cards of personal-account people show their picture, presence and
+  the contact details they share ("… contact details are hidden in Teams."
+  otherwise), with **Block contact**.
+
+![The People app of a personal account: All contacts with presence, Chat, Call and ···, and Invite to Teams](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-people.png)
+
+### Presence and status
+
+Set your status and status message from your picture, as with a work
+account (the message is plain text, up to 280 characters). Your contacts
+see them, and their presence shows in the chat list, chat headers, profile
+cards and People.
+
+### Meet and calendar
+
+- **Meet** lists your meeting links, each with **Join** and **Share link**,
+  and has **Create a meeting link**, **Join with a meeting ID**, **Schedule
+  a meeting** and **Calls**.
+- **Calendar** shows your Outlook.com calendar, with **Join with an ID**,
+  **Meet now** and **New meeting**. The new meeting form says what your plan
+  allows ("With your current Teams plan, you get up to 60 minutes per
+  meeting with up to 100 participants.").
+- `https://teams.live.com/meet/…` links open in OST. In a work account's
+  window they go to the personal account's window; see
+  [Meeting links](Meeting-links#what-each-link-opens).
+
+![The Meet app: Create a meeting link, Join with a meeting ID, Schedule a meeting and Calls](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-meet.png)
+
+### Calls and meetings
+
+- Audio and video calls from a chat or from **Call** in People; incoming
+  calls ring as with a work account.
+- Meetings: Meet now, meeting links and scheduled meetings, with the lobby,
+  and guests who join from a link.
+- The meeting bar is Teams for personal use's: Chat, People, Raise, React,
+  View and More, the camera, microphone and Share, and Leave. **Record**
+  (More ▸ Record and transcribe) offers Microsoft 365's plans. Features
+  Teams doesn't offer personal accounts (breakout rooms, Whiteboard,
+  avatars, meeting apps, Rooms) aren't there.
+
+See [Meetings](Meetings) and [Meeting controls](Meeting-controls) for the
+meeting window itself.
+
+### Activity
+
+Activity shows Teams for personal use's feed (reactions to your messages,
+missed calls and the rest), live, with its badge.
+
+### Settings, Copilot and plans
+
+- **Settings** has Teams for personal use's pages: General, Appearance,
+  Chats, Notifications and activity, Accounts and orgs, Privacy,
+  Accessibility, Devices, People, Files and links, Plans and upgrades and
+  Teams Insider. What Teams keeps for your account is saved there, so it
+  matches Teams on your other devices.
+- **Privacy** has the personal options: who can add you to group chats,
+  who can call you, how people can find you (by name or email), what your
+  profile card shows, and experiences that analyze your content.
+- **Plans and upgrades** (also **Upgrade** on the app bar) shows your plan
+  and the Microsoft 365 plans; buying opens Microsoft's page in your
+  browser. **Verify subscription** reads your plan again.
+- **Copilot** shows Teams' Copilot page (without a Microsoft 365 plan, its
+  offer). **Communities**
+  shows Microsoft's notice that Communities is retiring; creating a
+  community starts a group chat instead, as in Teams.
+
+![Settings ▸ Plans and upgrades for a free account: the Microsoft 365 plan next to your free benefits](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-plans.png)
+
+## Work accounts and personal-account people
+
+In a work account, chats with people who use personal accounts work as in
+Teams, when your organization allows chat with them:
+
+- Their name and picture, with **External**, the "outside your org" banner,
+  and "Replying to external participants." in the compose box.
+- Their chat requests: "… wants to chat with you", with a preview,
+  **Accept** and **Block**.
+- New chat finds them by email when Microsoft's search returns their address
+  (it depends on their privacy setting); OST then starts the chat as Teams
+  does. If the address isn't found, OST doesn't invite them as a guest,
+  where Teams does (see [Differences from Teams](Differences-from-Teams)).
+- Calls, screen sharing and attachments are off in these chats, as in Teams.
+
+## Limits
+
+- **One personal account** in OST on this computer, as in Teams.
+- **No calls between personal and work accounts**, as in Teams: in a chat
+  between them (from either side) the call buttons say "Calling isn't
+  available in this chat." Calls are also off in chats with more than 20
+  people. In a chat with work users, a personal account can share files
+  only in chats it started.
+- **The free plan's limits**: meetings for up to 100 people and 60 minutes
+  (OST shows this on the new meeting form; in our tests Teams didn't end a
+  free meeting at 60 minutes, and OST doesn't either), recording only with
+  a Microsoft 365 subscription (**Record** offers the plans), and 5 GB of
+  OneDrive storage for what you share. OST reads the meeting limits from
+  your account's plan, so a Microsoft 365 Personal or Family plan shows its
+  own.
+
+### Not in OST yet
+
+These parts of Teams for personal use are still missing or different:
+
+- Your profile's **Edit name** and **Change profile picture**, and **Report
+  a concern** on a profile card.
+- **Settings ▸ People ▸ Synced contacts** (contacts synced from your phone)
+  and the **Invite** button for contacts who aren't on Teams.
+- A scheduled meeting opens the work account's event page, not Teams for
+  personal use's.
+- A video sent with **Attach media** goes as a file, without a preview.
+
+Anything else that differs from Teams for personal use is a bug: please
+[report it](https://github.com/RandyNorthrup/ost/issues/new?template=report-a-problem.yml).
