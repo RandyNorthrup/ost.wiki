@@ -138,6 +138,7 @@ teams-cli tui
 | `--display` | Show received video in a window (video-capture builds) |
 
 `-v` / `--verbose` turns on debug logging for any command.
+`-V` / `--version` prints the version (from 0.4.0 on).
 `teams-cli --help` and `teams-cli <command> --help` list every option.
 
 ```bash

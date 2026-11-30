@@ -11,21 +11,21 @@ Every [release](https://github.com/RandyNorthrup/ost/releases/latest) has:
 
 Arch Linux packages on the AUR are coming soon.
 
-## OST 0.3.0
+## OST 0.4.0
 
-The current release is [0.3.0](https://github.com/RandyNorthrup/ost/releases/tag/v0.3.0)
-(November 26, 2026). Its files:
+The current release is [0.4.0](https://github.com/RandyNorthrup/ost/releases/tag/v0.4.0)
+(November 30, 2026). Its files:
 
 | System | Desktop app | Terminal client (optional) |
 | --- | --- | --- |
-| Ubuntu 26.04 | [`ost-desktop_0.3.0-1.ubuntu26.04_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop_0.3.0-1.ubuntu26.04_amd64.deb) | [`teams-cli_0.3.0-1.ubuntu26.04_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli_0.3.0-1.ubuntu26.04_amd64.deb) |
-| Debian testing (forky) | [`ost-desktop_0.3.0-1.debian.forky_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop_0.3.0-1.debian.forky_amd64.deb) | [`teams-cli_0.3.0-1.debian.forky_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli_0.3.0-1.debian.forky_amd64.deb) |
-| Fedora 45 | [`ost-desktop-0.3.0-1.fc45.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop-0.3.0-1.fc45.x86_64.rpm) | [`teams-cli-0.3.0-1.fc45.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli-0.3.0-1.fc45.x86_64.rpm) |
-| openSUSE Tumbleweed | [`ost-desktop-0.3.0-1.suse.tw.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop-0.3.0-1.suse.tw.x86_64.rpm) | [`teams-cli-0.3.0-1.suse.tw.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli-0.3.0-1.suse.tw.x86_64.rpm) |
-| Any distribution with Flatpak | [`OST-0.3.0-x86_64.flatpak`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/OST-0.3.0-x86_64.flatpak) | |
-| Any distribution (glibc 2.43+) | [`OST-0.3.0-x86_64.AppImage`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/OST-0.3.0-x86_64.AppImage), or [`ost-0.3.0-linux-x86_64.tar.gz`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-0.3.0-linux-x86_64.tar.gz) with the install scripts | in the AppImage |
+| Ubuntu 26.04 | [`ost-desktop_0.4.0-1.ubuntu26.04_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop_0.4.0-1.ubuntu26.04_amd64.deb) | [`teams-cli_0.4.0-1.ubuntu26.04_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli_0.4.0-1.ubuntu26.04_amd64.deb) |
+| Debian testing (forky) | [`ost-desktop_0.4.0-1.debian.forky_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop_0.4.0-1.debian.forky_amd64.deb) | [`teams-cli_0.4.0-1.debian.forky_amd64.deb`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli_0.4.0-1.debian.forky_amd64.deb) |
+| Fedora 45 | [`ost-desktop-0.4.0-1.fc45.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop-0.4.0-1.fc45.x86_64.rpm) | [`teams-cli-0.4.0-1.fc45.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli-0.4.0-1.fc45.x86_64.rpm) |
+| openSUSE Tumbleweed | [`ost-desktop-0.4.0-1.suse.tw.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop-0.4.0-1.suse.tw.x86_64.rpm) | [`teams-cli-0.4.0-1.suse.tw.x86_64.rpm`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli-0.4.0-1.suse.tw.x86_64.rpm) |
+| Any distribution with Flatpak | [`OST-0.4.0-x86_64.flatpak`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/OST-0.4.0-x86_64.flatpak) | |
+| Any distribution (glibc 2.43+) | [`OST-0.4.0-x86_64.AppImage`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/OST-0.4.0-x86_64.AppImage), or [`ost-0.4.0-linux-x86_64.tar.gz`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-0.4.0-linux-x86_64.tar.gz) with the install scripts | in the AppImage |
 
-Checksums: [`SHA256SUMS`](https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/SHA256SUMS).
+Checksums: [`SHA256SUMS`](https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/SHA256SUMS).
 
 Each one has the desktop app `ost-desktop` (menu entry **OST**) and the
 terminal client `teams-cli`. The .deb and .rpm packages put `teams-cli` in
@@ -44,15 +44,15 @@ commit, and that it hasn't changed since. Check a file with the
 downloaded it to:
 
 ```bash
-gh attestation verify OST-0.3.0-x86_64.AppImage -R RandyNorthrup/ost
+gh attestation verify OST-0.4.0-x86_64.AppImage -R RandyNorthrup/ost
 ```
 
 To also require the release workflow and the release's tag:
 
 ```bash
-gh attestation verify OST-0.3.0-x86_64.AppImage -R RandyNorthrup/ost \
+gh attestation verify OST-0.4.0-x86_64.AppImage -R RandyNorthrup/ost \
   --signer-workflow RandyNorthrup/ost/.github/workflows/release.yml \
-  --source-ref refs/tags/v0.3.0 --deny-self-hosted-runners
+  --source-ref refs/tags/v0.4.0 --deny-self-hosted-runners
 ```
 
 Use the file name and tag of the release you downloaded.
@@ -96,12 +96,12 @@ and `ost` builds the tagged source. How the releases are built is in
 
 Download the files for your system: `….ubuntu26.04_amd64.deb` for Ubuntu
 26.04, `….debian.forky_amd64.deb` for Debian testing (forky). For example,
-for 0.3.0 on Ubuntu 26.04:
+for 0.4.0 on Ubuntu 26.04:
 
 ```bash
-wget https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop_0.3.0-1.ubuntu26.04_amd64.deb \
-     https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli_0.3.0-1.ubuntu26.04_amd64.deb
-sudo apt install ./ost-desktop_0.3.0-1.ubuntu26.04_amd64.deb ./teams-cli_0.3.0-1.ubuntu26.04_amd64.deb
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop_0.4.0-1.ubuntu26.04_amd64.deb \
+     https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli_0.4.0-1.ubuntu26.04_amd64.deb
+sudo apt install ./ost-desktop_0.4.0-1.ubuntu26.04_amd64.deb ./teams-cli_0.4.0-1.ubuntu26.04_amd64.deb
 ```
 
 On Debian testing, use `debian.forky` in place of `ubuntu26.04`.
@@ -124,11 +124,11 @@ release's package, or [[build from source|Building-from-source]].
 
 ## Fedora 45 and openSUSE Tumbleweed (.rpm)
 
-For example, for 0.3.0:
+For example, for 0.4.0:
 
 ```bash
-wget https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop-0.3.0-1.fc45.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli-0.3.0-1.fc45.x86_64.rpm            # Fedora
-wget https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-desktop-0.3.0-1.suse.tw.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/teams-cli-0.3.0-1.suse.tw.x86_64.rpm      # openSUSE
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop-0.4.0-1.fc45.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli-0.4.0-1.fc45.x86_64.rpm            # Fedora
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-desktop-0.4.0-1.suse.tw.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/teams-cli-0.4.0-1.suse.tw.x86_64.rpm      # openSUSE
 sudo dnf install ./ost-desktop-*.fc45.x86_64.rpm ./teams-cli-*.fc45.x86_64.rpm                              # Fedora
 sudo zypper install --allow-unsigned-rpm ./ost-desktop-*.suse.tw.x86_64.rpm ./teams-cli-*.suse.tw.x86_64.rpm  # openSUSE
 ```
@@ -149,8 +149,8 @@ distribution with Flatpak. It runs sandboxed on the KDE runtime, which
 
 ```bash
 flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-wget https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/OST-0.3.0-x86_64.flatpak
-flatpak install --user ./OST-0.3.0-x86_64.flatpak
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/OST-0.4.0-x86_64.flatpak
+flatpak install --user ./OST-0.4.0-x86_64.flatpak
 flatpak run io.github.RandyNorthrup.ost
 ```
 
@@ -202,7 +202,7 @@ processing library inside. It needs **glibc 2.43 or newer**. Download
 `OST-<version>-x86_64.AppImage` and run it:
 
 ```bash
-wget https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/OST-0.3.0-x86_64.AppImage
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/OST-0.4.0-x86_64.AppImage
 chmod +x OST-*-x86_64.AppImage
 ./OST-*-x86_64.AppImage
 ```
@@ -217,7 +217,7 @@ The release's `ost-<version>-linux-x86_64.tar.gz` holds the same AppImage
 with the install scripts:
 
 ```bash
-wget https://github.com/RandyNorthrup/ost/releases/download/v0.3.0/ost-0.3.0-linux-x86_64.tar.gz
+wget https://github.com/RandyNorthrup/ost/releases/download/v0.4.0/ost-0.4.0-linux-x86_64.tar.gz
 tar xf ost-*-linux-x86_64.tar.gz
 cd ost-*-linux-x86_64
 sh packaging/install-user.sh ./OST-*-x86_64.AppImage
