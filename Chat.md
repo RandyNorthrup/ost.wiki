@@ -12,17 +12,35 @@ channels see [Teams and channels](Teams-and-channels).
 
 ## The chat list
 
-From the top:
+At the top, the list's header has **New items ▾** (the pen; see [New
+chat](#new-chat)), **Filter** (the funnel) and **More list options
+(···)**. From the top of the list:
 
 - **Copilot** (with a Microsoft 365 Copilot license): opens the Copilot
   app (see [Copilot](Copilot)). **Settings ▸ Chats and channels ▸ Copilot**
   hides it.
-- **Quick views**:
+- **Quick views**, listed as Teams lists them (Drafts always; Saved,
+  Followed threads and Reminders once they hold something; Mentions and
+  Followed threads bold with a count while they have unread items):
   - **Mentions**: messages that @mention you, newest first.
   - **Followed threads**: the channel threads and posts you follow. Select
     one to read it beside the list, meeting posts included.
   - **Saved**: messages you saved.
-  - **Drafts**: every chat and channel with an unsent draft.
+  - **Drafts**: every chat and channel with an unsent draft (empty, it
+    says so).
+  - **Reminders**: the messages you asked to be reminded about (see
+    [Remind me](Chat-messages#remind-me)), under **Due**, **Upcoming** and
+    **Completed**, with a count of the ones due. Each row shows the chat or
+    channel (for a channel reply, its post's subject), the sender and the
+    message, with its state as a chip. Its **More options** has **Mark as
+    completed**, **Edit reminder**, **Remove reminder**, **Save this
+    message** / **Unsave this message**, **Go to conversation** and **Open
+    in new window**.
+  - **Discover**: posts from channels you're in that Teams suggests (see
+    [Discover](#discover) below).
+- **Requests** (when someone outside your contacts writes to you): see
+  [Personal accounts](Personal-accounts#chat) and [Work accounts and
+  personal-account people](Personal-accounts#work-accounts-and-personal-account-people).
 - **Favorites**, with your own notes chat, "*Your name* (You)": a chat with
   yourself for notes, files and links.
 - **Your own sections**, then **Chats** and **Teams and channels**.
@@ -32,6 +50,10 @@ From the top:
 ![Quick views ▸ Followed threads with a thread open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-followed.png)
 
 ![Quick views ▸ Drafts](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-drafts.png)
+
+![New items: New message, New channel, Join team and more](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-new-items.png)
+
+![Chat ▸ Quick views ▸ Reminders (here with nothing due), with Due, Upcoming and Completed](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-reminders.png)
 
 What each row shows:
 
@@ -51,10 +73,17 @@ What each row shows:
   removes them). Ctrl+Alt+U, Ctrl+Alt+C and Ctrl+Alt+A jump to Unread,
   Chats and Channels. **Settings ▸ Chats and channels ▸ Filters** hides the
   pills.
-- **Filter by name** (Ctrl+Shift+F, or the funnel) narrows the list as you
-  type.
+- **Filter** (Ctrl+Shift+F, or the funnel) opens Teams' filter box above
+  the pills: **Filter by person, chat or channel name** (or by person or
+  chat name, or channel name, as the pills narrow it). The list narrows
+  as you type, with the matching words marked; **Clear filter text**
+  empties it and the funnel closes it.
+- **Jump to**: with teams and channels in the list, a **Jump to** bar
+  above the chats takes you straight to **Teams and channels**.
 
 ![The chat list filtered by Unread, with the name filter open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-filter.png)
+
+![The filter box above the pills, with matches marked](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-filter-box.png)
 
 ### The list's ··· menu
 
@@ -117,10 +146,43 @@ The others see that you left.
 
 ![Close-up of the chat list: group chats with split-circle member pictures, a generated name, photos, team…](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-list-avatars.png)
 
+### Discover
+
+**Quick views ▸ Discover** is Teams' feed of suggested posts from channels
+you're in, each a channel post card with the reason Teams suggests it
+("You engage with this channel", "This author is popular", "Trending" and
+others), its replies and reactions:
+
+- **Reply in thread** (with **Reply with quote**) answers the post from the
+  feed; a reply you delete there leaves Teams' "This message has been
+  deleted." with **Undo**.
+- **Is this useful?** **Yes** or **No** (with **Tell us why**) rates a
+  suggestion.
+- A card's **···** has **Don't show this post**, **Don't show posts from**
+  the author or the channel; the hidden card says so, with **Undo**. The
+  **Settings** button lists who and what you hid (**Don't show post from**,
+  **People** and **Channels**), with **Remove**.
+- While Discover is open, Teams' **New updates** button appears when new
+  posts arrive (checked every five minutes); it scrolls up and loads them.
+- At the end: "You're all caught up". Pictures open in the picture viewer.
+
+![Quick views ▸ Discover: suggested channel posts with Is this useful?](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-discover.png)
+
+![A Discover card's ··· menu: Don't show this post, Don't show posts from the author or channel](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-discover-menu.png)
+
+![Discover's New updates button](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-discover-new-updates.png)
+
+![Discover's settings: Don't show post from](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-discover-settings.png)
+
 ## New chat
 
-**New chat** (the pen at the top of the list, Ctrl+N) opens the new chat
-form in the conversation area: "You're starting a new conversation".
+**New items ▾** (the pen at the top of the list) has **New message**
+(Ctrl+N), **New message in new window**, **New channel** (Create a
+channel, after picking the team), **New storyline post** (where your
+organization uses Viva Engage), **Join team**, **New team**, **Join
+communities** and **New section**, as your list shows them. **New message**
+opens the new chat form in the conversation area: "You're starting a new
+conversation".
 
 - **To:** type names, e-mail addresses or tags; suggestions appear as you
   type. Add two or more people for a group chat, and expand the arrow to
@@ -175,9 +237,11 @@ form in the conversation area: "You're starting a new conversation".
 
 ### More chat options
 
-**More chat options (···)** at the right of the header. What didn't fit in
-a narrow header comes first (**Find in chat**, **In this chat**,
-**Participants**, **Meeting details**), then:
+**More chat options (···)** at the right of the header. With Copilot,
+**View Copilot history** comes first (the chat's Copilot pane with your
+earlier questions; also in pop-out chats and the Chat app's own window).
+What didn't fit in a narrow header follows (**Find in chat**, **In this
+chat**, **Participants**, **Meeting details**), then:
 
 - **Open in new window** (Ctrl+O)
 - **Schedule meeting**, **Share screen** (Ctrl+Shift+E: calls the chat and
@@ -187,6 +251,10 @@ a narrow header comes first (**Find in chat**, **In this chat**,
 - **Remove chat history**, or **Report a concern** in a meeting chat
 
 ![More chat options](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-more-menu.png)
+
+![More chat options with View Copilot history first](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-more-options-copilot.png)
+
+![View Copilot history: the chat's Copilot pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-copilot-history.png)
 
 ### Bots
 

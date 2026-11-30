@@ -57,7 +57,20 @@ and orgs** then shows "Your sign-in isn't saved".
   **Settings ▸ Accounts and orgs**, or start OST with `OST_NO_KEYRING=1`.
   The file is readable only by you but isn't encrypted.
 
+Running the same profile both with and without `OST_NO_KEYRING=1` (OST in
+one, `teams-cli` in the other) is fine: a run without it moves the tokens
+into the keyring, and a run with it reads them from there and puts them
+back in the file, so the profile stays signed in either way.
+
 See [Sign-in storage](Privacy-and-data#sign-in-storage).
+
+## "Couldn't start the call: Group members unavailable"
+
+A group chat's **Audio call** or **Meet now** rings the chat's members as
+OST last read them. When it hasn't read that chat's members yet and Teams'
+chat service keeps refusing to say (it limits how fast a client may read
+chats, mostly right after start), OST says so instead of starting a call
+that rings nobody. Wait a moment and call again.
 
 ## Embedded apps ask to sign in once after updating
 

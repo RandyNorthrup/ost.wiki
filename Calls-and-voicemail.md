@@ -7,20 +7,103 @@ screen sharing, encrypted (SRTP) as Teams' are. For meetings, see
 
 ## The Calls app
 
-**Calls** in the app bar:
+**Calls** in the app bar is Teams' Calls app: the dial pad and its
+controls on the left, your call history on the right, and speed dial.
 
-- **History**: your calls with **All**, **Missed**, **Incoming** and
-  **Outgoing** filters; each with **Call** and **Chat**.
-- **Speed dial**: people you call often (**Add people to speed dial for
-  quick access**, **Remove from speed dial**), and **View contacts**.
-- **Dial pad**: type a name or a phone number and **Call**. Calling phone
-  numbers needs Teams Phone in your organization.
-- **More calls options (···)**: **Pick up a parked call** (**Enter park
-  code**, **Pick up**).
+### Dial pad
 
-![The Calls app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls.png)
+- **Type a name or number** finds people as you type; pick one, or type a
+  phone number, and **Call**. The 12-key keypad types too (hold **0** for
+  **+**); with the keypad focused, the arrow keys move between keys and
+  Enter or Spacebar presses one. A typed number is dialed as your
+  organization's dial plan normalizes it. Calling phone numbers needs
+  Teams Phone; without it the box finds people only ("Type a name").
+- **Forwarding ▾** (under the keypad) is Teams' quick forwarding menu:
+  **Don't forward**, **Forward to voicemail**, your call group or
+  delegates, the numbers and people you forward to most, and **More
+  Settings** (Settings ▸ Calls). It says what's set now ("Forward to
+  …"). It is hidden while intelligent call delegation answers your
+  calls, and absent where your organization doesn't allow forwarding.
+- **Audio device ▾**: your computer's audio devices as Teams lists them
+  (the built-in one is **PC Mic and Speakers**, and each headset or
+  speakerphone with both a microphone and a speaker), **Custom Setup**
+  (different devices for each), and **Device settings** (Settings ▸
+  Devices).
+- **Parked calls** (where your organization allows call park): **Enter
+  park code** and **Pick up** a call someone parked.
 
-![Pick up a parked call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-unpark.png)
+![The Calls app: dial pad, history and speed dial](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-app.png)
+
+![A number typed on the dial pad, Call enabled](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-dialpad-typed.png)
+
+![The Forwarding quick menu under the dial pad](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-forwarding-menu.png)
+
+![The audio device menu: PC Mic and Speakers, Custom Setup, Device settings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-audio-devices.png)
+
+![Parked calls: Pick up a parked call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-parked.png)
+
+### Intelligent call delegation
+
+Where your organization offers it (a Microsoft 365 Copilot license and the
+calling policy), a banner above the history shows **Intelligent call
+delegation** with its state (**Active**, **Inactive** or **Requires
+setup**). Selecting it opens Teams' setup pane: **Set up intelligent call
+delegation** with what it does (handle calls and schedule follow-ups, know
+who's calling and why, filter spam, a summary of every call) with **Get
+started** or **Enable now**, then **Voice** (**What language should I speak?**), **Exemptions** (**Set up
+VIPs to bypass intelligent call delegation**: people whose calls always
+reach you) and **Review settings** (how external and internal calls are
+handled: **Automatically answer calls** or **Let calls ring me first**,
+**Follow-ups** with **Manage**, **Display banner for answered calls**),
+and a summary with **Enable and make a test call** or **Enable and complete
+setup**. Once it's on, the pane shows "Intelligent call delegation is
+active", a switch to turn it off and **More settings** (Settings ▸ Calls ▸
+Intelligent call delegation, see below).
+
+![Set up intelligent call delegation, opened from the Calls app's banner](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-pane-setup.png)
+
+![Intelligent call delegation setup: Voice](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-pane-voice.png)
+
+![Intelligent call delegation setup: Exemptions (VIPs)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-pane-vips.png)
+
+![Intelligent call delegation setup: Review settings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-delegation-pane-review.png)
+
+### History
+
+- **History** lists your calls as Teams does: each row has the person (or a
+  group call's chat name), the kind of call (**Incoming**, **Outgoing**,
+  **Missed incoming**, **Transferred by …**, **Answered by you**), the date
+  or time and how long it lasted. Missed calls you haven't seen are bold
+  with a dot. Outgoing calls that reached nobody aren't listed, as in
+  Teams.
+- The type pill (**All ▾**) switches between **All**, **Missed**,
+  **Incoming**, **Outgoing** and **Voicemail**. The funnel opens **Filter
+  by name or number**, with the type as a chip you can remove.
+- Point at a row for **Call** (or **Chat** for a group call) and **More
+  actions (···)**: **Call back**, **Chat**, **Remove from view**, **Add to
+  speed dial**, **Add contact** and **Report call**, as the call allows.
+  **Remove from view** removes it in Teams too.
+- Select a row for its **Details** pane: the person's picture, name and
+  title with **Call**, **Video call**, **Chat** and **Send a quick
+  message**, then each call with its time, kind and length, and **Total
+  call time**.
+- **Report call** opens Teams' **Report a concern** for that call.
+
+![A history row's More actions menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-history-menu.png)
+
+![A call's Details pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-history-details.png)
+
+![History filtered by name, with the Missed type chip](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-history-filter.png)
+
+![Report a concern for a call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-report.png)
+
+### Speed dial
+
+**Speed dial** (the button at the top right) lists the people you added
+(**Add people to speed dial for quick access**; empty, it shows Teams'
+picture), each with **Call**, and **Remove from speed dial**. **View
+contacts** opens the People app. People can also be added from the People
+app and from a history row.
 
 ## 1:1 and group calls
 
@@ -74,7 +157,8 @@ In a 1:1 call, from **More (···)**:
 - **Park**: parks the call and shows a park code; anyone in your
   organization can pick it up with **Pick up a parked call**.
 - **Dial pad**: sends tones, for menus that ask you to press a number.
-- **Add people**: invite someone to the call; it becomes a group call.
+- **Add people**: invite someone to the call; it becomes a group call
+  (see below).
 
 ![A call on hold](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-hold.png)
 
@@ -87,6 +171,25 @@ In a 1:1 call, from **More (···)**:
 ![A parked call's park code dialog](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-park.png)
 
 ![Transfer picker in a 1:1 call](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-transfer.png)
+
+## Adding people to a call
+
+**People** in any call opens Teams' people picker at the top of the pane,
+**Invite someone or dial a number**: type a name and pick a suggestion, and
+OST rings that person into the call, as Teams does.
+
+- A 1:1 call becomes a group call: it goes on in the group chat with
+  exactly those people (an existing unnamed one, or a new one), and the
+  window takes the group call's name.
+- In a group chat's call, someone who isn't in the chat is added to the
+  chat at the same time, with the chat's history from that moment on
+  (never in a channel or a meeting's own chat).
+- While they're being rung, the person shows as **Calling...** in the
+  pane and on the stage; once they answer they're in the call, and if they
+  decline they move to **People added to the chat**. A group call lists
+  the others under **Currently in this call**.
+
+Dialing a phone number from the pane isn't in OST yet.
 
 ## End-to-end encryption
 
@@ -101,8 +204,7 @@ person. Recording and transcription aren't available in these calls.
 ## Voicemail
 
 - **New voicemail** shows in [Activity](Activity) with the voicemail icon;
-  select it for the message. OST's Calls app doesn't list voicemails in
-  its history yet.
+  selecting it opens the Calls app's history on **Voicemail**.
 - **Record a custom greeting** (Settings ▸ Calls ▸ Voicemail) calls your own
   voicemail, as Teams does; the call window shows only **Mic**, the **Dial
   pad**, **More** and **Leave**, and the voicemail system guides you.

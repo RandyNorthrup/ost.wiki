@@ -20,7 +20,9 @@ Teams' simplified layout: **Mic**, **Camera** and **Share** in the middle,
 then **React**, **Chat**, **People**, **Copilot**, **Controls** and
 **More**, with **Leave** at the end. **More** becomes a grid of
 collaboration controls (Record, Transcribe, Timer, Notes, Captions, Rooms,
-RTT, Apps) over a list (View, Join info, Settings).
+RTT, Facilitator, Interpreter, Apps) over a list (View, Join info,
+Settings). **Facilitator** (with Copilot) opens its own menu, and both
+Facilitator and Interpreter can be pinned to the bar like the others.
 
 - **Arrange the controls**: drag a control from the bar into **More**, or
   from More onto the bar; your order is kept.
@@ -28,6 +30,8 @@ RTT, Apps) over a list (View, Join info, Settings).
 ![New meeting controls: a control being dragged between the bar and More](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-drag.png)
 
 ![The meeting window with New meeting controls on, More's grid open](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-new-controls.png)
+
+![More with the new meeting controls: Facilitator and Interpreter in the grid](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-more-grid.png)
 
 ### Camera and Mic
 
@@ -62,6 +66,10 @@ RTT, Apps) over a list (View, Join info, Settings).
   **Admit all**), **Suspected threats**, people in a joined room, and
   **People added to the chat** who aren't in the meeting. Raised hands come
   first, in order.
+- **Invite someone or dial a number** at the top: type a name and pick a
+  suggestion to ring them into the call or meeting ("Calling..." until
+  they answer; see
+  [Calls and voicemail](Calls-and-voicemail#adding-people-to-a-call)).
 - **Type a name** to search; **Share invite** (**Invite people to join
   you**: **Copy meeting link**, **Share via default email**); **Mute all**
   for organizers ("Mute everyone?"). **Mute participant** and **Mute all**
@@ -172,8 +180,16 @@ settings**, **Audio settings**, **Optimize for room**); **Pop out**;
   time, packet loss, Teams send and receive limits), **Audio**, **Video**
   and **Screen Sharing** (sent and received bitrate, codec, packets,
   jitter, resolution, frame rate), updated live.
-- **Network strength**: on a weak network a bars icon shows in the toolbar;
-  its popover says what's wrong and offers **Turn off all video**.
+- **Network strength**: on a weak network a bars icon shows in the toolbar
+  (where Teams' service settings say so, for the whole call); its popover
+  says what's wrong and offers **Turn off all video**. With **Settings ▸
+  Privacy ▸ Surveys** and **Ask me about call quality after calls** on,
+  the popover sometimes asks Teams' **Was this accurate?** with a thumbs
+  up and down: **This was not accurate** opens OST's
+  [Report a problem](Help-and-feedback#report-a-problem) about call
+  quality (nothing goes to Microsoft); **This was accurate** sends
+  nothing. Either answer hides the question until the popover opens
+  again.
 - **AI indicator** (**Meeting AI**: Copilot, Facilitator, Intelligent
   recap) and the **recording** indicator show what's active.
 
@@ -182,6 +198,8 @@ settings**, **Audio settings**, **Optimize for room**); **Pop out**;
 ![The network strength popover](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-network.png)
 
 ![The AI and recording indicators](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/mc-ai.png)
+
+![The network popover asking Was this accurate?](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-network-feedback.png)
 
 ## Keyboard
 

@@ -12,7 +12,8 @@ computer.
 | --- | --- |
 | `ost-desktop` | Opens OST's window, or brings back the one already running (one window per profile). |
 | `ost-desktop -h` / `--help` | Prints the options and exits. |
-| `ost-desktop -V` / `--version` | Prints the version (`ost-desktop 0.2.1`) and exits. |
+| `ost-desktop -V` / `--version` | Prints the version (`ost-desktop 0.4.0`) and exits. |
+| `ost-desktop --ka-sandbox` | Not for you to run: the sandbox process OneDrive's Copilot knowledge agent runs its plans in (see [Files](Files#copilot-in-onedrive)). OST starts it by itself, with no environment, no files and no network. |
 | `ost-desktop --room` | Runs as a Teams Rooms device (see [Room mode](Room-mode)); the same as `OST_ROOM=1`. |
 | `ost-desktop '<Teams link>'` | Opens a Teams link (a meeting's join link, `msteams:…`, `https://teams.microsoft.com/l/…`) in the running window, or starts OST with it: a meeting's link shows its pre-join screen. Only Teams links are taken; see [Meeting links](Meeting-links). |
 
@@ -48,7 +49,7 @@ profile signs in to the embedded apps on its own.
 | Variable | Effect |
 | --- | --- |
 | `OST_PROFILE=<name>` | Use that account profile (see above). |
-| `OST_NO_KEYRING=1` | Don't use the system keyring: keep the tokens in `config.toml`, readable only by you (0600) but not encrypted. An explicit, weaker opt-in for headless machines and CI; without it and without a keyring, the tokens stay in memory until OST quits. See [Sign-in storage](Privacy-and-data#sign-in-storage). |
+| `OST_NO_KEYRING=1` | Don't use the system keyring: keep the tokens in `config.toml`, readable only by you (0600) but not encrypted. An explicit, weaker opt-in for headless machines and CI; without it and without a keyring, the tokens stay in memory until OST quits. A run of the same profile without the variable (another OST, `teams-cli`) moves the file's tokens into the keyring; a run with it then reads them from there and puts them back in the file at its next save, so the profile stays signed in either way. See [Sign-in storage](Privacy-and-data#sign-in-storage). |
 | `OST_SYSTEM_FRAME=1` | Use your desktop's own window frame instead of Teams' title bar buttons. |
 | `OST_SYSTEM_NOTIFICATIONS=1` | Use the desktop's notifications instead of Teams' banners. |
 | `OST_MIC_DEVICE=<name>` / `OST_SPEAKER_DEVICE=<name>` | This instance's microphone / speaker, by the name Settings lists or a PipeWire node name. |
@@ -82,11 +83,24 @@ contents or call details to disk: use them only on test accounts.
 | `OST_AUDIO_CODEC=pcmu` | Send G.711 instead of Opus. |
 | `OST_VOICE_PROFILE_WAV=<file>` | `test-harness` builds only: use that WAV as your voice profile's recording for voice isolation. |
 | `OST_BT_ASSUMED_RSSI=<dBm>` | The signal strength assumed when the Bluetooth adapter reports none (emulated adapters). |
+| `OST_VIDEO_STATS=1`, `OST_VIDEO_META=1` | Log statistics of received camera streams, and each video stream's RTP header extensions. |
+| `OST_CROP_SEI=1`, `OST_VIDEO_NATIVE=1`, `OST_VIDEO_NATIVE_SEND=1` | Off by default, for protocol research only: cropping information on Standout and Reporter cameras, and Teams' native (X-H264UC) video receive and send. |
+| `OST_DUMP_BADGE=<dir>` | Save the taskbar icon with its unread badge (24 and 64 px) to that folder. |
 | `OST_CQF_ALWAYS=1` | `test-harness` builds only: ask the call quality survey after every call. |
 | `OST_CALLING_ENDPOINT_ID`, `OST_LOKI_REGION`, `OST_NOTES_SECRET`, `OST_PICKER_DEBUG` | Calling endpoint, profile service region, meeting notes and people picker diagnostics. |
 
 See [docs/desktop.md](https://github.com/RandyNorthrup/ost/blob/main/docs/desktop.md#environment-variables)
 for details.
+
+### Build-time variables
+
+Set when building OST, not when running it (see
+[Building from source](Building-from-source)):
+
+| Variable | Effect |
+| --- | --- |
+| `OST_FEEDBACK_REPO=<owner/repo>` | The GitHub repository feedback opens issues and ideas in (default `RandyNorthrup/ost`), for a fork or port. |
+| `OST_DOCS_BRANCH=<branch>` | The branch Help's "Open on GitHub" links point at (default `main`). |
 
 ## Files OST keeps
 

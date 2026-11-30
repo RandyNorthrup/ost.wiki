@@ -97,5 +97,9 @@ busy. Calls ring with the ringtone from **Settings ▸ Calls** (see
 - OST's **tray icon** menu sets your status and has **Help ▸ Collect
   Support Files** and **Quit OST**.
 - The unread count is drawn on the window icon and sent as a launcher badge
-  (KDE and GNOME docks), as Teams overlays its taskbar button. See
+  (KDE and GNOME docks), as Teams overlays its taskbar button. KDE Plasma
+  shows the badge only for an app with an installed desktop entry, so an
+  AppImage, tarball or build folder writes its own entry (and icon) in
+  `~/.local/share/applications` on first start; it replaces only its own
+  entry, and never inside Flatpak or Snap. See
   [Presence and status](Presence-and-status#the-tray-and-taskbar).

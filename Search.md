@@ -1,19 +1,67 @@
 # Search
 
-The search box in the middle of the title bar (Ctrl+E, or Ctrl+G) searches
+The search box in the middle of the title bar (Ctrl+E) searches
 people, chats, channels, messages and files, as Teams does. With a Copilot
 license it reads **Search or ask Copilot (Ctrl+E)** and can also send your
 question to Copilot.
 
 ## The search box
 
-As you type, suggestions drop down: people, chats and channels whose names
-match, files, and recent searches. Select a suggestion to open it, or
-press **Enter** for the full results. Without Copilot, the focused box
-reads "Press Ctrl+G to go right to a chat or channel": type a name and pick
-the chat or channel from the suggestions.
+The search box works as Teams desktop's, with Teams' own suggestions
+service:
 
-![Search suggestions under the search box](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-suggest.png)
+- **Select the box** (nothing typed yet): a flyout with **People** you
+  work with most and **Suggestions**, and the footer "Tip: Go right to a
+  chat or channel (Ctrl+G)".
+- **As you type**: **Top hits**, **Recent messages** (five, with **See
+  more messages**), **People**, **Files**, **Channels**, **Teams**, **Group
+  chats**, **Meetings**, **Recent images** and **Communities** (where your
+  organization uses Viva Engage), with the typed words in bold. A row
+  opens what it names (a chat, a channel, a meeting in the calendar, a
+  file, a person's card); **"*person* in all results"** opens the results
+  page filtered to that person. People who use personal accounts are shown
+  by name.
+- **Scope pills** under the box (**Messages**, **Files**, **People**,
+  **Channels**, **Group chats**, **Meetings**, **Images** and others) ask
+  the service for that kind only. The pill row scrolls when it doesn't
+  fit.
+- **Filters**: after a scope pill, further pills add filters as tokens in
+  the box, colored like Teams': **Messages** offers **From:**, **In:**,
+  **@Mentions** and **Has attachments**; **Files** offers **From:**,
+  **In:** and **File type** (Word, Excel, PowerPoint, PDF, Loop, Text
+  file). **From:** and **In:** open pickers (the first row picked; Up and
+  Down move, Enter takes it). Typing a person's name without a scope offers
+  a **from:*person*** pill. **Tab** accepts the grayed completion, and
+  **Clear query** empties the box.
+- **Row actions**: point at a row for its own actions, such as **Open in
+  new window**, **Show Contact Card**, **All results from** *person*,
+  **Copy link**, **Chat with participants**, **Join Meeting** and
+  **Meeting Recap**.
+- **Enter** opens the full results with the filters you picked ("Press
+  Enter to view all messages"). The flyout ends with **Send feedback**.
+- With the **Messages** pill, when the suggestions return fewer than ten
+  messages, OST also asks the search service, as Teams does, and adds the
+  messages it finds.
+
+![The search box selected with nothing typed: People and Suggestions](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-empty-focus.png)
+
+![The Messages scope with its filter pills](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-scope-messages.png)
+
+![The from: picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-from-picker.png)
+
+### Go-to mode (Ctrl+G)
+
+**Ctrl+G** puts the box in go-to mode (a **/goto** chip, "Type a chat or
+channel"): type part of a chat, channel or person's name and jump straight
+there. The list ranks chats and channels as Teams does (how well the name
+matches, how recently you read them and who you work with most), shows two
+top people first and more after every three conversations, and gives
+unnamed and named group chats their member line. Hidden chats and meeting
+chats are included. **Esc** or **Clear command** leaves go-to mode.
+
+![Search suggestions as you type: Top hits, People, Recent messages](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-suggest.png)
+
+![Go-to mode (Ctrl+G)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/search-goto.png)
 
 ## The results page
 

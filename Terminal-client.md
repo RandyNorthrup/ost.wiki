@@ -18,6 +18,8 @@ Or build it (see the end of this page).
 ```bash
 teams-cli login            # Microsoft's device-code sign-in: open the address it shows, enter the code
 teams-cli login --force    # sign in again even with a saved sign-in
+teams-cli login --device-code  # switch a browser-sign-in profile to a device code
+OST_PROFILE=personal teams-cli login --personal  # a personal Microsoft account (Teams free)
 teams-cli status           # token expiry
 teams-cli whoami           # check the sign-in works
 teams-cli logout
@@ -29,6 +31,12 @@ need), login doesn't switch it: it says so and exits with an error. Run
 `ost-desktop` to sign in again, or run `teams-cli login --device-code` to
 switch the profile to a device-code sign-in. `teams-cli logout` signs the
 account out but keeps the profile's sign-in method.
+
+`teams-cli login --personal` signs in a personal Microsoft account
+(outlook.com, hotmail.com, live.com) with a device code, as Teams' own app
+for personal accounts does. Give it its own profile: OST keeps personal and
+work profiles apart. A personal sign-in renews itself past its first day,
+as the desktop's does (see [Personal accounts](Personal-accounts)).
 
 If the desktop app is already signed in with the same profile, `teams-cli`
 uses that sign-in. `OST_PROFILE=<name>` picks another account, as in the

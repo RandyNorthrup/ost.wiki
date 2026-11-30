@@ -133,7 +133,16 @@ For Bluetooth headset buttons, see [[Bluetooth headsets|Bluetooth-headsets]].
 ```bash
 cargo test --workspace     # unit tests of the engine, desktop backend and video effects
 just check                 # rustfmt check, clippy, and compile the tests
+node --test desktop/tests/*.test.mjs  # the embedded-app host's JavaScript origin checks
 ```
+
+CI also runs `cargo deny` and `cargo audit` on the dependencies (RustSec
+advisories, licenses, sources) and the JavaScript tests.
+
+Two settings are read when OST is built, not when it runs:
+`OST_FEEDBACK_REPO=<owner/repo>` points feedback at a fork's repository,
+and `OST_DOCS_BRANCH=<branch>` the Help articles' GitHub links (defaults
+`RandyNorthrup/ost` and `main`).
 
 The desktop app is also its own end-to-end test driver: run with a PNG
 path as its first argument and a test flag, it drives itself against a
@@ -165,6 +174,15 @@ Among them:
 - `--chatlist-churn-test=<n>`: n chat-list updates in a row (a chat hidden, then
   shown again, every 100 ms) without touching the server, to measure memory
   and responsiveness during bursts; `--chatlist-watch` logs the list's state.
+- `--menu-keys-test`: every menu's keyboard (arrow keys, Home / End,
+  typeahead, submenus, Esc, Tab) as real key events.
+- `--calls-app-test`, `--calls-history-test --shots=<dir>`: the Calls app's
+  dial pad, menus, delegation pane and history, captured; nothing is
+  saved or called.
+- `--search-steps=<step>|<step>…`: drives the title bar's search box
+  (focus, type, pills, pickers, go-to) and captures each step.
+- `--accounts-cmd=<file>` (or `OST_ACCOUNTS_CMD=<file>`): drives the
+  account switcher and other accounts from commands appended to a file.
 - `--sign-out-test`: signs out 15 s after signing in, as the profile menu
   does; OST restarts and removes the profile's web storage. Use a spare
   profile.

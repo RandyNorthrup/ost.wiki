@@ -6,8 +6,7 @@ Teams for personal use (Teams free) signs in with, as well as with work or
 school accounts. A personal account gets Teams for personal use's own app,
 in its own window, next to your work accounts.
 
-> Personal accounts are new since OST 0.3.0: they come with the next
-> release, or [[build OST from source|Building-from-source]] now.
+> Personal accounts are new in OST 0.4.0.
 
 ![A personal account's chat with another personal account, with the Chat, Files and Photos tabs (OST's test accounts)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-chat.png)
 
@@ -75,8 +74,15 @@ the Calls app, the Apps store, Teams Premium) don't show, as in Teams.
   chats.
 - **New chat** finds people by name, email address or phone number, and
   makes the chat as Teams does (the person is added to your contacts).
-- **Requests**: chats from people who aren't your contacts yet. Open one to
-  preview the messages, then **Accept** or **Block**.
+- **Requests**: chats from people who aren't your contacts yet, listed as
+  Teams for personal use lists them (a request shows under Chats too only
+  once you accepted it). Open one to preview the messages, then **Accept**
+  or **Block**. In a window narrower than 1,024 pixels the Requests pane
+  takes the list's place. Empty views show Teams for personal use's
+  pictures.
+- A new chat the service refuses keeps your message with "Failed to send."
+  and **Retry** or **Delete**. Link previews fit their bubble, also in
+  your own notes chat.
 - Work users in a chat show their address under the name and Teams' banner
   that they're part of an external organization.
 - Polls, tasks, location sharing and SMS, which Microsoft retired for
@@ -94,8 +100,18 @@ the Calls app, the Apps store, Teams Premium) don't show, as in Teams.
 - A received file is a chip: click it to open it in the browser, or ···
   for **Open in Browser**, **Download** and **Copy link**. Pictures open in
   the picture viewer.
+- A video shows OneDrive's player, as in Teams for personal use: its poster
+  with play in the middle and **Open in browser**; play opens it in OST's
+  media player.
+- When you attach a file whose name is already in your *Microsoft Teams
+  Chat Files*, a yellow banner offers **Reshare older file instead** (point
+  at "in a Teams chat." for the older file's last change); otherwise OST
+  uploads a copy.
 - Each chat has **Chat**, **Files** and **Photos** tabs: Files lists every
-  file shared there, Photos the pictures by day.
+  file shared there, Photos the pictures by day. The Files tab's
+  **Upload** offers **Attach cloud files** and **Upload from this device**;
+  each file goes as its own message, and a name that's taken asks "This
+  file already exists" with **Upload a copy** or **Replace**.
 - When your OneDrive is full, the compose box says "Attachment storage is
   full", with **Manage** and **Get more storage**.
 
@@ -111,7 +127,21 @@ the Calls app, the Apps store, Teams Premium) don't show, as in Teams.
   **Unblock** and **Delete**.
 - Profile cards of personal-account people show their picture, presence and
   the contact details they share ("… contact details are hidden in Teams."
-  otherwise), with **Block contact**.
+  otherwise), with **Block contact** and **Report a concern** (pick a
+  reason and **Send**; Microsoft's thank-you follows). A work user's card
+  shows **External**, that the account is managed by their organization,
+  and "Status unknown".
+- **People ▸ Your profile ▸ ···**: **Edit name** (Teams for personal use's
+  dialog, which sends you to your Microsoft account's profile page) and
+  **Change profile picture** (**Upload** a PNG or JPEG up to 4 MB, or
+  **Remove**); your new picture shows everywhere in OST at once.
+- Contacts who aren't on Teams (synced from your phone or Outlook) are
+  listed without presence, with **Invite**.
+- **Settings ▸ People ▸ Synced contacts**: **From your mobile device** (a QR
+  code and **Copy Link** to sync your phone's contacts, with when it
+  expires and **Refresh**), **Outlook accounts** (**Sync**, or **Already
+  synced** with **Remove**), and notes on exporting and on Google and Skype
+  contacts.
 
 ![The People app of a personal account: All contacts with presence, Chat, Call and ···, and Invite to Teams](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/personal-people.png)
 
@@ -131,7 +161,8 @@ cards and People.
   called or they did and for how long (or "Missed call"), the time or date,
   **Call**, and ··· (**Chat**, **Block user**, **Remove from view**). Group
   calls and meetings aren't listed, as in Teams.
-- **Calendar** shows your Outlook.com calendar, with **Join with an ID**,
+- **Calendar** shows your Outlook.com calendar (meetings you're invited to
+  arrive as Outlook.com puts them on it), with **Join with an ID**,
   **Meet now** and **New meeting**. The new meeting form says what your plan
   allows ("With your current Teams plan, you get up to 60 minutes per
   meeting with up to 100 participants."). It has no Show as, Category,
@@ -142,6 +173,20 @@ cards and People.
   (meeting chat, microphones, cameras and reactions) carry a diamond and
   can't be changed, under an **Unlock all meeting options** banner.
   **Save** books the meeting the options were set on.
+- **A meeting's card and page** are Teams for personal use's: the card has
+  **My calendar**, **Join** and **Edit**; the page a read view with
+  **Edit** (then **Save**, and **Meeting options**), **Share meeting
+  invite**, **Cancel meeting** and **Participants**.
+- **Invitations**: an invitee's card has **RSVP ▾** (**Accept**,
+  **Tentative**, **Decline**), the location and the meeting link with
+  **Copy link**, **Open meeting chat** and the organizer; the card stays
+  open after Accept or Tentative and shows your answer, and **Decline**
+  takes the meeting off your calendar. The page has **Join**, **RSVP**,
+  **Open meeting chat** and **Share**. A canceled meeting is struck
+  through, with **Remove from calendar**. Your answer goes through Teams
+  for personal use's service, as Teams sends it.
+- Opening a meeting link in a personal window shows the pre-join with your
+  account's card and **Change**.
 - `https://teams.live.com/meet/…` links open in OST. In a work account's
   window they go to the personal account's window; see
   [Meeting links](Meeting-links#what-each-link-opens).
@@ -154,7 +199,10 @@ cards and People.
   Meet ▸ Calls; incoming calls ring as with a work account.
 - In a group chat, **Audio call** calls everyone in it, and **Meet now**
   starts a meeting in the chat. A group call has the meeting bar (Raise and
-  React).
+  React). When the service refuses a group chat's call (it does so in Teams
+  for personal use too, for example for every later call in a two-person
+  group chat), OST shows Teams' "Sorry, we couldn't connect you." with
+  **Try again** and **Dismiss**.
 - Meetings: Meet now, meeting links and scheduled meetings, with the lobby,
   and guests who join from a link.
 - The call bar is Teams for personal use's: **Record** (with the diamond),
@@ -208,6 +256,8 @@ Teams, when your organization allows chat with them:
   where Teams does (see [Differences from Teams](Differences-from-Teams)).
 - Calls, screen sharing and attachments are off in these chats, as in Teams.
 
+![A work account's chat with a personal-account person: External, the outside-your-org banner and Replying to external participants](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-external-personal.png)
+
 ## Limits
 
 - **One personal account** in OST on this computer, as in Teams.
@@ -229,13 +279,6 @@ Teams, when your organization allows chat with them:
 
 These parts of Teams for personal use are still missing or different:
 
-- Your profile's **Edit name** and **Change profile picture**, and **Report
-  a concern** on a profile card.
-- **Settings ▸ People ▸ Synced contacts** (contacts synced from your phone)
-  and the **Invite** button for contacts who aren't on Teams.
-- A scheduled meeting opens the work account's event page, not Teams for
-  personal use's.
-- A video sent with **Attach media** goes as a file, without a preview.
 - Recording: **Record** always opens Plans and upgrades, even with a
   Microsoft 365 subscription.
 

@@ -59,11 +59,20 @@ channels ▸ **In post channels, show recent activity** sets the default.
   Everyone, or **You and moderators**) and **Post in other channels**
   (**Choose channels**; replies to the original aren't included).
 - **Reply in thread** answers a post below it.
+- Under each post, Teams' replies line: "Open *N* replies from *names*",
+  bold while it holds replies you haven't read; it opens the post. Opening
+  the post (or reading all its replies in the list) marks them read.
+  Replies from the same person within five minutes are grouped as in
+  Teams.
 - Pictures in posts show inline and open in the picture viewer.
 
 ![The post composer with an Announcement banner](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-compose.png)
 
 ![Post in other channels](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-crosspost.png)
+
+![Posts with Teams' replies line, "Open 5 replies from …"](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-replies-line.png)
+
+![A channel post's menu with Remind me, Share to Outlook and Report this message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-post-menu.png)
 
 **Edit** on your own post opens the full post composer in the post's place,
 with its subject, formatting, attachments and Loop components, and **+** as
@@ -80,7 +89,12 @@ and its reply box. Its **···** has **Find in post**, **Follow thread** /
 
 A post's own **···** adds **Pin for everyone**, **Follow thread**, **Open
 conversation in new window** and **Mark as unread** to the usual message
-actions (see [Chat messages](Chat-messages#the-message-menu)).
+actions (see [Chat messages](Chat-messages#the-message-menu)). Posts and
+replies have **Remind me**, **Forward ▸ Multiple messages**, **Share to
+Outlook**, **Immersive Reader** and **Report this message** where Teams
+puts them; posts and replies you saved or set a reminder on show the
+saved and reminder icons. In an open post (and a Threads channel's thread),
+**Ask Copilot** asks the Copilot pane about that message.
 
 ### Meetings in posts channels
 
@@ -126,14 +140,53 @@ A channel with the **Threads** layout reads like a chat, in its
 
 ## Channel header and menu
 
-The channel header has **Meet now** (with **Schedule a meeting** in its
-split button), **Find in channel**, **Open channel details** (members and
-details) and **More channel options (···)**.
+The channel header, as Teams draws it:
+
+- **People** (the avatars and count, **View people, agents and bots**): a
+  popover with the channel's recent contributors, then its members (**See
+  all**), **Agents and bots** (the team's apps with a bot you can talk to)
+  with **Add agents**, and for a shared channel the **Teams** it's shared
+  with.
+- **Meet ▾** (the camera button): **Meet now**, **Schedule meeting** and
+  **View meetings**.
+- **Find in channel**, **Open channel details** (members and details),
+  **Open Copilot** (with Copilot) and **More channel options (···)**.
+
+![The channel's people popover: people, Agents and bots, Teams](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-people.png)
+
+![The meeting button: Meet now, Schedule meeting, View meetings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meet-menu.png)
+
+![The channel header's ··· menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-header-menu.png)
+
+### The Meetings pane
+
+**View meetings** (from the meeting button or the channel's menu) opens the
+channel's **Meetings** pane at the right, as wide as Teams makes it for
+your window: every meeting scheduled in the channel, upcoming and past.
+
+- Filters: **Date** (**Today**, **Yesterday**, **This week**, **This
+  month**, or **Select a date** with a **From** / **To** range) and
+  **Organizer** (a people search, the team's members first). With nothing
+  found: "Could not find meetings in this channel".
+- Each meeting shows its time and organizer, with **Edit** on your own,
+  **Chat with participants**, and **More options ▸ Copy link** (the plain
+  join link).
+- Selecting a meeting opens the team calendar's page for it (see
+  [Calendar](Calendar#channel-meetings)).
 
 ![A channel header](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-header.png)
 
-The channel's **···** (in the header or the list):
+![The channel's Meetings pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meetings-pane.png)
 
+![The Meetings pane's Date filter with a From / To range](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meetings-date.png)
+
+![The Meetings pane's Organizer filter](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meetings-organizer.png)
+
+The channel's **···** (in the header or the list), with what Teams shows
+for your role:
+
+- **View meetings** (the header's menu), **Mark as read** / **Mark as
+  unread**
 - **See new posts at top** / **See new posts at bottom** (posts channels)
 - **Manage notifications** (**Select what content notifies you**: **All new
   messages**, **@mentions and replies**, **Mute**, **Customize**)
@@ -157,7 +210,9 @@ The channel's **···** (in the header or the list):
   email address**.
 - **Edit channel**: **Channel name**, **Description** and **Layout**
   (**Posts** or **Threads**).
-- **Open in new window** moves the channel into its own window.
+- **Open in new window** moves the channel into its own window, with the
+  same header: people, the meeting button (Meet now, Schedule meeting,
+  View meetings) and its own Meetings pane.
 
 ![A channel's Manage notifications](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-notify.png)
 
@@ -256,6 +311,11 @@ A channel's tabs come from the channel itself: **Posts** (or
 SharePoint library, see [Files](Files#files-in-chats-and-channels)), and
 tabs such as **Page** (a Loop page), **Notes**, Lists, websites and apps.
 **+** adds a tab (see [Apps](Apps#tabs)).
+
+Every channel has a **Page** tab after Shared, as in Teams, even before
+anyone made one: opening it creates the channel's Loop page. Until then
+its menu has only **Move left** and **Move right**. Removing the last Page
+tab hides it for the channel, as Teams does.
 
 The selected tab's menu (select it again, or right-click): **Rename**,
 **Settings**, **Move left**, **Move right**, **Copy link to tab**, **Open

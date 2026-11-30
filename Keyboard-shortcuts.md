@@ -94,6 +94,44 @@ Mark as unread, `Del` Delete.
 | Schedule a meeting | `Alt+N` |
 | Unmute for a moment (hold) | `Ctrl+Spacebar` (Settings ▸ Privacy ▸ Keyboard shortcut to unmute) |
 
+## Menus
+
+Every menu in OST (the ··· menus, right-click menus, split buttons and the
+title bar's dropdowns) takes the keyboard as Teams' menus do:
+
+| Action | Keys |
+| --- | --- |
+| Move to the next / previous item (wraps around) | `Down` / `Up` |
+| First / last item | `Home` or `PageUp` / `End` or `PageDown` |
+| Jump to an item | Type the start of its name |
+| Pick the item, or open its submenu | `Enter` or `Spacebar`, or the item's own key or shortcut |
+| Open a submenu / go back to its parent; the parts of a split item | `Right` / `Left` |
+| Close the menu (a submenu: only that one) | `Esc` |
+| Close the menu and move on | `Tab` / `Shift+Tab` |
+
+A menu opened from a button gives the focus back to that button when it
+closes with `Esc` or `Shift+Tab`. A message's right-click menu starts on
+its reactions row: `Down` goes through the reactions and **More
+reactions** to the menu items. The focus outline shows once you use a key,
+not after a click.
+
+## Search and go-to
+
+| Action | Keys |
+| --- | --- |
+| Go-to mode: type a chat, channel or person and jump to it | `Ctrl+G` |
+| Move through the suggestions / open one | `Up` / `Down`, `Enter` |
+| Accept the grayed completion of a filter | `Tab` |
+
+See [Search](Search).
+
+## Activity
+
+| Action | Keys |
+| --- | --- |
+| Show or hide the filter box | `Ctrl+Shift+F` |
+| Mark all as read | `Shift+Esc` |
+
 ## Zoom, window, help and feedback
 
 These are in Settings and more rather than in the dialog, as in Teams:

@@ -20,12 +20,15 @@ viewer.
     **Summarize** or **Recap**.
   - **Summarize** (and **Recap**) opens OneDrive's Copilot pane at the
     right and asks Copilot to summarize that file, as Teams' OneDrive does
-    (needs a Microsoft 365 Copilot licence).
+    (needs a Microsoft 365 Copilot license).
   - **Recent**: the pills **All**, **Word**, **Excel**, **PowerPoint**,
     **PDF** and **More ▾** (OneNote, Lists, Videos, Loop, Whiteboard, Power
     BI, Markdown, HTML), and **Filter by name or person**. The list has
     **Name** with the file's place under it (select the place to open that
-    folder), **Opened**, **Owner** and **Activity**.
+    folder), **Opened**, **Owner** and **Activity**. The place reads as
+    OneDrive writes it: **My Files**, **My Whiteboards** or **My Lists**
+    for yours, "*Owner*'s Files" for someone else's, a site's title, or a
+    mail attachment's subject.
 - **My files**: your OneDrive. Each row has a selection circle, the file's
   icon and name, **Share**, **Show more actions for this item (···)**, a
   favorite star, **Modified**, **Modified By**, **File size**, **Sharing**
@@ -41,7 +44,14 @@ viewer.
   **Date shared ▾** and **Shared by ▾** open sort menus (A to Z / Z to A,
   Older to newer / Newer to older); the default is Date shared, newest
   first. **By you** lists the files you shared, with **Modified by**.
-- **Favorites**: files you starred.
+- **Favorites**: the files and folders you starred, as OneDrive keeps
+  them (they show in Teams' OneDrive too, and under **Favorites** in the
+  Move to and Copy to pickers). Any file or folder can be a favorite
+  except a shortcut or a web link; a favorite keeps its filled star in the
+  list.
+- Shared folders and shortcuts carry OneDrive's people mark in the
+  folder's color; shortcuts also its shortcut badge, and "Owner: …" in
+  **Sharing**.
 - **Libraries**: your teams' SharePoint document libraries; **Quick
   access** lists the libraries you opened, and **Pin to Quick access**
   keeps one there.
@@ -50,6 +60,12 @@ viewer.
 - **Browse files by**: **People** (files from a person), **Meetings**
   (files and recordings from your meetings) and **Media** (your photos and
   videos).
+
+![My files: Copilot ▾ in the header, a shared folder and a shortcut with OneDrive's marks](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-myfiles.png)
+
+![A favorite folder keeps its filled star](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-favorite-folder.png)
+
+![Favorites with a folder](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-favorites.png)
 
 **Home**'s recent files, **Shared ▸ Shared with you** and **People** come
 from OneDrive's own services (SharePoint's recent files, shared-with-you
@@ -243,7 +259,21 @@ meeting can edit").
 
 ![Share with all participants? dialog when sharing a file into a meeting chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-meeting-share.png)
 
-## Differences from Teams
+## Copilot in OneDrive
 
-Teams can favorite folders in OneDrive; OST can favorite files only. See
-[Differences from Teams](Differences-from-Teams).
+With a Microsoft 365 Copilot license:
+
+- **Copilot ▾** in My files' header (and in a My files folder's bar) has
+  **Ask a question**: OneDrive's Copilot pane opens at the right, over a
+  light veil that closes it when clicked, with OneDrive's suggested
+  prompts. **Summarize** and **Recap** on For you cards open the same pane
+  about that file.
+- Where your OneDrive has Copilot's **knowledge agent** turned on, Copilot
+  can work through your files to answer: it writes a small plan, and OST
+  runs it as Teams does, in a sandbox (`ost-desktop --ka-sandbox`, a
+  separate process with no files, no network and no environment) that can
+  only read your own OneDrive (find and read files, the current folder,
+  the date). Nothing in your OneDrive is changed.
+
+![My files ▸ Copilot ▸ Ask a question: OneDrive's Copilot pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/files-copilot-ask.png)
+

@@ -41,11 +41,11 @@ to you, you can support its development:
 | --- | --- |
 | [Personal accounts](Personal-accounts) | Teams for personal use next to your work accounts: what works, and the limits |
 | [The app window](App-window) | Sign-in, the title bar, Settings and more, Downloads, Teams Premium, pop-out windows |
-| [Chat](Chat) | The chat list, quick views, filters, sections, new chats, the chat header and its tabs |
-| [Chat messages](Chat-messages) | Formatting, emoji and GIFs, mentions, files, scheduling, reactions, message actions, cards, suggested replies, video clips |
-| [Teams and channels](Teams-and-channels) | Posts and threads channels, channel menus, managing teams and channels, tags, channel tabs |
+| [Chat](Chat) | The chat list, quick views (Reminders, Discover), filters, sections, new chats, the chat header and its tabs |
+| [Chat messages](Chat-messages) | Formatting, emoji and GIFs, mentions, files, scheduling, reactions, Remind me, forwarding several messages, cards, suggested replies, video clips |
+| [Teams and channels](Teams-and-channels) | Posts and threads channels, the channel header and its Meetings pane, managing teams and channels, tags, channel tabs |
 | [Activity](Activity) | Teams' activity feed, and activity in your other accounts |
-| [Search](Search) | The search box, the results page, Find in chat |
+| [Search](Search) | Teams' suggestions, scopes and filters, go-to mode (Ctrl+G), the results page, Find in chat |
 | [Notifications](Notifications) | Teams' banners with quick reply, sounds, Do not disturb |
 | [Copilot](Copilot) | Copilot in chats, compose, meetings and the app bar |
 
@@ -53,10 +53,10 @@ to you, you can support its development:
 
 | | |
 | --- | --- |
-| [Calendar](Calendar) | Day, work week, week and month views, event cards and pages, scheduling, RSVP |
+| [Calendar](Calendar) | Views, the navigation pane, event cards and pages, scheduling, RSVP, channel meetings and their tabs |
 | [Calls and meetings](Calls-and-meetings) | Overview of everything below |
-| [Calls and voicemail](Calls-and-voicemail) | 1:1 and group calls, hold, transfer, park, encryption, voicemail, call delegation |
-| [Meetings](Meetings) | Joining, the pre-join screen, the lobby, the meeting window |
+| [Calls and voicemail](Calls-and-voicemail) | The Calls app (dial pad, forwarding, history, speed dial), 1:1 and group calls, adding people, hold, transfer, park, encryption, voicemail, call delegation |
+| [Meetings](Meetings) | Joining, the pre-join screen and Test mic and speaker, Meet now, the lobby, the meeting window and its chat |
 | [Meeting controls](Meeting-controls) | The toolbar, People, View, More, organizer controls, timer, call health |
 | [Sharing and presenting](Sharing-and-presenting) | Screen sharing, presenter modes, PowerPoint Live, Whiteboard, annotation |
 | [Captions and transcripts](Captions-and-transcripts) | Live captions, RTT, recording, transcripts, Interpreter |
@@ -70,8 +70,8 @@ to you, you can support its development:
 
 | | |
 | --- | --- |
-| [Files](Files) | OneDrive, files in chats and channels, the cloud file picker, the file viewer, sharing |
-| [Apps](Apps) | The app bar, the Store, hosted apps (Planner, Shifts, Workflows), tabs |
+| [Files](Files) | OneDrive (with favorites and Copilot), files in chats and channels, the cloud file picker, the file viewer, sharing |
+| [Apps](Apps) | The app bar, the Store and its quick start, hosted apps (Planner, Shifts, Workflows), tabs |
 | [Loop, Notes and Whiteboard](Loop-Notes-and-Whiteboard) | Loop components and pages, OneNote, meeting notes, Whiteboard |
 
 ### You and settings

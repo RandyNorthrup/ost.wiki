@@ -35,8 +35,12 @@ where Teams does and draws the rest natively.
   response** / **Next response**, **Like** / **Dislike**, and **Replace**
   to use it.
 - Write with Copilot also works while you edit a sent message.
-- A channel post's **···** has **View Copilot history**: your earlier
-  Copilot requests and summaries for that conversation.
+- A channel post's **···**, and a chat's **More chat options** (first in
+  the menu, also in pop-out chats and the Chat app's own window), have
+  **View Copilot history**: your earlier Copilot requests and summaries for
+  that conversation.
+- **Ask Copilot** in a message's **···** (also on channel posts and in a
+  thread) opens the Copilot pane with Teams' prompt about that message.
 
 ![Copilot beside a chat](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/copilot-chat.png)
 
@@ -67,5 +71,10 @@ where Teams does and draws the rest natively.
 - Calendar: **Prepare for this meeting** and calendar Copilot (see
   [Calendar](Calendar#copilot)).
 - OneDrive: suggested names when renaming (see
-  [Files](Files#item-actions)).
+  [Files](Files#item-actions)), **Summarize** and **Recap** on For you
+  cards, and **Copilot ▾ ▸ Ask a question** in My files, in OneDrive's own
+  Copilot pane, with its knowledge agent where your OneDrive has it (see
+  [Files](Files#copilot-in-onedrive)).
+- Calls: **Intelligent call delegation** (see
+  [Calls and voicemail](Calls-and-voicemail#intelligent-call-delegation)).
 - Settings ▸ Privacy ▸ **Delete Copilot activity history**.

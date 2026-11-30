@@ -185,7 +185,8 @@ proofreads your draft. See [Copilot](Copilot).
 
 Point at a message for its **hover bar**: your quick reactions, **More
 reactions**, and for your own messages **Edit**; **More options (···)**
-opens the message menu.
+opens the message menu. The bar sits above the message above it, as in
+Teams, so a short message's **···** is always within reach.
 
 ![The hover bar](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-hover.png)
 
@@ -193,8 +194,12 @@ opens the message menu.
 
 **···** on a message, in Teams' order:
 
-- **Reply with quote** (Q), **Edit** (E, your messages), **Forward** (F),
-  **Copy link**
+- **Reply with quote** (Q), **Edit** (E, your messages), **Forward ▸** (F;
+  the item forwards this message, its arrow offers **Multiple
+  messages**), **Copy link**
+- **Remind me ▸** (see [Remind me](#remind-me))
+- **Ask Copilot** (with Copilot): opens the chat's Copilot pane with
+  Teams' prompt about this message
 - **Save this message** / **Unsave this message** (S): saved messages are in
   Quick views ▸ Saved; only you see that you saved it.
 - **Delete** (Del, your messages)
@@ -206,11 +211,31 @@ opens the message menu.
 - **More actions ▸**: **Immersive Reader** and your apps' actions
 
 Right-click a message for the same menu with a strip of reactions at the
-top.
+top. Channel posts and replies have the same items where Teams puts them,
+including **Share to Outlook**, **Immersive Reader** and **Report this
+message** (see [Teams and channels](Teams-and-channels#posts-channels)).
+
+### Remind me
+
+**Remind me ▸** sets a reminder on a message, as Teams does: **Now**,
+**Later today**, **Tomorrow** (9:00 AM) or **Next week** (Monday, 9:00 AM),
+each with its time, or **Custom** (**Create a custom reminder**: **Set your
+custom due date** and **due time**, then **Add**). "A reminder has been
+set." confirms it, with **View**. A message with a reminder carries the
+alarm icon; its menu then also has **Remove reminder**.
+
+When it's due, Activity shows **Reminder due** and a **Reminder due**
+banner pops up. **Chat ▸ Quick views ▸ Reminders** lists every reminder
+(see [Chat](Chat#the-chat-list)). Reminders roam with your account, so
+Teams shows them too.
 
 ![The message ··· menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-menu.png)
 
 ![The right-click menu with its reaction strip](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-rightclick.png)
+
+![The message menu with Remind me: Now, Later today, Tomorrow, Next week, Custom](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-remind-me.png)
+
+!["A reminder has been set." with View](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-reminder-set.png)
 
 ### Reactions
 
@@ -247,10 +272,23 @@ top.
   groups, tags, chats and channels), **Add a message (optional)** and a
   message preview. The forwarded message shows as a card with the
   original sender.
+- **Forward ▸ Multiple messages** turns on selection: each message gets a
+  check box, and the compose box gives way to a bar with "*N* selected",
+  **Cancel** and **Next**. Pick up to five ("You can only forward up to 5
+  messages at a time."); messages that can't be forwarded (meeting posts,
+  scheduled or undelivered messages) say why. **Next** opens the forward
+  dialog with one card per message, sent in one forward. In a channel,
+  the posts list picks posts, and an open post picks the post and its
+  replies.
+- Leaving while you're picking (another chat, the app bar, back and
+  forward) asks first: "You're currently selecting messages to forward.
+  Leaving now will discard your selection.", with **Discard and leave**.
 
 ![Forward this message](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-forward.png)
 
 ![A quote card in a reply](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/msg-quote.png)
+
+![Forward ▸ Multiple messages: check boxes and the selection bar](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/chat-forward-multiple.png)
 
 ### Copy, translate, read and share
 
@@ -276,9 +314,17 @@ top.
 - **Link previews**: a link gets a preview card (title, description,
   picture) in the compose box, which you can remove before sending, and
   in the message. Needs Optional connected experiences.
+- **Links in messages**: a link someone wrote as a link opens in your
+  browser; a bare address typed as plain text stays text, as Teams draws
+  it. Only `https:`, `http:`, `mailto:` and `tel:` links open outside OST;
+  any other kind (`file:`, `smb:`, other apps' schemes) is refused, and a
+  card shows such a link as plain text.
 - **App link cards**: links that an app understands (Wikipedia, YouTube,
-  your installed apps) unfurl into the app's card; some ask you to sign in
-  to the app first.
+  your installed apps) unfurl into the app's card. A link for an app you
+  don't have offers **Show Preview**, which adds the app and opens its
+  sign-in window, as Teams does; an app that needs you to sign in shows
+  **Sign in to view card content**, and after you sign in the card shows
+  what the app returns (including Office 365 connector cards).
 - **Adaptive cards** from bots and workflows, with their buttons
   (Action.Submit, Action.Execute, messageBack) and the response bar.
 - **Hero, list and Office 365 connector cards** from older bots and

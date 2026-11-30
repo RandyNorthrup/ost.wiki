@@ -26,7 +26,7 @@ tabs and sign-in windows. Calls and meetings use OST's own media engine
 
 Microsoft work or school accounts with Teams (Microsoft 365 / Entra ID),
 and personal Microsoft accounts (outlook.com, hotmail.com, live.com) with
-Teams for personal use, which come after release 0.3.0. What you see
+Teams for personal use (from release 0.4.0). What you see
 depends on your organization's policies and your licenses, or your personal
 plan, exactly as in Teams. See [[Personal accounts|Personal-accounts]].
 

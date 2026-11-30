@@ -10,7 +10,8 @@ Settings ▸ Video effects and settings**.
   background images (downloaded when you pick one). **Show all** lists
   them all; **Add new** adds your own picture (JPEG, PNG or BMP, 360 × 360
   to 2048 × 2048 pixels).
-- **Adjust brightness** (for low light), **Soft focus**, and **Mirror my
+- **Adjust brightness** (for low light), **Soft focus**, **Denoising**
+  (less visual noise from the camera, on by default) and **Mirror my
   video** (only you see it mirrored).
 - **Filters**: **Frames** and **Styles**, as Teams offers them.
 - **Green screen**: with a plain background behind you, **Green screen

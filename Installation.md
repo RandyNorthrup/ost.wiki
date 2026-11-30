@@ -88,8 +88,7 @@ and `ost` builds the tagged source. How the releases are built is in
   The .deb and .rpm packages recommend these, so apt, dnf and zypper add
   them where your desktop doesn't already have them.
 - A Microsoft work or school account with Teams, or a personal Microsoft
-  account (Teams for personal use). Personal accounts are new since 0.3.0:
-  they come with the next release, or build from source (see
+  account (Teams for personal use; new in 0.4.0, see
   [[Personal accounts|Personal-accounts]]).
 - On other systems or processors, [[build from source|Building-from-source]].
 

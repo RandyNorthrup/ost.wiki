@@ -13,7 +13,9 @@ see [Meeting controls](Meeting-controls); for calls see
   Meeting started bar), in the meeting's chat, or on its "meeting started"
   banner. A channel meeting's post has **Join** too.
 - **Join with an ID** (Calendar ▸ Meet now ▾) joins with a **Meeting ID**
-  and **Meeting passcode**.
+  and **Meeting passcode**. A meeting that holds you in the lobby works
+  too: you wait there, and once you're let in the meeting's chat and title
+  appear, as in Teams.
 - Open a meeting link: a link in a chat, `ost-desktop '<link>'` or an
   `msteams:` link opens its pre-join screen in OST (see
   [Meeting links](Meeting-links)).
@@ -29,7 +31,19 @@ preview and lets you set up before **Join now**:
   **Join now** hands the preview's camera to the call, so it stays on
   without "Device or resource busy". The cameras listed are those in
   [Devices](Devices#video).
-- **Microphone** on or off, with the speaker and microphone choice.
+- **Microphone** on or off. The device rows under the preview open Teams'
+  pickers: the **camera** (**Open video options**), the **microphone**
+  and the **speaker** (each a flyout of your devices with the one in use
+  checked, "Default microphone" / "Default speaker" first). When the
+  device you saved isn't connected, the row names the one OST uses
+  instead.
+- **Need help?** ▸ **Test mic and speaker** opens Teams' **Test Speakers
+  and Microphones**: it plays Teams' test sound on each speaker ("Do you
+  hear the test sound?" **Yes, I can hear it** / **No, try next
+  speaker**), then records you and plays it back on each microphone
+  ("Speak and pause. Do you hear the playback?"), and ends with a summary
+  ("Your audio is ready for the meeting", or what didn't work with **Test
+  speakers again** / **Test mics again**).
 - The audio choice: **Computer audio**, **Phone audio** ("We'll give you a
   number to call after you join, or we can call you."), **Room audio**
   (rooms in your organization, rooms **Nearby** over Bluetooth, and
@@ -39,6 +53,20 @@ preview and lets you set up before **Join now**:
   Presenter** and **Preview as Attendee** in **More join options**.
 
 ![The pre-join screen](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/prejoin.png)
+
+![The pre-join screen with its device rows and Test mic and speaker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-prejoin.png)
+
+![The microphone picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-prejoin-mic.png)
+
+![The speaker picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-prejoin-speaker.png)
+
+![The camera picker](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-prejoin-camera.png)
+
+![Test Speakers and Microphones: the speaker step](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-audio-test-speaker.png)
+
+![Test Speakers and Microphones: the microphone step](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-audio-test-mic.png)
+
+![Test Speakers and Microphones: the summary](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-audio-test-summary.png)
 
 **Phone audio**: after you join, the **Meeting audio** dialog offers **Call
 me** (enter your number and OST has the meeting call your phone) or **Dial
@@ -76,14 +104,35 @@ Conferencing for this.
 
 ![The waiting screen with the organizer's message in the Lobby pane](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-lobby-chat.png)
 
+### Meet now
+
+**Meet now** (Calendar, a channel or a group chat) starts a meeting with
+only you in it. Its pre-join offers **Phone audio** too, from the meeting's
+dial-in. Once you're in alone, the stage says "Invite people to join you"
+and Teams' dialog of the same name opens: **Copy meeting link**, **Add
+participants** and **Share via default email**.
+
+![Meet now: Invite people to join you](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-meetnow-invite.png)
+
 ## In the meeting
 
 - **The stage**: a gallery of video tiles (names, mute state, raised
   hands, speaking outline) with your self view, or a speaker or content
   layout (see [Meeting controls ▸ View](Meeting-controls#view)).
-- **Chat**: the meeting chat beside the stage, with the meeting's tabs
-  (**Q&A** where the organizer added it, **Breakout Rooms**, **Meeting
-  Whiteboard**, apps).
+- **Chat**: the meeting chat beside the stage, headed **Meeting chat**,
+  with the meeting's tabs (**Q&A** where the organizer added it,
+  **Breakout Rooms**, **Meeting Whiteboard**, apps). The chat pane always
+  opens on this meeting's own chat. Its header has:
+  - **Add a chat as a tab**: pick someone in the meeting (**Select a
+    participant**) and your private 1:1 or group chat with them opens as
+    a tab beside the meeting chat ("Only people in this chat can see the
+    messages").
+  - **Open in new window**: the meeting chat in its own window.
+  - **More meeting chat options**: **Allow chat tabs** (organizers: lets
+    people open private chats as tabs; "Private meeting chats turned
+    on/off"), **Close this tab** and **Close all tabs**.
+  - For organizers with people waiting, a **Lobby** tab (see
+    [The lobby](#the-lobby)).
 - **Meeting info** (More ▸ Meeting info): the join link (**Copy join
   info**), dial-in numbers and conference ID.
 - **Alerts** in the call window: someone joined or left, the recording
@@ -110,6 +159,12 @@ Conferencing for this.
 !["You've been muted" callout after the organizer muted OST Test 3](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-muted-by.png)
 
 ![The Q&A side pane in a meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-qna.png)
+
+![The meeting chat pane: Meeting chat with Add a chat as a tab, Open in new window and More meeting chat options](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-chat-header.png)
+
+![More meeting chat options: Allow chat tabs](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-chat-options.png)
+
+![Add a chat as a tab: Select a participant](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/meeting-chat-as-tab.png)
 
 ## Leaving
 

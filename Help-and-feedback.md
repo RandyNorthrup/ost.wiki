@@ -17,7 +17,9 @@ apps**, opens the Help window.
 - **Articles** are written for OST, in English, and built into the app, so
   they work offline. Each ends with **Was this information helpful?**
   (**Yes** opens Give a compliment, **No** opens Report a problem, with the
-  article filled in) and **Edit on GitHub**.
+  article filled in) and **Edit on GitHub** (the article's source on
+  OST's main branch). **Get started ▸ Use a personal account** covers
+  [personal accounts](Personal-accounts).
 - **Search help** finds articles by their words ("Results for …").
 - The header's **More Help actions (···)**: **Reload app**, **About** and
   **Share app**.
@@ -110,6 +112,12 @@ feedback portal works.
   and **Send feedback** opens Report a problem with the reasons as its
   text and the call's technical details (no one's name) in the details
   file.
+- **Network indicator**: with the same setting on, the call's network
+  popover sometimes asks "Was this accurate?"; **This was not accurate**
+  opens Report a problem about call quality, **This was accurate** sends
+  nothing (see [Meeting controls](Meeting-controls#call-health-and-network)).
+- **Send feedback** at the end of the search box's suggestions and of a
+  channel's Meetings pane works like the search results' footer.
 
 ![The Send feedback thumbs footer at the end of search results (or Find in chat)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/feedback-footer.png)
 

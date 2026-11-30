@@ -28,7 +28,7 @@ else that differs is a bug: please
 | Screen share picker | Teams has its own share tray picker; OST uses your desktop's screen-cast picker (xdg-desktop-portal). |
 | Controlling a shared window | Viewers can take control when you share a whole screen. On Wayland OST can't find where a single window is on screen, so for a shared window it answers that control isn't allowed, as Teams does when control is turned off. |
 | Notification banners | OST draws Teams' banners on X11 and on Wayland desktops with a layer shell (KDE Plasma, Hyprland, sway and other wlroots desktops; needs LayerShellQt). On GNOME's Wayland, or without LayerShellQt, it uses the desktop's own notifications. |
-| Taskbar badge | OST draws the unread count or presence into its window icon and sends the count as a launcher badge (KDE, GNOME docks). Taskbars that support neither (waybar, for example) show nothing. |
+| Taskbar badge | OST draws the unread count or presence into its window icon and sends the count as a launcher badge (KDE, GNOME docks). Outside a package, OST writes its own desktop entry for you so KDE Plasma's task manager shows the count. Taskbars that support neither (waybar, for example) show nothing. |
 | Windows-only settings | "Register Teams as the chat app for Office", the taskbar-flashing note and the location-permission banner are Windows features with no Linux counterpart, so they're left out. |
 | Opening Office files | Teams can open files in desktop Office. OST opens them in Office for the web inside OST (Settings ▸ Files and links ▸ Teams, the default) or, with the desktop app choice, opens a downloaded copy in your desktop's app for that file type. |
 | Camera and mic on screen lock | Teams follows Windows' lock state; OST follows the Linux session lock (logind). |
@@ -36,7 +36,8 @@ else that differs is a bug: please
 | Downloads list | Teams shows WebView2's downloads hub; OST draws the same flyout over its own download history, and Open containing folder uses your file manager. |
 | Bluetooth headset buttons | On Windows they work with no setup. On Linux, answer and hang-up need a one-time setup; mute works without it. See [Bluetooth headsets](Bluetooth-headsets). |
 | Super resolution | Teams can upscale incoming video on capable hardware. OST's CPU-only version is too slow, so OST behaves as an incapable device and hides the option. |
-| Voice isolation | Teams' voice isolation model runs only on Windows. OST uses an open speaker model (downloaded on first use, hash-pinned) with the same voice profile and the same settings. || Network strength | Teams desktop rates network strength in its native media stack; OST follows Teams' web calling stack's rating. |
+| Voice isolation | Teams' voice isolation model runs only on Windows. OST uses an open speaker model (downloaded on first use, hash-pinned) with the same voice profile and the same settings. |
+| Network strength | Teams desktop rates network strength in its native media stack; OST follows Teams' web calling stack's rating. |
 | Efficiency mode | Teams' automatic efficiency mode uses its own low-end-device rule, which isn't public. OST treats a computer with fewer than 4 processors or under about 7.5 GB of memory as low-end. |
 
 ## Decided differently
@@ -44,10 +45,9 @@ else that differs is a bug: please
 | What | In OST |
 | --- | --- |
 | Call quality survey | Teams sends its post-call survey to Microsoft. OST's survey is off by default; turned on, **Had issues** opens a pre-filled issue on OST's GitHub that you submit. |
-| Network feedback prompt | Teams' network-strength popover sometimes asks for call feedback; OST leaves that prompt out. |
+| Network feedback prompt | Teams' network-strength popover sometimes asks "Was this accurate?" and sends the answer to Microsoft. OST asks under the same rule, only with your call-quality survey opt-in on; **This was not accurate** opens OST's Report a problem instead, and nothing goes to Microsoft. |
 | Snapchat and Maybelline filters | Teams offers these third-party video filter apps; OST doesn't. |
 | Breakout rooms | Teams moves its own participants into rooms with a server invite. OST receives the room assignment and shows Teams' "We'll move you" alerts itself. |
-| Favorite folders | Teams can favorite folders in OneDrive; OST can favorite files only. |
 | Teams Premium license request | Teams embeds Microsoft 365's license-request app in its Premium dialog; OST opens the same app in your browser. |
 | Personal-account people from a work account | When a work user types a personal address Microsoft's search doesn't find, Teams invites that person to the organization as a guest. OST only starts chats with people the search finds and never creates guests. |
 | Run of Show | Teams' Run of Show for town halls and webinars is only switched on in Microsoft's internal builds, so OST, which matches released Teams, leaves it out. |

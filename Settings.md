@@ -263,6 +263,8 @@ a file"); OST moves it to the keyring once one is available. With
 - **Delete Copilot activity history** (with Copilot): **Open Copilot
   activity history** in your Microsoft account.
 - **Surveys**: **Ask me about call quality after calls** (off by default).
+  With it on, the call's network indicator may also ask "Was this
+  accurate?" (see [Meeting controls](Meeting-controls#call-health-and-network)).
   OST asks after some calls; if a call had issues, Report a problem opens
   with its technical details for you to post on GitHub.
 - **Turn off my camera and mic when my screen locks**: if the screen locks
@@ -353,9 +355,13 @@ See [Accessibility](Accessibility).
   don't offer all of them; libcamera cameras and cameras through the
   Flatpak's camera portal offer none).
 - **Green Screen** (with **What is your background color?**), **Mirror my
-  video**, **Adjust brightness** and **Soft focus**.
+  video**, **Adjust brightness**, **Soft focus** and **Denoising**
+  (reduces visual noise in your camera's picture; on by default, kept on
+  this computer, as in Teams).
 
 ![Settings ▸ Devices, Video settings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-devices-video.png)
+
+![Settings ▸ Devices: Denoising with the other video settings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-denoising.png)
 
 **Connected devices**: **Automatically activate meeting room mode when in a
 meeting** (room displays show only the meeting content), and **Manage
@@ -461,7 +467,8 @@ You can't change a profile while you're in a meeting.
 
 ![Settings ▸ About OST](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/settings-about.png)
 
-- **Version**: "You have OST version …". OST checks OST's GitHub releases
+- **Version**: "You have OST version …", and when OST last checked, in
+  your region's date format as Teams writes it. OST checks OST's GitHub releases
   and says **You've got the latest version** or **An update is available**
   with **Update now**, which opens the release page.
 - **Legal information**, **Privacy and cookies** and **Third party notice**.

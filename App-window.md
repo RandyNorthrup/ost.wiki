@@ -84,7 +84,20 @@ intelligent**, **More protected**, **More engaging**) and **Start your free
 benefits**, and the dialog the days left, tips and **Cancel trial**. Requesting a license opens
 Microsoft 365's request page in your browser.
 
+After a trial ends, the menu has one **Get Teams Premium** row, and while
+Teams' post-trial offer runs (and the window is at least 1,280 pixels wide,
+two minutes after start) the title bar shows a **Get Premium** pill. Both
+open Teams' post-trial page, **Get more with Teams Premium**, with **View
+all benefits** (the benefits page, **Back** returns), **Buy now** and
+**Request a license** where your organization allows them.
+
 ![Teams Premium dialog (trial state)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-premium.png)
+
+![Settings and more after a trial: Get Teams Premium, and the Get Premium pill](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-more-menu-premium.png)
+
+![Get more with Teams Premium, after a trial ended](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-premium-ended.png)
+
+![Your benefits with Premium, from View all benefits](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/app-premium-benefits.png)
 
 ## Other windows
 

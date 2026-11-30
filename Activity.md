@@ -13,15 +13,32 @@ you read is marked read in Teams too.
   "… in a thread" for threads channels) and when, with Teams' wording.
 - Select an item to open it next to the feed, at the message it's about.
   A missed call offers **Call** and **Chat**.
+- A **missed call** or **voicemail** opens the **Calls** app beside the
+  feed, on **History** filtered to **Missed** or **Voicemail**, as Teams
+  does (also from Activity in its own window).
+- A **Reminder due** item opens the message you asked to be reminded
+  about (see [Chat messages](Chat-messages#remind-me)).
 - The bell's badge in the app bar counts unread activity, as Teams' does.
-- **Filter** (the funnel): **Unread**, **@Mentions** and **Tag mentions**,
-  and **Type to filter** the feed by text.
-- **More options (···)**: **Mark all as read**.
+- **Filter** (the funnel, Ctrl+Shift+F in Activity) opens Teams' filter
+  box over the pills: **Filter by name or group name** (with a clear
+  button) narrows the feed to items whose lines match, with the matching
+  words marked, and the pills **Unread**, **@Mentions** and **Tag
+  mentions** narrow it further. The funnel stays filled while the box is
+  open.
+- **More options (···)**: **Mark all as read** (Shift+Esc in Activity) and
+  **Notification settings** (opens Settings ▸ Notifications and
+  activity).
 - **Up** and **Down** move through the feed. With **Settings ▸ General ▸
   Use Enter or Spacebar to show content** on, Enter or Spacebar opens the
   item; otherwise moving opens it.
 - App activity (Q&A, Approvals, Planner, bots) uses the app's own activity
   title and icon, as Teams fills them in from the app's manifest.
+
+![Activity's More options: Mark all as read and Notification settings](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-menu.png)
+
+![Activity's filter box with matches marked](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-filter-box.png)
+
+![A missed call opens the Calls app on Missed](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/activity-missed-call.png)
 
 What shows in Activity, and what also pops up as a banner, is set in
 **Settings ▸ Notifications and activity** (see [Notifications](Notifications)).

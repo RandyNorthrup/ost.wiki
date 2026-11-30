@@ -19,7 +19,8 @@ how OST protects your sign-in and how the releases are built is in
     `*.trouter.teams.microsoft.com` (notifications), `*.skype.com`
     (registrar, chat, presence, calls), `ic3.teams.office.com`,
     `config.teams.microsoft.com` (Teams' feature settings).
-  - Sign-in: `login.microsoftonline.com`, `login.microsoft.com`.
+  - Sign-in: `login.microsoftonline.com`, `login.microsoft.com`, and for a
+    [personal account](Personal-accounts) `login.live.com`.
   - Microsoft Graph: `graph.microsoft.com`.
   - Microsoft 365: `substrate.office.com` (search), `outlook.office.com`,
     your organization's `*.sharepoint.com` (files, OneDrive),
@@ -57,6 +58,25 @@ how OST protects your sign-in and how the releases are built is in
 
 Links to other sites (LinkedIn, Clipchamp, app publishers' pages) open in
 your browser.
+
+What OST hands to other programs and pages is limited, as Teams limits it:
+
+- **Links**: only `https:`, `http:`, `mailto:` and `tel:` links open
+  outside OST (in your browser, mail or phone app). Any other kind of
+  link in a message, card, app or web page (`file:`, `smb:`, `sftp:`,
+  other apps' schemes) is refused and logged, and a card shows it as plain
+  text. OST's own calls to Teams' services use HTTPS only.
+- **Teams links given to OST** (`msteams:`, `ost-desktop '<link>'`) are
+  taken only for Teams' own hosts and never fetched by OST; see
+  [Meeting links](Meeting-links).
+- **Embedded apps** get answers (sign-in tokens, the Teams context) only
+  for their own pages: a page an app's frame navigates to on another site
+  gets nothing, and tokens are made only for the app's own domains and
+  resources.
+- **Cameras and microphones in embedded pages**: until a page actually
+  holds the camera or microphone, it can't list your devices (so it can't
+  make the web engine open every camera to list them), and it gets a
+  camera only where its app's Media permission is on.
 
 ## Sign-in storage
 

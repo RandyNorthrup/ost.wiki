@@ -66,15 +66,43 @@ Teams too.
 
 ![The Store](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/store.png)
 
-- **Home**: the "Do more in Teams" banner with **Search agents and apps**,
-  then collections (**Your agents and apps**, Built for your org, Popular
-  on Teams and others), each with **See all**.
+- **Home**: the "Do more in Teams" banner (Teams' ribbon pictures over its
+  gradient) with **Search agents and apps**, then collections (**Your
+  agents and apps**, Built for your org, Popular on Teams and others), each
+  with **See all**. App names carry Teams' marks: **Microsoft 365
+  certified** and the sparkle for apps that include an agent and use AI.
 - **Featured** and **Categories** menus; **See all** opens a list with
   **Filter** (type: Agent, Bot, Tab, Connector, Messaging; where it works:
   Personal, Group Chat, Meeting, channels; Pricing; Certification;
   Availability).
 - An app's page: its details as above, and **Add** (or **Open** when it's
   added). An app that needs your admin shows **Requires approval**.
+- **Quick start**: selecting an app you already have opens Teams' **Let's
+  go** dialog, "How would you like to use this app today?":
+  - **Open** goes straight to the app (when it has a personal app or a
+    message extension you can compose with).
+  - **Or choose a place to use the app**: a search ("Search for a channel,
+    chat or meeting", naming only the places the app supports) and
+    **Channels**, **Chats** and **Meetings** sections (**View more** for
+    the rest). The place the app prefers comes first, marked
+    **Recommended**. Meetings are the week Teams has synced from your
+    calendar, plus what the search finds; canceled and all-day ones are
+    listed as Teams lists them.
+  - Places that can't take the app are listed under **Can't add to the
+    following channels** / **meetings**, grayed, with an info icon whose
+    tooltip says why ("App isn't supported in channel meetings. Select
+    another meeting.", "App is made for channel meetings only. Select a
+    channel meeting.", "Permissions needed. Ask a team owner to add the
+    app to this channel.", private, shared and archived channels).
+  - **Go** opens the place and sets the app up there: its tab (the app's
+    configuration page first, where it has one; in a meeting, as a meeting
+    tab), or the bot added and @mentioned.
+
+![The Store's Home with Teams' banner and app marks](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/store-home.png)
+
+![Quick start: Let's go, with Open and the places, the preferred one Recommended](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/store-quick-start.png)
+
+![Quick start while searching: Channels, Chats and Meetings pills](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/store-quick-start-search.png)
 - **Devices**: Teams' devices store (Headsets, Web cameras, Speakerphones,
   Desk phones & Teams displays, Teams Rooms, Monitors, Room systems
   accessories), with a device's details and **Your cart** (**Checkout**

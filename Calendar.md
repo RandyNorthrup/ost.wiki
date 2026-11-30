@@ -14,8 +14,22 @@
 - **Today** (Go to today), ‹ › (previous and next day, week or month), and
   the date range, which jumps to a date.
 - The navigation pane on the left (**Show navigation pane** / **Hide
-  navigation pane**): a mini month, **My calendars** and your other
-  calendars and groups, with **Show all**.
+  navigation pane**), laid out as Teams desktop's:
+  - **Date selector**: the mini month (one month, or two when the pane is
+    tall enough; your choice roams), which **Collapse mini-month
+    Calendar** folds away.
+  - **Add calendar** opens Outlook's own Add calendar page (subscribe from
+    the web, add a holiday calendar, a person's or a room's calendar,
+    create one); calendars you add come in ticked.
+  - **My calendars**, **Other calendars** and **Groups** (your Microsoft
+    365 groups as Outlook lists them: favorites first), each with its
+    check box; a section's box is ticked, unticked or partly ticked to
+    match its calendars (**Select all calendars**). **People's
+    calendars** show their free/busy. **Show all** / **Show selected**
+    switch how much is listed.
+- The grid opens where Teams opens it: ten minutes before now when today
+  is shown, otherwise at the start of your working day (from your
+  Outlook working hours), also after **Today** and changing the date.
 - **Month** shows each day's events; a day with more than fit has a
   "+N" button that lists them all.
 - All-day events sit in a strip above the hours. Overlapping events share
@@ -27,6 +41,12 @@
 ![The view menu with Split view and the time scale](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-views.png)
 
 ![The month view](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-month.png)
+
+![The navigation pane with Show all: My calendars, a shared calendar and Groups](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-pane.png)
+
+![Two months in the Date selector](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-two-months.png)
+
+![The Date selector collapsed](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-pane-collapsed.png)
 
 **Filter** (Apply or remove calendar event filters): **Meetings**,
 **Appointments**, **I'm the organizer**, **I'm an attendee**, **Show as**
@@ -42,7 +62,8 @@ with **Clear filters**.
 
 Select an event for its card:
 
-- The title, time, recurrence, location and the organizer.
+- The title, time, recurrence, location and the organizer, with the
+  organizer's picture.
 - For Teams meetings: **Join** (with **More join options**), **Copy join
   link**, and **Chat** (**Chat with participants**).
 - The response row: **Accept**, **Tentative** and **Decline**, each with a
@@ -57,6 +78,8 @@ Select an event for its card:
 - **View event** opens the event page (below).
 
 ![An event card with Join and RSVP](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-card.png)
+
+![An event card with the organizer's picture](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calendar-peek.png)
 
 **Propose new time** picks a new start and end with a message; the
 organizer sees "*Name* proposed new time" with **Accept the proposed
@@ -180,6 +203,64 @@ a note), **Follow** and **Propose new time**, with the event's details
 read-only.
 
 ![An invitation's page, Outlook's event form (its join details blurred here)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/event-page.png)
+
+## Channel meetings
+
+A meeting scheduled in a channel lives on the team's calendar, and its
+pages work as Teams desktop's:
+
+- **The organizer's page**: when you organized it (Teams names the team as
+  the organizer; OST recognizes your meetings by the meeting's own ID),
+  **Edit** and the calendar open the editable page. Its bar is Teams':
+  **Cancel meeting** | **Copy link**, **Show as** (grayed), and **···**.
+  The form has **Add required attendees** with an **Optional** box, place
+  chips (rooms with their free/busy, each removable; someone or a room
+  that accepted reads as Free, since the meeting itself is what makes them
+  busy), the meeting's tabs (**+N** for the ones that don't fit) and
+  Teams' **Tracking**. **Send update** sends the change to the team's
+  calendar; a series asks for **This event** or **All events in the
+  series**.
+- **Meeting tabs**: **+** (**Add a tab**) on the organizer's page opens
+  Teams' app picker for the meeting: the team's apps that work in
+  meetings, plus apps you used recently when you may add apps to the team,
+  in Teams' order. The tab is kept on the meeting's channel post, as Teams
+  keeps it, and shows after the meeting's own tabs (Chat, Details, Q&A
+  and the others). A website tab opens in your browser; an app tab shows
+  the app's page in the meeting. The open tab's **chevron** (or a
+  right-click) has **Reload tab**, **Rename**, **Settings** (the app's
+  configuration page again), **Move left**, **Move right**, **About this
+  tab** and **Remove**, with Move on or off where Teams allows it. As in
+  Teams, Move changes the order only while the page is open: Teams saves
+  nothing for it, so the stored order comes back next time.
+- **Someone else's channel meeting**: the team calendar's page, with **Add
+  to calendar**, **Copy link** and **Forward**, and the meeting's **Show
+  as**. An invitation you already answered has one menu with your answer
+  (**Accepted ▾**) instead of three buttons.
+- **Forward** (after Copy link) opens Teams' **Forward meeting**: pick
+  people (with suggestions from your directory), **Add an optional note**,
+  and **Forward**. "The organizer will receive a notification that this
+  meeting was forwarded." A series offers **Forward occurrence** or
+  **Forward series**.
+- **Copy link** copies the plain join link, as Teams does.
+
+![The organizer's page of a channel meeting: Cancel meeting, Copy link, Optional, place chips, meeting tabs and Tracking](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-page.png)
+
+![+ on the organizer's page: Teams' app picker for the meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-add-tab.png)
+
+![Adding a Website tab to the channel meeting](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-website-tab.png)
+
+![An added tab under +N, with its menu](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-tab-more.png)
+
+![Rename on an added meeting tab](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-tab-rename.png)
+
+![Want to remove this tab?](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-tab-remove.png)
+
+![Someone else's channel meeting: the team calendar's page with Add to calendar, Copy link and Forward (join details hidden here)](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-team-page.png)
+
+![Forward meeting with people suggestions](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/channel-meeting-forward.png)
+
+The channel's own list of meetings is the Meetings pane (see
+[Teams and channels](Teams-and-channels#the-meetings-pane)).
 
 ## Copilot
 

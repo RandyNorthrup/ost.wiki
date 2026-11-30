@@ -14,7 +14,7 @@ This page is an overview; each part has its own page:
 
 | Page | What's there |
 | --- | --- |
-| [Calls and voicemail](Calls-and-voicemail) | The Calls app, 1:1 and group calls, hold, transfer, park, consult and merge, end-to-end encryption, voicemail, Intelligent call delegation, the test call |
+| [Calls and voicemail](Calls-and-voicemail) | The Calls app (dial pad, forwarding, parked calls, history, speed dial), adding people to a call, 1:1 and group calls, hold, transfer, park, consult and merge, end-to-end encryption, voicemail, Intelligent call delegation, the test call |
 | [Meetings](Meetings) | Joining, the pre-join screen, phone audio, the lobby, the meeting window, leaving |
 | [Meeting controls](Meeting-controls) | The toolbar and new meeting controls, Camera and Mic, Raise and React, People, View, More, organizer controls, timer and Facilitator, call health |
 | [Sharing and presenting](Sharing-and-presenting) | The share tray, presenter modes, give and take control, PowerPoint Live, Excel Live, Whiteboard, annotation, content from camera |
@@ -44,4 +44,4 @@ This page is an overview; each part has its own page:
 
 ![The pre-join screen](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/prejoin.png)
 
-![The Calls app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls.png)
+![The Calls app](https://raw.githubusercontent.com/wiki/RandyNorthrup/ost/images/calls-app.png)

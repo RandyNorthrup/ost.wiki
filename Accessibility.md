@@ -17,6 +17,10 @@ Accessibility** (see [Settings](Settings#accessibility)).
 - **Screen readers**: OST's controls carry Teams' accessible names, roles
   and states through Qt's accessibility bridge (AT-SPI), so Orca reads
   them. In a call, **Ctrl+Alt+Shift+S** announces the active speaker.
+- **Menus** take the keyboard as Teams' Fluent menus do: arrow keys,
+  Home and End, typeahead, Enter or Spacebar, Right and Left for submenus,
+  Esc to close, and the focus goes back to the button that opened the
+  menu (see [Keyboard shortcuts](Keyboard-shortcuts#menus)).
 - **Single pointer controls**: **Turn on single pointer controls** adds
   **Start reordering** to the chat list's menus, so you can reorder chats,
   sections, teams and channels with the arrow keys instead of dragging.
