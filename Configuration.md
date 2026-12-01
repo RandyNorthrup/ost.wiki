@@ -71,7 +71,12 @@ profile signs in to the embedded apps on its own.
 ### Research and test variables
 
 These exist for protocol research and OST's own tests. Some write message
-contents or call details to disk: use them only on test accounts.
+contents or call details to disk: use them only on test accounts. From the
+next release after 0.4.0, `OST_TROUTER_DUMP_DIR`, `OST_DUMP_RTP`,
+`OST_DUMP_MIC`, `OST_PICKER_DEBUG` and `TEAMS_EPCONV_URL` work only in
+development builds with the test harness (`--features test-harness`);
+released packages ignore them. See
+[Privacy and data](Privacy-and-data#release-builds-have-no-test-hooks).
 
 | Variable | Effect |
 | --- | --- |

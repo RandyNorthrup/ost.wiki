@@ -80,7 +80,11 @@ sh install-hfp-calls.sh --uninstall             # add --dry-run to only list wha
 This puts everything back as it was: files it replaced are restored, the
 files it added are removed, the folders it created are removed if they're
 empty, ModemManager is enabled and started again if it was before, and
-WirePlumber is restarted.
+WirePlumber is restarted. To undo it by hand instead, see
+[Privacy and data](Privacy-and-data#optional-system-changes).
+
+Nothing runs the setup for you: no package's install script and no OST
+start does.
 
 ## Patched PipeWire (the other way)
 
