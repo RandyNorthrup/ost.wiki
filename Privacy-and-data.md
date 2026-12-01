@@ -117,7 +117,7 @@ never share cookies or site data.
 
 ### In the Flatpak
 
-From the next release after 0.4.0, the Flatpak doesn't use the Secret
+From 0.4.1, the Flatpak doesn't use the Secret
 Service at all: it has no access to it, so it can't see other apps'
 secrets either. It asks the desktop's **Secret portal** (GNOME Keyring or
 KWallet) for a secret of OST's own, kept in your keyring, and keeps the
@@ -152,7 +152,7 @@ sign-in starts fresh. Your other accounts' web profiles are left alone.
 - **Other accounts stay signed in**: the account's window closes, and its
   web profile is deleted as it quits (an added account's whole profile
   folder goes with it). In 0.4.0 the first account's web profile stayed on
-  disk until that account next started; from the next release after 0.4.0
+  disk until that account next started; from 0.4.1
   it goes as its window closes too.
 
 Sign-out leaves the caches, the drafts and the log on your computer;
@@ -179,8 +179,8 @@ The [Configuration](Configuration#files-ost-keeps) page lists every file.
 The research variables `OST_TROUTER_DUMP_DIR` and `OST_DUMP_RTP` write
 message contents or call data to disk when you set them; they're for
 protocol research on test accounts only (see
-[Configuration](Configuration#research-and-test-variables)). From the next
-release after 0.4.0 they work only in development builds with the test
+[Configuration](Configuration#research-and-test-variables)). From
+0.4.1 they work only in development builds with the test
 harness, and released packages ignore them (see
 [Release builds have no test hooks](#release-builds-have-no-test-hooks)).
 
@@ -193,7 +193,7 @@ code and signature parameters in addresses are removed from every line
 before it is written, in the desktop app's log file and on stderr, and in
 `teams-cli`.
 
-From the next release after 0.4.0, the masking goes further:
+From 0.4.1, the masking goes further:
 
 - **Every credential** is taken out: tokens (JWTs, refresh, ID, Skype and
   Microsoft account tokens), `Authorization` and cookie headers in any
@@ -254,8 +254,8 @@ its manifest
   this without asking at every download.
 - **Session bus names**: notifications, the tray icon and launcher badge,
   and KDE's KWin (keeping OST's own windows out of screen shares). Up to
-  0.4.0 also the keyring (Secret Service); from the next release after
-  0.4.0 the Flatpak no longer has it, and the sign-in is sealed with a
+  0.4.0 also the keyring (Secret Service); from 0.4.1 the
+  Flatpak no longer has it, and the sign-in is sealed with a
   secret from the Secret portal instead (see
   [In the Flatpak](#in-the-flatpak)).
 - **System bus names**, to read: logind (away when the screen locks),
@@ -316,7 +316,7 @@ screenshots or run JavaScript in its pages) is compiled only with the
 package does. A release build refuses those flags before anything starts
 (since 0.3.0).
 
-From the next release after 0.4.0, the harness's script runner and its QML
+From 0.4.1, the harness's script runner and its QML
 checks aren't in a release build at all, the traffic-dump and endpoint
 variables (`OST_TROUTER_DUMP_DIR`, `OST_DUMP_RTP`, `OST_DUMP_MIC`,
 `OST_PICKER_DEBUG`, `TEAMS_EPCONV_URL`) are ignored, and CI checks the
