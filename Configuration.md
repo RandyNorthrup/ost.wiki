@@ -12,7 +12,7 @@ computer.
 | --- | --- |
 | `ost-desktop` | Opens OST's window, or brings back the one already running (one window per profile). |
 | `ost-desktop -h` / `--help` | Prints the options and exits. |
-| `ost-desktop -V` / `--version` | Prints the version (`ost-desktop 0.4.1`) and exits. |
+| `ost-desktop -V` / `--version` | Prints the version (`ost-desktop 0.4.2`) and exits. |
 | `ost-desktop --ka-sandbox` | Not for you to run: the sandbox process OneDrive's Copilot knowledge agent runs its plans in (see [Files](Files#copilot-in-onedrive)). OST starts it by itself, with no environment, no files and no network. |
 | `ost-desktop --room` | Runs as a Teams Rooms device (see [Room mode](Room-mode)); the same as `OST_ROOM=1`. |
 | `ost-desktop '<Teams link>'` | Opens a Teams link (a meeting's join link, `msteams:…`, `https://teams.microsoft.com/l/…`) in the running window, or starts OST with it: a meeting's link shows its pre-join screen. Only Teams links are taken; see [Meeting links](Meeting-links). |

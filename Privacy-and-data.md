@@ -78,6 +78,21 @@ What OST hands to other programs and pages is limited, as Teams limits it:
   make the web engine open every camera to list them), and it gets a
   camera only where its app's Media permission is on.
 
+## Microphones
+
+OST records from the microphone you chose:
+
+- **Calls and meetings** use `OST_MIC_DEVICE`'s microphone when it's set,
+  else the one in **Settings ▸ Devices**.
+- **Video clips** (from 0.4.2) use the microphone picked in the recorder's
+  Mic menu, else `OST_MIC_DEVICE`'s, else the one in Settings ▸ Devices,
+  and the system's default only when none of these names one. With the
+  mic off, the recorder opens no microphone at all and the clip gets a
+  silent sound track. If the chosen microphone is missing, the clip records
+  silence instead of using another device. Up to 0.4.1 the recorder always
+  opened a microphone, even with the mic off (it was only muted), and could
+  fall back to the system's default microphone.
+
 ## Sign-in storage
 
 OST keeps your sign-in tokens (access, refresh, Skype, Graph and calling
