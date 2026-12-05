@@ -280,7 +280,14 @@ Teams, when your organization allows chat with them:
 These parts of Teams for personal use are still missing or different:
 
 - Recording: **Record** always opens Plans and upgrades, even with a
-  Microsoft 365 subscription.
+  Microsoft 365 subscription. Building it needs a subscribed test account.
+- Not checked against Teams, because the test accounts can't show them:
+  - the limit on calls from chats with more than 20 people (it takes 21
+    accounts);
+  - what Microsoft 365 subscribers get. OST follows Teams' code for both.
+- From a work account, starting a chat with a personal account by email
+  hasn't been checked end to end. Microsoft's search doesn't return our
+  personal test accounts' addresses.
 
 Anything else that differs from Teams for personal use is a bug: please
 [report it](https://github.com/RandyNorthrup/ost/issues/new?template=report-a-problem.yml).

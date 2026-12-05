@@ -9,7 +9,7 @@ Every [release](https://github.com/RandyNorthrup/ost/releases/latest) has:
 - an **AppImage** (and a tarball with it and the install scripts) for any
   other current 64-bit distribution.
 
-Arch Linux packages on the AUR are coming soon.
+Arch Linux packages for the AUR are ready, but not published: the AUR has closed new account registration. On Arch, use the AppImage or the tarball until it reopens.
 
 ## OST 0.4.2
 
@@ -69,7 +69,7 @@ since anyone who can change a file can change its checksum too. It proves
 that the files are the released ones once `SHA256SUMS` itself has passed
 `gh attestation verify`. Releases before 0.3.0 have checksums only.
 
-The AUR packages (coming soon) are built from the same release files: `ost-bin` checks
+The AUR packages (once published) are built from the same release files: `ost-bin` checks
 the AppImage against the SHA-256 recorded when the release was published,
 and `ost` builds the tagged source. How the releases are built is in
 [SECURITY.md](https://github.com/RandyNorthrup/ost/blob/main/SECURITY.md#how-the-releases-are-built).
@@ -184,9 +184,11 @@ In the Flatpak:
   it needs a system D-Bus name the sandbox can't own. Mute works.
 - **Start with the computer** isn't available yet.
 
-## Arch Linux (AUR), coming soon
+## Arch Linux (AUR), not published yet
 
-There will be two AUR packages, and only one of them can be installed:
+The AUR packages are ready, but the AUR has closed new account
+registration, so they can't be published yet. There will be two, and only
+one of them can be installed:
 
 - `ost` builds the release's source against Arch's own Qt 6, FFmpeg and
   WebRTC audio processing. The C++ parts take a while to compile. With

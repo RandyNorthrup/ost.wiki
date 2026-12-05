@@ -11,7 +11,10 @@ Teams.
 - **Presenter mode**: **Content only**, **Standout** (you in front of your
   content), **Reporter** (the content beside you, news style) and
   **Side-by-side**; the camera-based modes need your camera on. **Add
-  background** picks the backdrop behind you in Standout.
+  background** picks the backdrop behind you in Standout. People watching
+  in Teams desktop see your Standout or Reporter camera with a black box
+  where the background was cut out; people in OST see it cut out (see
+  [Differences from Teams](Differences-from-Teams#known-limits)).
 - **Screen** and **Window**: pick what to share.
 - **Share content**: **PowerPoint Live**, **Excel Live**, **Microsoft
   Whiteboard**, **Content from camera** and **Video**.

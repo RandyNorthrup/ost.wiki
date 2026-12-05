@@ -71,3 +71,16 @@ turns them on, exactly as in Teams:
   have yet are listed in [Personal accounts](Personal-accounts#not-in-ost-yet).
 - **Buildings** in work location and Stationary device location come from
   your organization's Microsoft Places setup.
+
+## Known limits
+
+These are blocked by things outside OST's control:
+
+| What | Why |
+| --- | --- |
+| AUR packages | The `ost` and `ost-bin` packages are ready, but the AUR has closed new account registration. See [Installation](Installation). |
+| Calls to phone numbers | The dial pad's call reaches Microsoft. Our test account's phone number is waiting on Microsoft's identity check, so no call to a phone number has connected in testing. Dialing a number into a call from its People pane isn't built yet. |
+| Recording with a personal account | **Record** opens Plans and upgrades even with Microsoft 365. Seeing what Teams does for a subscriber needs a subscribed test account. |
+| Personal accounts: 20-person call limit, subscriber features | Not checked against Teams: the limit takes 21 accounts, and there's no subscribed test account. OST follows Teams' code. |
+| Personal accounts found by email | Starting a chat from a work account with a personal account by email depends on Microsoft's people search. That search doesn't return our test accounts, so this isn't checked end to end. |
+| Standout and Reporter in Teams desktop | Teams desktop draws an OST presenter's camera with a black box where the background was cut out. It cuts out only cameras sent in Teams' native media format, and Microsoft's media servers don't forward that format from OST. OST viewers see the camera cut out. |

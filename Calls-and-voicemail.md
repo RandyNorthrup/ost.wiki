@@ -18,6 +18,10 @@ controls on the left, your call history on the right, and speed dial.
   Enter or Spacebar presses one. A typed number is dialed as your
   organization's dial plan normalizes it. Calling phone numbers needs
   Teams Phone; without it the box finds people only ("Type a name").
+  Calls to phone numbers haven't been proven in OST yet. The dial-out
+  reaches Microsoft, but our test account's phone number is still waiting
+  on Microsoft's identity check. Dialing a number into a call from its
+  **People** pane isn't built yet.
 - **Forwarding ▾** (under the keypad) is Teams' quick forwarding menu:
   **Don't forward**, **Forward to voicemail**, your call group or
   delegates, the numbers and people you forward to most, and **More
