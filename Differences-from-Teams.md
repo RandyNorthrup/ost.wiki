@@ -94,3 +94,10 @@ These are OST's own, and will be fixed:
 - If you quit OST while a chat is open, its quote, Urgent flag and
   schedule aren't kept, only its text and pictures. After a restart, check
   them before you press Send.
+- Files attached together with a recorded clip aren't sent; send them
+  separately.
+- A scheduled message with a recorded clip and attached files is sent right
+  away; schedule it without the files.
+- A repeating meeting made on a calendar other than your default one can
+  land a day early and move by an hour when the clocks change. Make it on
+  your default calendar until 0.6.3.
