@@ -51,11 +51,12 @@ Wayland need a layer-shell desktop (see [[Notifications]]).
 
 ### Is there a Flatpak, AppImage or distribution package?
 
-Yes. Every release has .deb packages for Ubuntu 26.04 and Debian testing
-and .rpm packages for Fedora 45 and openSUSE Tumbleweed, all built against
-the distribution's own libraries. It also has a Flatpak bundle and an
-AppImage for other current distributions. AUR packages for Arch Linux are
-coming soon. OST isn't on Flathub, because Flathub doesn't accept
+Yes. Every release has .deb packages for Ubuntu 26.04, Ubuntu 26.10 and
+Debian testing and .rpm packages for Fedora 45 and openSUSE Tumbleweed, all
+built against the distribution's own libraries. It also has a Flatpak
+bundle and an AppImage for other current distributions. AUR packages for
+Arch Linux are ready, but can't be published while the AUR has closed new
+account registration; on Arch, use the AppImage. OST isn't on Flathub, because Flathub doesn't accept
 AI-generated submissions. See [[Installation]], or
 [[build from source|Building-from-source]].
 
