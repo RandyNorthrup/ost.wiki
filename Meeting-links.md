@@ -43,7 +43,7 @@ another account's window (see [Several accounts](Configuration#several-accounts)
 
 ## Making OST the handler
 
-Every package (deb, rpm, AUR, Flatpak, the tarball's `install-user.sh`)
+Every package (deb, rpm, Flatpak, the tarball's `install-user.sh`)
 installs OST's desktop entry, which registers it for
 `x-scheme-handler/msteams` and `x-scheme-handler/web+msteams` (Teams' web
 page hands the desktop `web+msteams:` links). An AppImage or a build
