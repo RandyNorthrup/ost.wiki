@@ -85,14 +85,12 @@ These are blocked by things outside OST's control:
 | Personal accounts found by email | Starting a chat from a work account with a personal account by email depends on Microsoft's people search. That search doesn't return our test accounts, so this isn't checked end to end. |
 | Standout and Reporter in Teams desktop | Teams desktop draws an OST presenter's camera with a black box where the background was cut out. It cuts out only cameras sent in Teams' native media format, and Microsoft's media servers don't forward that format from OST. OST viewers see the camera cut out. |
 
-### Known issues in 0.6.1
+### Known issues in 0.6.2
 
 These are OST's own, and will be fixed:
 
 - OST doesn't follow Teams' "hide attendee names" meeting setting. The
   next feature release does.
-- If you record a clip as a new chat's first message and open another chat
-  before the clip has finished processing and uploading, the clip is sent
-  to the chat that's open when it finishes, with that chat's own unsent
-  text. The new chat's text stays there as a draft. Stay in the new chat
-  until the clip is sent. A fix is planned for 0.6.2.
+- If you quit OST while a chat is open, its quote, Urgent flag and
+  schedule aren't kept, only its text and pictures. After a restart, check
+  them before you press Send.

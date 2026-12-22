@@ -9,14 +9,14 @@ Every [release](https://github.com/RandyNorthrup/ost/releases/latest) has:
 - an **AppImage** (and a tarball with it and the install scripts) for any
   other current 64-bit distribution.
 
-Arch Linux packages for the AUR are ready, but not published: the AUR has closed new account registration. On Arch, use the AppImage or the tarball until it reopens.
+On Arch, use the AppImage or the tarball; AUR packages are ready but not published yet, because the AUR isn't taking new accounts.
 
 ## Downloads
 
-Take the files from the [latest release](https://github.com/RandyNorthrup/ost/releases/latest) (0.6.1 when this page
+Take the files from the [latest release](https://github.com/RandyNorthrup/ost/releases/latest) (0.6.2 when this page
 was last updated): older releases have known security flaws, so don't
 install one. In the names below, `<version>` is the release's number, such
-as `0.6.1`.
+as `0.6.2`.
 
 | System | Desktop app | Terminal client (optional) |
 | --- | --- | --- |
@@ -53,15 +53,15 @@ commit, and that it hasn't changed since. Check a file with the
 downloaded it to:
 
 ```bash
-gh attestation verify OST-0.6.1-x86_64.AppImage -R RandyNorthrup/ost
+gh attestation verify OST-0.6.2-x86_64.AppImage -R RandyNorthrup/ost
 ```
 
 To also require the release workflow and the release's tag:
 
 ```bash
-gh attestation verify OST-0.6.1-x86_64.AppImage -R RandyNorthrup/ost \
+gh attestation verify OST-0.6.2-x86_64.AppImage -R RandyNorthrup/ost \
   --signer-workflow RandyNorthrup/ost/.github/workflows/release.yml \
-  --source-ref refs/tags/v0.6.1 --deny-self-hosted-runners
+  --source-ref refs/tags/v0.6.2 --deny-self-hosted-runners
 ```
 
 Use the file name and tag of the release you downloaded.
@@ -106,10 +106,7 @@ bundled library, whether it affects OST (see
 .debs, the AppImage and the tarball are reproducible: see
 [reproducible builds](https://github.com/RandyNorthrup/ost/blob/main/docs/security/reproducible-builds.md)
 to check a release against your own build.
-
-The AUR packages (once published) are built from the same release files: `ost-bin` checks
-the AppImage against the SHA-256 recorded when the release was published,
-and `ost` builds the tagged source. How the releases are built is in
+How the releases are built is in
 [SECURITY.md](https://github.com/RandyNorthrup/ost/blob/main/SECURITY.md#how-the-releases-are-built).
 
 ## Supported systems
@@ -143,7 +140,7 @@ it. For example, on Ubuntu 26.04 (set `v` to the
 [latest release](https://github.com/RandyNorthrup/ost/releases/latest)'s number):
 
 ```bash
-v=0.6.1
+v=0.6.2
 wget https://github.com/RandyNorthrup/ost/releases/download/v$v/ost-desktop_$v-1.ubuntu26.04_amd64.deb \
      https://github.com/RandyNorthrup/ost/releases/download/v$v/teams-cli_$v-1.ubuntu26.04_amd64.deb
 sudo apt install ./ost-desktop_$v-1.ubuntu26.04_amd64.deb ./teams-cli_$v-1.ubuntu26.04_amd64.deb
@@ -174,7 +171,7 @@ For example (set `v` to the
 [latest release](https://github.com/RandyNorthrup/ost/releases/latest)'s number):
 
 ```bash
-v=0.6.1
+v=0.6.2
 wget https://github.com/RandyNorthrup/ost/releases/download/v$v/ost-desktop-$v-1.fc45.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v$v/teams-cli-$v-1.fc45.x86_64.rpm            # Fedora
 wget https://github.com/RandyNorthrup/ost/releases/download/v$v/ost-desktop-$v-1.suse.tw.x86_64.rpm https://github.com/RandyNorthrup/ost/releases/download/v$v/teams-cli-$v-1.suse.tw.x86_64.rpm      # openSUSE
 sudo dnf install ./ost-desktop-*.fc45.x86_64.rpm ./teams-cli-*.fc45.x86_64.rpm                              # Fedora
@@ -206,8 +203,7 @@ full FFmpeg from [RPM Fusion](https://rpmfusion.org/Howto/Multimedia) (Fedora) o
 >   your distribution's QtWebEngine. On 2026-12-22 Fedora 45 had 6.140.1,
 >   and Debian testing and openSUSE Tumbleweed had 6.140.0, all with the
 >   fix. **Ubuntu 26.04's own (6.10.2) doesn't have it, so on Ubuntu 26.04
->   use the AppImage.** Ubuntu 26.10's (6.11.2) hasn't been checked;
-> - AUR **`ost-bin`** (the AppImage, unpacked), once it's published.
+>   use the AppImage.** Ubuntu 26.10's (6.11.2) hasn't been checked.
 
 Each release has `OST-<version>-x86_64.flatpak`, a bundle for any
 distribution with Flatpak. It runs sandboxed on the KDE runtime, which
@@ -215,7 +211,7 @@ distribution with Flatpak. It runs sandboxed on the KDE runtime, which
 
 ```bash
 flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-v=0.6.1   # the latest release's number
+v=0.6.2   # the latest release's number
 wget https://github.com/RandyNorthrup/ost/releases/download/v$v/OST-$v-x86_64.flatpak
 flatpak install --user ./OST-$v-x86_64.flatpak
 flatpak run io.github.RandyNorthrup.ost
@@ -245,25 +241,6 @@ In the Flatpak:
   it needs a system D-Bus name the sandbox can't own. Mute works.
 - **Start with the computer** isn't available yet.
 
-## Arch Linux (AUR), not published yet
-
-The AUR packages are ready, but the AUR has closed new account
-registration, so they can't be published yet. There will be two, and only
-one of them can be installed:
-
-- `ost` builds the release's source against Arch's own Qt 6, FFmpeg and
-  WebRTC audio processing. The C++ parts take a while to compile. With
-  little memory, set `MAKEFLAGS` or `CARGO_BUILD_JOBS` low.
-- `ost-bin` is the release's AppImage, unpacked to `/usr/lib/ost` with the
-  Qt, QtWebEngine and FFmpeg it was built with. Nothing to compile.
-
-```bash
-yay -S ost-bin        # or: yay -S ost (any AUR helper, or git clone https://aur.archlinux.org/ost-bin.git && cd ost-bin && makepkg -si)
-```
-
-Until then, use the AppImage below or
-[[build from source|Building-from-source]].
-
 ## AppImage
 
 The AppImage is one file with Qt, QtWebEngine, FFmpeg and the WebRTC audio
@@ -271,7 +248,7 @@ processing library inside. It needs **glibc 2.43 or newer**. Download
 `OST-<version>-x86_64.AppImage` and run it:
 
 ```bash
-v=0.6.1   # the latest release's number
+v=0.6.2   # the latest release's number
 wget https://github.com/RandyNorthrup/ost/releases/download/v$v/OST-$v-x86_64.AppImage
 chmod +x OST-*-x86_64.AppImage
 ./OST-*-x86_64.AppImage
@@ -292,7 +269,7 @@ The release's `ost-<version>-linux-x86_64.tar.gz` holds the same AppImage
 with the install scripts:
 
 ```bash
-v=0.6.1   # the latest release's number
+v=0.6.2   # the latest release's number
 wget https://github.com/RandyNorthrup/ost/releases/download/v$v/ost-$v-linux-x86_64.tar.gz
 tar xf ost-*-linux-x86_64.tar.gz
 cd ost-*-linux-x86_64

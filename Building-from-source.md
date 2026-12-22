@@ -74,8 +74,8 @@ it is for. You can run the same scripts yourself on that distribution
 (`--deps` first installs the build dependencies, as root):
 
 ```bash
-sh desktop/packaging/build-deb.sh --deps 0.6.1     # Ubuntu/Debian: target/deb/ost-desktop_0.6.1-1~<distro>_amd64.deb, teams-cli_…
-sh desktop/packaging/build-rpm.sh --deps 0.6.1     # Fedora/openSUSE: target/rpm/RPMS/x86_64/ost-desktop-0.6.1-1.<dist>.x86_64.rpm, teams-cli-…
+sh desktop/packaging/build-deb.sh --deps 0.6.2     # Ubuntu/Debian: target/deb/ost-desktop_0.6.2-1~<distro>_amd64.deb, teams-cli_…
+sh desktop/packaging/build-rpm.sh --deps 0.6.2     # Fedora/openSUSE: target/rpm/RPMS/x86_64/ost-desktop-0.6.2-1.<dist>.x86_64.rpm, teams-cli-…
 ```
 
 The Debian packaging is in `desktop/packaging/debian` and the RPM spec is
@@ -110,8 +110,8 @@ Then:
 
 ```bash
 cargo build --release --locked --bin teams-cli --features audio   # CI takes it from build-deb.sh's build
-sh desktop/packaging/build-appimage.sh 0.6.1      # target/appimage/OST-0.6.1-x86_64.AppImage
-sh desktop/packaging/build-tarball.sh 0.6.1 target/appimage/OST-0.6.1-x86_64.AppImage   # ost-0.6.1-linux-x86_64.tar.gz
+sh desktop/packaging/build-appimage.sh 0.6.2      # target/appimage/OST-0.6.2-x86_64.AppImage
+sh desktop/packaging/build-tarball.sh 0.6.2 target/appimage/OST-0.6.2-x86_64.AppImage   # ost-0.6.2-linux-x86_64.tar.gz
 ```
 
 `build-appimage.sh` builds `ost-desktop` itself, against the Qt it bundles
@@ -139,7 +139,7 @@ checkout it sits in on the KDE runtime:
 
 ```bash
 flatpak-builder --user --install-deps-from=flathub --repo=repo --force-clean build desktop/packaging/flatpak/io.github.RandyNorthrup.ost.yml
-flatpak build-bundle repo OST-0.6.1-x86_64.flatpak io.github.RandyNorthrup.ost --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak build-bundle repo OST-0.6.2-x86_64.flatpak io.github.RandyNorthrup.ost --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo
 ```
 
 `desktop/packaging/flatpak/cargo-sources.json` must match `Cargo.lock`.
