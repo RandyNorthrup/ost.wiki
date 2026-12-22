@@ -101,3 +101,8 @@ These are OST's own, and will be fixed:
 - A repeating meeting made on a calendar other than your default one can
   land a day early and move by an hour when the clocks change. Make it on
   your default calendar until 0.6.3.
+- A message sent with /chat in the title bar is lost without a notice if
+  it can't be sent. Check that it's in the chat.
+- If an edited message, or a message with files attached, can't be sent,
+  its text is lost and only a short error shows. Copy long text before you
+  send it.
