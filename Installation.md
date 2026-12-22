@@ -251,6 +251,11 @@ The AppImage mounts itself with FUSE 3 (`fusermount3`, from the `fuse3`
 package, which current desktops have); it doesn't need the old `libfuse2`.
 Without FUSE, run it with `--appimage-extract-and-run`.
 
+On Fedora 45 and Ubuntu 26.10, take the .rpm or .deb. Those systems moved
+to OpenSSL 4, and the AppImage and tarball need OpenSSL 3: to use them
+there, first run `sudo dnf install openssl3-libs` (Fedora) or
+`sudo apt install libssl3t64` (Ubuntu 26.10).
+
 ### With a menu entry
 
 The release's `ost-<version>-linux-x86_64.tar.gz` holds the same AppImage
