@@ -86,16 +86,51 @@ compile jobs.
 
 ### AppImage
 
+These are the commands the release workflow (`.github/workflows/release.yml`,
+its `ubuntu` job) runs in an `ubuntu:26.04` container. They aren't checked
+outside CI. The AppImage runs on systems with the build machine's glibc or
+newer, so build it on the oldest system it should support. OST's releases
+are built on Ubuntu 26.04 (glibc 2.43).
+
+The build dependencies, as root (the .deb's, then the AppImage's: 7zip
+unpacks Qt's binaries, then linuxdeploy-plugin-qt's, FFmpeg's and
+LayerShellQt's build dependencies, and Weston and Mesa, which the job
+installs too):
+
 ```bash
-cargo build --release -p ost-desktop
-cargo build --release --bin teams-cli --features audio
+sh desktop/packaging/build-deb.sh --deps-only
+apt-get install -y --no-install-recommends curl file 7zip \
+  patchelf nlohmann-json3-dev cimg-dev libpng-dev libjpeg-dev \
+  nasm libx264-dev libdav1d-dev libva-dev libdrm-dev libssl-dev zlib1g-dev libffmpeg-nvenc-dev \
+  libwayland-dev wayland-protocols libxkbcommon-dev libgl-dev libegl-dev \
+  weston libegl-mesa0 libgl1-mesa-dri
+```
+
+Then:
+
+```bash
+cargo build --release --locked --bin teams-cli --features audio   # CI takes it from build-deb.sh's build
 sh desktop/packaging/build-appimage.sh 0.6.1      # target/appimage/OST-0.6.1-x86_64.AppImage
 sh desktop/packaging/build-tarball.sh 0.6.1 target/appimage/OST-0.6.1-x86_64.AppImage   # ost-0.6.1-linux-x86_64.tar.gz
 ```
 
-It downloads linuxdeploy, its Qt plugin and appimagetool on first use, and
-needs LayerShellQt installed. The AppImage runs on systems with your build
-machine's glibc or newer; OST's releases are built on Ubuntu 26.04.
+`build-appimage.sh` builds `ost-desktop` itself, against the Qt it bundles
+(don't build it with your distribution's Qt first). On its first run it
+also:
+
+- downloads The Qt Company's Qt release and OST's build of QtWebEngine
+  with `desktop/packaging/fetch-qt.sh`, which checks each file's pinned
+  SHA-256;
+- builds a minimal FFmpeg from a pinned release with
+  `desktop/packaging/build-ffmpeg.sh`;
+- builds LayerShellQt against that Qt;
+- downloads linuxdeploy and appimagetool, and builds linuxdeploy-plugin-qt
+  from a pinned commit.
+
+It keeps them in `target/appimage` for later runs.
+`QT_PREFIX` and `FFMPEG_PREFIX` point it at a Qt and an FFmpeg already
+installed by those two scripts. The script's header lists everything it
+needs.
 
 ### Flatpak
 
