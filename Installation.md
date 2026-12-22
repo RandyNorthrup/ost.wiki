@@ -25,7 +25,7 @@ as `0.6.1`.
 | Debian testing (forky) | `ost-desktop_<version>-1.debian.forky_amd64.deb` | `teams-cli_<version>-1.debian.forky_amd64.deb` |
 | Fedora 45 | `ost-desktop-<version>-1.fc45.x86_64.rpm` | `teams-cli-<version>-1.fc45.x86_64.rpm` |
 | openSUSE Tumbleweed | `ost-desktop-<version>-1.suse.tw.x86_64.rpm` | `teams-cli-<version>-1.suse.tw.x86_64.rpm` |
-| Any distribution with Flatpak | `OST-<version>-x86_64.flatpak` | |
+| Any distribution with Flatpak (but see [the warning](#flatpak)) | `OST-<version>-x86_64.flatpak` | |
 | Any distribution (glibc 2.43+) | `OST-<version>-x86_64.AppImage`, or `ost-<version>-linux-x86_64.tar.gz` with the install scripts | in the AppImage |
 
 Checksums: [`SHA256SUMS`](https://github.com/RandyNorthrup/ost/releases/latest/download/SHA256SUMS)
@@ -190,6 +190,24 @@ full FFmpeg from [RPM Fusion](https://rpmfusion.org/Howto/Multimedia) (Fedora) o
 (openSUSE). Calls and meetings don't need it.
 
 ## Flatpak
+
+> **Warning: the Flatpak lacks a fix for a flaw that attackers are using.**
+> Google reports CVE-2026-125350 (in XML handling) as exploited in the
+> wild. The Flatpak takes its web engine from Flathub
+> (`io.qt.qtwebengine.BaseApp` 6.11: 6.11.3 plus the fixes Flathub
+> backports), and that doesn't have the fix yet. It is
+> [proposed to Flathub](https://github.com/flathub/io.qt.qtwebengine.BaseApp/pull/413), and the Flatpak is rebuilt once Flathub
+> publishes it. Until then, use one of these instead:
+>
+> - the **AppImage** or the **tarball**: they have had the fix since 0.6.1
+>   (QtWebEngine 6.140.0). On Fedora 45 and Ubuntu 26.10 they need OpenSSL 3
+>   first (see [AppImage](#appimage));
+> - the **.deb or .rpm**, on a system with its updates installed: they use
+>   your distribution's QtWebEngine. On 2026-12-22 Fedora 45 had 6.140.1,
+>   and Debian testing and openSUSE Tumbleweed had 6.140.0, all with the
+>   fix. **Ubuntu 26.04's own (6.10.2) doesn't have it, so on Ubuntu 26.04
+>   use the AppImage.** Ubuntu 26.10's (6.11.2) hasn't been checked;
+> - AUR **`ost-bin`** (the AppImage, unpacked), once it's published.
 
 Each release has `OST-<version>-x86_64.flatpak`, a bundle for any
 distribution with Flatpak. It runs sandboxed on the KDE runtime, which
