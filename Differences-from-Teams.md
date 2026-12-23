@@ -106,3 +106,6 @@ These are OST's own, and will be fixed:
 - If an edited message, or a message with files attached, can't be sent,
   its text is lost and only a short error shows. Copy long text before you
   send it.
+- A one-to-one video call with Teams on the desktop can end by itself
+  after a few minutes while your camera is on. Call again if it does. 0.6.3
+  is being prepared with a fix.
